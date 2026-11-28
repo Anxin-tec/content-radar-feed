@@ -1,6 +1,6 @@
 # AI 日报｜2026-11-29
 
-数据生成时间：2026-11-29T06:31:19+08:00（北京时间）
+数据生成时间：2026-11-29T06:56:34+08:00（北京时间）
 
 AI HOT：1 条；TrendRadar：16 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -22,17 +22,17 @@ MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜怎么看 DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？
+### N1｜UP主称粉丝用AI推进哥德巴赫猜想
+
+平台：bilibili 热搜；榜单排名：1；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%A7%B0%E7%B2%89%E4%B8%9D%E7%94%A8AI%E6%8E%A8%E8%BF%9B%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3
+
+### N2｜怎么看 DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？
 
 平台：知乎；榜单排名：1；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2110027159284863346
-
-### N2｜UP主称粉丝用AI推进哥德巴赫猜想
-
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%A7%B0%E7%B2%89%E4%B8%9D%E7%94%A8AI%E6%8E%A8%E8%BF%9B%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3
 
 ### N3｜美股收盘：AI交易强势反弹 纳指涨超2% Anthropic涨近11%
 
@@ -70,41 +70,41 @@ MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，
 
 链接：https://wallstreetcn.com/articles/3786890
 
-### N9｜安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？
+### N9｜宇树机器人杀进美国达人秀总决赛
+
+平台：微博；榜单排名：9；实际出现快照数：2。
+
+链接：https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23
+
+### N10｜安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？
 
 平台：知乎；榜单排名：10；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2109199188017635797
 
-### N10｜Gemini删除黑五优惠预告
+### N11｜Gemini删除黑五优惠预告
 
 平台：bilibili 热搜；榜单排名：12；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=Gemini%E5%88%A0%E9%99%A4%E9%BB%91%E4%BA%94%E4%BC%98%E6%83%A0%E9%A2%84%E5%91%8A
 
-### N11｜吧友反问AI是否懂人味
+### N12｜吧友反问AI是否懂人味
 
 平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3&topic_id=28370365
 
-### N12｜Claude开发搜打撤游戏
-
-平台：bilibili 热搜；榜单排名：14；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=Claude%E5%BC%80%E5%8F%91%E6%90%9C%E6%89%93%E6%92%A4%E6%B8%B8%E6%88%8F
-
-### N13｜宇树机器人杀进美国达人秀总决赛
-
-平台：微博；榜单排名：15；实际出现快照数：2。
-
-链接：https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23
-
-### N14｜模特七海发博表示 「我的脸已经成 AI 短剧里的赛博恶役」，AI 融脸为什么维权难？
+### N13｜模特七海发博表示 「我的脸已经成 AI 短剧里的赛博恶役」，AI 融脸为什么维权难？
 
 平台：知乎；榜单排名：15；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2109242936701478494
+
+### N14｜Claude开发搜打撤游戏
+
+平台：bilibili 热搜；榜单排名：19；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=Claude%E5%BC%80%E5%8F%91%E6%90%9C%E6%89%93%E6%92%A4%E6%B8%B8%E6%88%8F
 
 ### N15｜胡锡进谈冯骥AI观点敲响警钟
 
