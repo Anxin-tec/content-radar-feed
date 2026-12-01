@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-01
 
-数据生成时间：2026-12-01T15:15:27+08:00（北京时间）
+数据生成时间：2026-12-01T15:53:53+08:00（北京时间）
 
 AI HOT：9 条；TrendRadar：43 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -154,17 +154,17 @@ Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M
 
 链接：https://wallstreetcn.com/articles/3786985
 
-### N11｜英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片
-
-平台：财联社热门；榜单排名：5；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2548856
-
-### N12｜Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响
+### N11｜Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787017
+
+### N12｜英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片
+
+平台：财联社热门；榜单排名：6；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2548856
 
 ### N13｜大学应有的模样｜大学要教学生怎么使用AI算力
 
@@ -214,17 +214,17 @@ Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M
 
 链接：https://wallstreetcn.com/articles/3786946
 
-### N21｜菲尔兹奖得主邓煜称「AI 就像无人驾驶，人不在车上就毫无意义」，如何理解人与 AI 的主次关系？
+### N21｜英伟达为芯片植入定位，董事会“清洗”在即
+
+平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787039
+
+### N22｜菲尔兹奖得主邓煜称「AI 就像无人驾驶，人不在车上就毫无意义」，如何理解人与 AI 的主次关系？
 
 平台：知乎；榜单排名：9；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2110783223290488240
-
-### N22｜AI狂飙的4年都发生了什么
-
-平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88
 
 ### N23｜纳指期货盘前涨约1% AI交易回归科技股涨幅居前 | 今夜看点
 
@@ -238,17 +238,17 @@ Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M
 
 链接：https://www.thepaper.cn/newsDetail_forward_34597691
 
-### N25｜特朗普：英伟达将推两款新芯片、性能或超Blackwell，黄仁勋是“天才”
+### N25｜Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787010
+
+### N26｜特朗普：英伟达将推两款新芯片、性能或超Blackwell，黄仁勋是“天才”
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3786965
-
-### N26｜英伟达为芯片植入定位，董事会“清洗”在即
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787039
 
 ### N27｜灭霸AI二创带火富兰克林娃娃吧
 
@@ -280,17 +280,17 @@ Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M
 
 链接：https://www.zhihu.com/question/2099445636198409251
 
-### N32｜吧友被DeepSeek封禁100年
+### N32｜解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开
+
+平台：澎湃新闻；榜单排名：15；实际出现快照数：1。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34594074
+
+### N33｜吧友被DeepSeek封禁100年
 
 平台：贴吧；榜单排名：15；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4&topic_id=28370551
-
-### N33｜解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开
-
-平台：澎湃新闻；榜单排名：16；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34594074
 
 ### N34｜既然英伟达显卡这么贵，为啥大家不买 AMD？
 
@@ -340,16 +340,16 @@ Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M
 
 链接：https://www.baidu.com/s?wd=AI%E6%AD%8C%E6%9B%B2%E6%8B%BF%E4%B8%8B%E9%9F%A9%E5%9B%BD%E9%9F%B3%E4%B9%90%E8%8A%82%E7%9B%AE%E5%86%A0%E5%86%9B
 
-### N42｜吧友反问AI是否懂人味
+### N42｜AI狂飙的4年都发生了什么
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88
+
+### N43｜吧友反问AI是否懂人味
 
 平台：贴吧；榜单排名：28；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3&topic_id=28370365
-
-### N43｜英伟达将在以色列部署超20万颗GPU
-
-平台：百度热搜；榜单排名：29；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B0%86%E5%9C%A8%E4%BB%A5%E8%89%B2%E5%88%97%E9%83%A8%E7%BD%B2%E8%B6%8520%E4%B8%87%E9%A2%97GPU
 
 核对：AI HOT 9 条；TrendRadar 43 条。
