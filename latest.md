@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-01
 
-数据生成时间：2026-12-01T17:03:42+08:00（北京时间）
+数据生成时间：2026-12-01T17:20:04+08:00（北京时间）
 
 AI HOT：8 条；TrendRadar：45 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -127,35 +127,35 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://www.zhihu.com/question/2109395585832858299
 
-### N8｜AI狂飙的4年都发生了什么
-
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88
-
-### N9｜“人工智能+交通运输”竞相创新
+### N8｜“人工智能+交通运输”竞相创新
 
 平台：今日头条；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7713829292274319370/
 
-### N10｜AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌
+### N9｜AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌
 
 平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3786985
 
-### N11｜回顾ChatGPT问世初年大模型竞争
+### N10｜韩国考生为何能大规模AI作弊
 
-平台：bilibili 热搜；榜单排名：5；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：4；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E5%9B%9E%E9%A1%BEChatGPT%E9%97%AE%E4%B8%96%E5%88%9D%E5%B9%B4%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AB%9E%E4%BA%89
+链接：https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%80%83%E7%94%9F%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A4%A7%E8%A7%84%E6%A8%A1AI%E4%BD%9C%E5%BC%8A
 
-### N12｜Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响
+### N11｜Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787017
+
+### N12｜创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨
+
+平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
+
+链接：https://wallstreetcn.com/articles/3786957
 
 ### N13｜大学应有的模样｜大学要教学生怎么使用AI算力
 
@@ -169,11 +169,11 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://wallstreetcn.com/articles/3786944
 
-### N15｜创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨
+### N15｜出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%
 
-平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3786957
+链接：https://wallstreetcn.com/articles/3787038
 
 ### N16｜gemini 新用户黑五优惠开始了吗？
 
@@ -187,11 +187,11 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://www.cls.cn/detail/2548337
 
-### N18｜出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%
+### N18｜英伟达为芯片植入定位，董事会“清洗”在即
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787038
+链接：https://wallstreetcn.com/articles/3787039
 
 ### N19｜大学应有的模样｜AI时代，理工科会“专业消亡”吗？
 
@@ -199,17 +199,17 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://www.thepaper.cn/newsDetail_forward_34589549
 
-### N20｜摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件
+### N20｜Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787010
+
+### N21｜摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3786946
-
-### N21｜英伟达为芯片植入定位，董事会“清洗”在即
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787039
 
 ### N22｜新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限
 
@@ -217,11 +217,11 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://www.thepaper.cn/newsDetail_forward_34597691
 
-### N23｜Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管
+### N23｜5天涨30%！Anthropic股价急涨背后：ARR超预期还是加密技术突破？
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787010
+链接：https://wallstreetcn.com/articles/3787041
 
 ### N24｜菲尔兹奖得主邓煜称「AI 就像无人驾驶，人不在车上就毫无意义」，如何理解人与 AI 的主次关系？
 
@@ -241,17 +241,17 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://www.cls.cn/detail/2548698
 
-### N27｜5天涨30%！Anthropic股价急涨背后：ARR超预期还是加密技术突破？
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787041
-
-### N28｜特朗普：英伟达将推两款新芯片、性能或超Blackwell，黄仁勋是“天才”
+### N27｜特朗普：英伟达将推两款新芯片、性能或超Blackwell，黄仁勋是“天才”
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3786965
+
+### N28｜ChatGPT发布四周年
+
+平台：bilibili 热搜；榜单排名：11；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=ChatGPT%E5%8F%91%E5%B8%83%E5%9B%9B%E5%91%A8%E5%B9%B4
 
 ### N29｜灭霸AI二创带火富兰克林娃娃吧
 
@@ -319,23 +319,23 @@ Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clips
 
 链接：https://www.toutiao.com/trending/7714247471349632566/
 
-### N40｜AI再攻克部分拓展黎曼猜想
+### N40｜美AI巨头罕见一致同意推迟模型训练
+
+平台：微博；榜单排名：24；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%23%E7%BE%8EAI%E5%B7%A8%E5%A4%B4%E7%BD%95%E8%A7%81%E4%B8%80%E8%87%B4%E5%90%8C%E6%84%8F%E6%8E%A8%E8%BF%9F%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83%23
+
+### N41｜AI再攻克部分拓展黎曼猜想
 
 平台：bilibili 热搜；榜单排名：25；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=AI%E5%86%8D%E6%94%BB%E5%85%8B%E9%83%A8%E5%88%86%E6%8B%93%E5%B1%95%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3
 
-### N41｜部分腿式机器人相关物项出口受管制
+### N42｜部分腿式机器人相关物项出口受管制
 
 平台：今日头条；榜单排名：25；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7713933192922857515/
-
-### N42｜英伟达要求服务商核验芯片定位
-
-平台：微博；榜单排名：25；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%A6%81%E6%B1%82%E6%9C%8D%E5%8A%A1%E5%95%86%E6%A0%B8%E9%AA%8C%E8%8A%AF%E7%89%87%E5%AE%9A%E4%BD%8D%23
 
 ### N43｜中国制造如何应对AI转型浪潮
 
