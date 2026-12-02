@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-02
 
-数据生成时间：2026-12-02T22:06:43+08:00（北京时间）
+数据生成时间：2026-12-02T22:36:19+08:00（北京时间）
 
-AI HOT：12 条；TrendRadar：56 条 AI 相关热点。
+AI HOT：12 条；TrendRadar：55 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -139,29 +139,29 @@ Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内
 
 链接：https://www.zhihu.com/question/2111195290569131837
 
-### N4｜DeepSeek为什么坚持国产化
-
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96
-
-### N5｜英伟达携供应链巨头加码制造布局 合力推进5000亿美元算力基建计划
+### N4｜英伟达携供应链巨头加码制造布局 合力推进5000亿美元算力基建计划
 
 平台：财联社热门；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2549835
 
-### N6｜英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨
+### N5｜英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨
 
 平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3787069
 
-### N7｜如何看待 V2EX 爆出阿里云官方 CLI 在服务端返回一段伪装成报错的提示词注入诱导 AI 上报用户隐私信息？
+### N6｜如何看待 V2EX 爆出阿里云官方 CLI 在服务端返回一段伪装成报错的提示词注入诱导 AI 上报用户隐私信息？
 
 平台：知乎；榜单排名：3；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2111292153834033889
+
+### N7｜DeepSeek交出国产芯片最需要的命脉
+
+平台：今日头条；榜单排名：4；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7714661238466154038/
 
 ### N8｜Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响
 
@@ -169,35 +169,35 @@ Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内
 
 链接：https://wallstreetcn.com/articles/3787017
 
-### N9｜英伟达芯片租赁价据悉暴跌高达40% “大空头”伯里：恐怕还要跌！
+### N9｜腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？
+
+平台：知乎；榜单排名：4；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2111209674884256712
+
+### N10｜英伟达芯片租赁价据悉暴跌高达40% “大空头”伯里：恐怕还要跌！
 
 平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2549622
 
-### N10｜大学应有的模样｜AI时代，理工科会“专业消亡”吗？
+### N11｜大学应有的模样｜AI时代，理工科会“专业消亡”吗？
 
 平台：澎湃新闻；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34589549
 
-### N11｜AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌
+### N12｜AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3786985
 
-### N12｜黄仁勋国会闭门作证前声明：否认泄露英伟达机密，称开放模型对美国AI领导地位至关重要
+### N13｜黄仁勋国会闭门作证前声明：否认泄露英伟达机密，称开放模型对美国AI领导地位至关重要
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787114
-
-### N13｜DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？
-
-平台：知乎；榜单排名：5；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111232289988244549
 
 ### N14｜【焦点复盘】三大指数全天缩量反弹，全市场超3800股飘红，DeepSeek开源引爆华为算力链
 
@@ -253,47 +253,47 @@ Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek%E5%BC%80%E6%BA%90%E7%94%9F%E4%BA%A7%E7%BA%A7%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81
 
-### N23｜用AI拍60分钟英雄怪兽长片
-
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%8B%8D60%E5%88%86%E9%92%9F%E8%8B%B1%E9%9B%84%E6%80%AA%E5%85%BD%E9%95%BF%E7%89%87
-
-### N24｜解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远
+### N23｜解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远
 
 平台：澎湃新闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34593285
 
-### N25｜出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%
+### N24｜出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787038
 
-### N26｜AI毁了破折号
-
-平台：微博；榜单排名：8；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=AI%E6%AF%81%E4%BA%86%E7%A0%B4%E6%8A%98%E5%8F%B7
-
-### N27｜腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？
+### N25｜DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？
 
 平台：知乎；榜单排名：8；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111209674884256712
+链接：https://www.zhihu.com/question/2111232289988244549
 
-### N28｜DeepSeek引发的暴涨
+### N26｜用AI拍60分钟英雄怪兽长片
+
+平台：bilibili 热搜；榜单排名：9；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%8B%8D60%E5%88%86%E9%92%9F%E8%8B%B1%E9%9B%84%E6%80%AA%E5%85%BD%E9%95%BF%E7%89%87
+
+### N27｜DeepSeek引发的暴涨
 
 平台：凤凰网；榜单排名：9；实际出现快照数：1。
 
 链接：https://finance.ifeng.com/c/8yWyMi0e7V7
 
-### N29｜英伟达为芯片植入定位，董事会“清洗”在即
+### N28｜英伟达为芯片植入定位，董事会“清洗”在即
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787039
+
+### N29｜黄仁勋听证风波扰动AI交易，美股盘前科技股普跌，标普500涨0.2%，黄金站上3660美元
+
+平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787163
 
 ### N30｜网络安全的“疫情时刻”来了！SemiAnalysis：AI导致漏洞激增，企业修复能力面临考验
 
@@ -301,11 +301,11 @@ Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内
 
 链接：https://wallstreetcn.com/articles/3787064
 
-### N31｜黄仁勋听证风波扰动AI交易，美股盘前科技股普跌，标普500涨0.2%，黄金站上3660美元
+### N31｜AI毁了破折号
 
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+平台：微博；榜单排名：10；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787163
+链接：https://s.weibo.com/weibo?q=AI%E6%AF%81%E4%BA%86%E7%A0%B4%E6%8A%98%E5%8F%B7
 
 ### N32｜谢娜全平台删除争议AI图
 
@@ -319,142 +319,136 @@ Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内
 
 链接：https://www.cls.cn/detail/2549690
 
-### N34｜机器人出口新规发布：腿式机器人出口管制精准划红线，民用轻型产品不受影响
+### N34｜DeepSeek为什么坚持国产化
+
+平台：bilibili 热搜；榜单排名：13；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96
+
+### N35｜机器人出口新规发布：腿式机器人出口管制精准划红线，民用轻型产品不受影响
 
 平台：财联社热门；榜单排名：13；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2549864
 
-### N35｜“词元、手搓”入选2026年十大流行语：人工智能，已成为时代的语义背景
+### N36｜“词元、手搓”入选2026年十大流行语：人工智能，已成为时代的语义背景
 
 平台：澎湃新闻；榜单排名：15；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34599787
 
-### N36｜邓煜称很难再有「纯人」获菲尔兹奖，将全力阻止把一切问题都交给 AI，你怎么看他的观点？
+### N37｜科学家借助AI发现天然风味配方，让无醇饮料喝出“真酒感”
 
-平台：知乎；榜单排名：15；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：16；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111128912541520612
+链接：https://www.thepaper.cn/newsDetail_forward_34601292
 
-### N37｜18岁少年搭建的AI数学平台有多强
+### N38｜18岁少年搭建的AI数学平台有多强
 
 平台：bilibili 热搜；榜单排名：17；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=18%E5%B2%81%E5%B0%91%E5%B9%B4%E6%90%AD%E5%BB%BA%E7%9A%84AI%E6%95%B0%E5%AD%A6%E5%B9%B3%E5%8F%B0%E6%9C%89%E5%A4%9A%E5%BC%BA
 
-### N38｜AI短剧走红为什么仍在亏本
-
-平台：bilibili 热搜；榜单排名：17；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%9F%AD%E5%89%A7%E8%B5%B0%E7%BA%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E5%9C%A8%E4%BA%8F%E6%9C%AC
-
-### N39｜DeepSeek推理验证昇腾950DT
-
-平台：今日头条；榜单排名：17；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7714628489361493546/
-
-### N40｜英伟达准备把整柜超算塞进火箭上天
+### N39｜英伟达准备把整柜超算塞进火箭上天
 
 平台：今日头条；榜单排名：17；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7714333963736583689/
 
-### N41｜韩国考生为何能大规模AI作弊
+### N40｜韩国考生为何能大规模AI作弊
 
 平台：bilibili 热搜；榜单排名：18；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%80%83%E7%94%9F%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A4%A7%E8%A7%84%E6%A8%A1AI%E4%BD%9C%E5%BC%8A
 
-### N42｜科学家借助AI发现天然风味配方，让无醇饮料喝出“真酒感”
-
-平台：澎湃新闻；榜单排名：18；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34601292
-
-### N43｜如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？
+### N41｜如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？
 
 平台：知乎；榜单排名：18；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2111025423232586210
 
-### N44｜AI已“攻破”密码学？专家：不应道听途说，但需正视大模型正在加速冲击密码学的根基
+### N42｜邓煜称很难再有「纯人」获菲尔兹奖，将全力阻止把一切问题都交给 AI，你怎么看他的观点？
+
+平台：知乎；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2111128912541520612
+
+### N43｜AI已“攻破”密码学？专家：不应道听途说，但需正视大模型正在加速冲击密码学的根基
 
 平台：澎湃新闻；榜单排名：19；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34600538
 
-### N45｜灭霸AI二创带火富兰克林娃娃吧
+### N44｜灭霸AI二创带火富兰克林娃娃吧
 
 平台：贴吧；榜单排名：19；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
 
-### N46｜Deepseek 目前还在用 flash/pro 做产品后缀，有没有什么更有格调的代号？
+### N45｜Deepseek 目前还在用 flash/pro 做产品后缀，有没有什么更有格调的代号？
 
 平台：知乎；榜单排名：19；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2110864091229188991
 
-### N47｜美国210万未成年人AI聊天记录将拍卖
+### N46｜美国210万未成年人AI聊天记录将拍卖
 
 平台：百度热搜；榜单排名：21；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD210%E4%B8%87%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BAAI%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E5%B0%86%E6%8B%8D%E5%8D%96
 
-### N48｜AI狂飙的4年都发生了什么
+### N47｜AI狂飙的4年都发生了什么
 
 平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88
 
-### N49｜狂刷100多部AI短剧后脸盲了
+### N48｜狂刷100多部AI短剧后脸盲了
 
 平台：百度热搜；榜单排名：23；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=%E7%8B%82%E5%88%B7100%E5%A4%9A%E9%83%A8AI%E7%9F%AD%E5%89%A7%E5%90%8E%E8%84%B8%E7%9B%B2%E4%BA%86
 
-### N50｜AI制作武器大师贾克斯皮肤转场
-
-平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E5%88%B6%E4%BD%9C%E6%AD%A6%E5%99%A8%E5%A4%A7%E5%B8%88%E8%B4%BE%E5%85%8B%E6%96%AF%E7%9A%AE%E8%82%A4%E8%BD%AC%E5%9C%BA
-
-### N51｜吧友被DeepSeek封禁100年
+### N49｜吧友被DeepSeek封禁100年
 
 平台：贴吧；榜单排名：23；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4&topic_id=28370551
 
-### N52｜20万块英伟达GPU为何落子以色列
+### N50｜20万块英伟达GPU为何落子以色列
 
 平台：今日头条；榜单排名：24；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7714305090554695222/
 
-### N53｜吧友反问AI是否懂人味
+### N51｜AI短剧走红为什么仍在亏本
+
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=AI%E7%9F%AD%E5%89%A7%E8%B5%B0%E7%BA%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E5%9C%A8%E4%BA%8F%E6%9C%AC
+
+### N52｜吧友反问AI是否懂人味
 
 平台：贴吧；榜单排名：27；实际出现快照数：2。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3&topic_id=28370365
 
-### N54｜郑强：外部压力逼出中国AI自主突围
+### N53｜郑强：外部压力逼出中国AI自主突围
 
 平台：今日头条；榜单排名：28；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7713411794211258378/
 
-### N55｜全网爆火AI短剧工作流全公开
+### N54｜全网爆火AI短剧工作流全公开
 
 平台：抖音；榜单排名：29；实际出现快照数：1。
 
 链接：https://www.douyin.com/hot/2773067
 
-### N56｜英伟达等拟在美生产5000亿美元AI设施
+### N55｜英伟达等拟在美生产5000亿美元AI设施
 
 平台：今日头条；榜单排名：29；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7714274478390149641/
 
-核对：AI HOT 12 条；TrendRadar 56 条。
+核对：AI HOT 12 条；TrendRadar 55 条。
