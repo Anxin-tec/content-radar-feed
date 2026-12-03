@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-04
 
-数据生成时间：2026-12-04T02:27:56+08:00（北京时间）
+数据生成时间：2026-12-04T03:03:06+08:00（北京时间）
 
-AI HOT：11 条；TrendRadar：19 条 AI 相关热点。
+AI HOT：11 条；TrendRadar：18 条 AI 相关热点。
 实际采集快照：1 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -114,29 +114,29 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？
-
-平台：知乎；榜单排名：1；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111808670300364928
-
-### N2｜国会“拷问”未完，黄仁勋意外现身GTC：打趣缺席英伟达两周，力推太空数据中心与美国制造
+### N1｜国会“拷问”未完，黄仁勋意外现身GTC：打趣缺席英伟达两周，力推太空数据中心与美国制造
 
 平台：华尔街见闻；榜单排名：2；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787214
 
-### N3｜DeepSeek跑上昇腾，国产算力替代还要闯几关？
+### N2｜DeepSeek跑上昇腾，国产算力替代还要闯几关？
 
 平台：财联社热门；榜单排名：3；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2552377
 
-### N4｜翟东升：美国梭哈AI，其他方面乏善可陈，有点赌国运的意思
+### N3｜翟东升：美国梭哈AI，其他方面乏善可陈，有点赌国运的意思
 
 平台：凤凰网；榜单排名：3；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8yYhRv4HyFH
+
+### N4｜怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？
+
+平台：知乎；榜单排名：3；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2111808670300364928
 
 ### N5｜美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的
 
@@ -144,11 +144,11 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://wallstreetcn.com/articles/3787274
 
-### N6｜爱情公寓AI短片作者向娄艺潇道歉
+### N6｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
 
-平台：微博；榜单排名：5；实际出现快照数：1。
+平台：知乎；榜单排名：5；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23
+链接：https://www.zhihu.com/question/2111927121010620037
 
 ### N7｜AI安全恐慌席卷币圈！比特币重挫11%创两年新低，多头遭遇“集体屠杀”
 
@@ -168,35 +168,35 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://wallstreetcn.com/articles/3787163
 
-### N10｜AI留给密码学的时间不多了
+### N10｜爱情公寓AI短片作者向娄艺潇道歉
 
-平台：百度热搜；榜单排名：8；实际出现快照数：1。
+平台：微博；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86
+链接：https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23
 
-### N11｜AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？
+### N11｜后AI时代如何衡量人的价值
+
+平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E5%90%8EAI%E6%97%B6%E4%BB%A3%E5%A6%82%E4%BD%95%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC
+
+### N12｜AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？
 
 平台：知乎；榜单排名：8；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2072279665423673173
 
-### N12｜“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻
+### N13｜AI留给密码学的时间不多了
+
+平台：百度热搜；榜单排名：9；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86
+
+### N14｜“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787269
-
-### N13｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
-
-平台：知乎；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111927121010620037
-
-### N14｜后AI时代如何衡量人的价值
-
-平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E5%90%8EAI%E6%97%B6%E4%BB%A3%E5%A6%82%E4%BD%95%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC
 
 ### N15｜国模+国芯再突破：DeepSeek昇腾推理开源 国产算力生态进展几何？
 
@@ -212,7 +212,7 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 ### N17｜王兴兴：人已经打不过机器人了
 
-平台：今日头条；榜单排名：25；实际出现快照数：1。
+平台：今日头条；榜单排名：17；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7713937239805526059/
 
@@ -222,10 +222,4 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
 
-### N19｜人类最复杂的密码体系或被AI攻破
-
-平台：今日头条；榜单排名：29；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7715047764672908838/
-
-核对：AI HOT 11 条；TrendRadar 19 条。
+核对：AI HOT 11 条；TrendRadar 18 条。
