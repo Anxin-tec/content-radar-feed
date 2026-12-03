@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-04
 
-数据生成时间：2026-12-04T03:03:06+08:00（北京时间）
+数据生成时间：2026-12-04T03:56:20+08:00（北京时间）
 
-AI HOT：11 条；TrendRadar：18 条 AI 相关热点。
+AI HOT：9 条；TrendRadar：20 条 AI 相关热点。
 实际采集快照：1 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -94,37 +94,19 @@ Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184
 原文：https://x.com/joshwoodward/status/2128229982975689048
 收录页：https://aihot.news/items/rwk3pz40azp5tgk42sevckodh
 
-### A10｜Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击
-
-Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
-
-来源：X：Perplexity (@perplexity_ai)；发布时间：2026-12-02T19:18:39Z
-
-原文：https://x.com/perplexity_ai/status/2128207233553186972
-收录页：https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613
-
-### A11｜CMU 发布 Safety Nudges 浏览器扩展，实时提示 ChatGPT 与 Claude 对话中的安全风险
-
-CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM 审查用户与 ChatGPT、Claude 的最新对话，按 14 类问题（如过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出带证据片段和风险等级的提示。
-
-来源：CMU：Machine Learning Blog；发布时间：2026-12-02T19:12:47Z
-
-原文：https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/
-收录页：https://aihot.news/items/qic7e801g4tes4ut069vhgixi
-
 ## TrendRadar 完整 AI 热点
 
-### N1｜国会“拷问”未完，黄仁勋意外现身GTC：打趣缺席英伟达两周，力推太空数据中心与美国制造
+### N1｜DeepSeek跑上昇腾，国产算力替代还要闯几关？
+
+平台：财联社热门；榜单排名：2；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2552377
+
+### N2｜国会“拷问”未完，黄仁勋意外现身GTC：打趣缺席英伟达两周，力推太空数据中心与美国制造
 
 平台：华尔街见闻；榜单排名：2；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787214
-
-### N2｜DeepSeek跑上昇腾，国产算力替代还要闯几关？
-
-平台：财联社热门；榜单排名：3；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2552377
 
 ### N3｜翟东升：美国梭哈AI，其他方面乏善可陈，有点赌国运的意思
 
@@ -132,11 +114,11 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://news.ifeng.com/c/8yYhRv4HyFH
 
-### N4｜怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？
+### N4｜老师带学生做AI短剧8个月做出40部
 
-平台：知乎；榜单排名：3；实际出现快照数：1。
+平台：今日头条；榜单排名：5；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111808670300364928
+链接：https://www.toutiao.com/trending/7715034459884110345/
 
 ### N5｜美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的
 
@@ -144,11 +126,11 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://wallstreetcn.com/articles/3787274
 
-### N6｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
+### N6｜怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？
 
 平台：知乎；榜单排名：5；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111927121010620037
+链接：https://www.zhihu.com/question/2111808670300364928
 
 ### N7｜AI安全恐慌席卷币圈！比特币重挫11%创两年新低，多头遭遇“集体屠杀”
 
@@ -174,35 +156,35 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23
 
-### N11｜后AI时代如何衡量人的价值
-
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E5%90%8EAI%E6%97%B6%E4%BB%A3%E5%A6%82%E4%BD%95%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC
-
-### N12｜AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？
+### N11｜AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？
 
 平台：知乎；榜单排名：8；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2072279665423673173
 
-### N13｜AI留给密码学的时间不多了
-
-平台：百度热搜；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86
-
-### N14｜“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻
+### N12｜“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787269
 
-### N15｜国模+国芯再突破：DeepSeek昇腾推理开源 国产算力生态进展几何？
+### N13｜国模+国芯再突破：DeepSeek昇腾推理开源 国产算力生态进展几何？
 
-平台：财联社热门；榜单排名：11；实际出现快照数：1。
+平台：财联社热门；榜单排名：10；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2552266
+
+### N14｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
+
+平台：知乎；榜单排名：10；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2111927121010620037
+
+### N15｜AI留给密码学的时间不多了
+
+平台：百度热搜；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86
 
 ### N16｜Anthropic IPO 最大输家被指为 OpenAI，为何 OpenAI 营收过千亿却融不到 200 亿美元？
 
@@ -210,16 +192,28 @@ CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM �
 
 链接：https://www.zhihu.com/question/2111121250416326341
 
-### N17｜王兴兴：人已经打不过机器人了
+### N17｜后AI时代如何衡量人的价值
 
-平台：今日头条；榜单排名：17；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：20；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E5%90%8EAI%E6%97%B6%E4%BB%A3%E5%A6%82%E4%BD%95%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC
+
+### N18｜AI攻破了加密市场的心理防线？比特币跌超13%，近26万人爆仓
+
+平台：澎湃新闻；榜单排名：20；实际出现快照数：1。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34618476
+
+### N19｜王兴兴：人已经打不过机器人了
+
+平台：今日头条；榜单排名：23；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7713937239805526059/
 
-### N18｜灭霸AI二创带火富兰克林娃娃吧
+### N20｜灭霸AI二创带火富兰克林娃娃吧
 
 平台：贴吧；榜单排名：26；实际出现快照数：1。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
 
-核对：AI HOT 11 条；TrendRadar 18 条。
+核对：AI HOT 9 条；TrendRadar 20 条。
