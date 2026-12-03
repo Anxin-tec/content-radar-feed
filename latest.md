@@ -1,457 +1,231 @@
-# AI 日报｜2026-12-02
+# AI 日报｜2026-12-04
 
-数据生成时间：2026-12-02T23:45:54+08:00（北京时间）
+数据生成时间：2026-12-04T02:27:56+08:00（北京时间）
 
-AI HOT：13 条；TrendRadar：54 条 AI 相关热点。
-实际采集快照：3 个；平台：11 个。
+AI HOT：11 条；TrendRadar：19 条 AI 相关热点。
+实际采集快照：1 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
+
+采集说明：历史时段未齐或曾有部分平台采集失败；当前来源可用性见下方状态。后续完整采集恢复可用性，仍保留历史不完整记录。单次采集不能据此判断热度升降。
 
 来源状态：AI HOT=live；TrendRadar=live。
 
 ## AI HOT 完整资讯
 
-### A1｜BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码
+### A1｜Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言
 
-BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。
+Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。
 
-来源：BAIR：Berkeley AI Research Blog；发布时间：2026-12-02T09:00:00Z
+来源：Microsoft AI：官方博客（RSS）；发布时间：2026-12-03T17:02:08Z
 
-原文：未提供
-收录页：https://aihot.news/items/aluxkmd4dbekjysemas39mie5
+原文：https://microsoft.ai/news/mai-transcribe-2-5/
+收录页：https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0
 
-### A2｜Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈
+### A2｜面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型
 
-Addy Osmani 发表长文，认为当下模型能力足以支撑比大多数人设定高 10 到 100 倍的目标，限制往往来自人和模型自身的保守预估。
+面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。
 
-来源：X：Addy Osmani (@addyosmani)；发布时间：2026-12-02T07:19:48Z
+来源：X：面壁智能 OpenBMB (@OpenBMB)；发布时间：2026-12-03T13:30:20Z
 
-原文：https://x.com/addyosmani/status/2128026328871952420
-收录页：https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe
+原文：https://x.com/OpenBMB/status/2128481966773452987
+收录页：https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68
 
-### A3｜Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文
+### A3｜国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变
 
-Latent Space 的 AINews 期刊汇总 12 月 1 日动态。
+国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。
 
-来源：Latent Space（RSS）；发布时间：2026-12-02T00:02:51Z
+来源：IT之家·人工智能；发布时间：2026-12-03T13:04:21.063000Z
 
-原文：https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
-收录页：https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p
+原文：https://www.ithome.com/1/036/607.htm
+收录页：https://aihot.news/items/cixfia95kxof1q17n10fzpls1
 
-### A4｜OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本
+### A4｜Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力
 
-OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。
+Ai2 发布 Molmo 3，一个开放权重、数据和代码的视觉语言模型家族，包含 4B 和 8B 两个规格，将场景几何理解、3D 定位与空间和具身推理结合，同时保留 Molmo 2 的图像与视频理解能力。
 
-来源：OpenRouter：Announcements（RSS）；发布时间：2026-12-02T00:00:00Z
+来源：Ai2 / Allen Institute for AI（RSS）；发布时间：2026-12-03T08:00:00Z
 
-原文：https://openrouter.ai/blog/insights/rag-vs-cag/
-收录页：https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju
+原文：https://allenai.org/blog/molmo3
+收录页：https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor
 
-### A5｜OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力
+### A5｜MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文
 
-OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。
+MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。
 
-来源：OpenAI 官网动态；发布时间：2026-12-02T00:00:00Z
+来源：MiniMax GitHub；发布时间：2026-12-03T07:05:26Z
 
-原文：https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
-收录页：https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g
+原文：https://github.com/MiniMax-AI/MiniMax-M4
+收录页：https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2
 
-### A6｜OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%
+### A6｜NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实
 
-OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。
+Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。
 
-来源：OpenRouter：Announcements（RSS）；发布时间：2026-12-02T00:00:00Z
+来源：Latent Space（RSS）；发布时间：2026-12-03T06:03:43Z
 
-原文：https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/
-收录页：https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk
+原文：https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/
+收录页：https://aihot.news/items/ad61oe340jk6j3nh81x1591d0
 
-### A7｜Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型
+### A7｜Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型
 
-Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。
+Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。
 
-来源：X：Artificial Analysis (@ArtificialAnlys)；发布时间：2026-12-01T21:40:42Z
+来源：Black Forest Labs：Blog（网页）；发布时间：2026-12-03T00:00:00Z
 
-原文：https://x.com/ArtificialAnlys/status/2127880592868229498
-收录页：https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp
+原文：https://bfl.ai/blog/flux-3-1
+收录页：https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs
 
-### A8｜破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据
+### A8｜Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用
 
-破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。
+Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。
 
-来源：TechCrunch：AI（RSS）；发布时间：2026-12-01T21:21:29Z
+来源：Google Research：Blog（网页）；发布时间：2026-12-03T00:00:00Z
 
-原文：https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
-收录页：https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6
+原文：https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
+收录页：https://aihot.news/items/naglf45177cbsywvvtc98aeq8
 
-### A9｜The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%
+### A9｜Gemini 任务代办功能免费扩展至 184 个国家和地区
 
-据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。
+Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。
 
-来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-12-01T20:34:37Z
+来源：X：Josh Woodward (@joshwoodward, Google Labs VP)；发布时间：2026-12-02T20:49:03Z
 
-原文：https://x.com/rohanpaul_ai/status/2127863965296595330
-收录页：https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq
+原文：https://x.com/joshwoodward/status/2128229982975689048
+收录页：https://aihot.news/items/rwk3pz40azp5tgk42sevckodh
 
-### A10｜Google DeepMind 开源 CellGemma 细胞响应预测模型
+### A10｜Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击
 
-Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。
+Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
 
-来源：Google DeepMind：Blog（RSS）；发布时间：2026-12-01T17:01:46Z
+来源：X：Perplexity (@perplexity_ai)；发布时间：2026-12-02T19:18:39Z
 
-原文：https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
-收录页：https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2
+原文：https://x.com/perplexity_ai/status/2128207233553186972
+收录页：https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613
 
-### A11｜Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能
+### A11｜CMU 发布 Safety Nudges 浏览器扩展，实时提示 ChatGPT 与 Claude 对话中的安全风险
 
-Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。
+CMU 团队推出 Safety Nudges Chrome 扩展，用不同供应商的外部 LLM 审查用户与 ChatGPT、Claude 的最新对话，按 14 类问题（如过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出带证据片段和风险等级的提示。
 
-来源：Google DeepMind：Blog（RSS）；发布时间：2026-12-01T16:58:29Z
+来源：CMU：Machine Learning Blog；发布时间：2026-12-02T19:12:47Z
 
-原文：https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
-收录页：https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x
-
-### A12｜OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案
-
-OpenAI 宣布扩大与 AWS 的合作，将 Cyber 模型接入 Amazon Bedrock，面向企业网络安全防御与 AI 落地。符合条件的 AWS 客户可通过 Daybreak Red 使用 GPT‑6 Cyber，通过 Daybreak Blue 使用 GPT‑6 Sol 和 GPT‑6 Luna 测试防御，GPT‑6.2 Cyber 即将上线 Bedrock。
-
-来源：OpenAI 官网动态；发布时间：2026-12-01T16:30:00Z
-
-原文：https://openai.com/index/openai-aws-reinvent-2026
-收录页：https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh
-
-### A13｜Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务
-
-Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。
-
-来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-01T16:17:17Z
-
-原文：https://x.com/adocomplete/status/2127799202994405826
-收录页：https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y
+原文：https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/
+收录页：https://aihot.news/items/qic7e801g4tes4ut069vhgixi
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜英伟达链欢腾大涨！算力巨头GTC大会前连发15条公告
+### N1｜怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？
 
-平台：财联社热门；榜单排名：1；实际出现快照数：2。
+平台：知乎；榜单排名：1；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2549965
+链接：https://www.zhihu.com/question/2111808670300364928
 
-### N2｜黄仁勋“复仇”？英伟达据称考虑撤换董事
+### N2｜国会“拷问”未完，黄仁勋意外现身GTC：打趣缺席英伟达两周，力推太空数据中心与美国制造
 
-平台：华尔街见闻；榜单排名：1；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：2；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787020
+链接：https://wallstreetcn.com/articles/3787214
 
-### N3｜如何看待 DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服务？
+### N3｜DeepSeek跑上昇腾，国产算力替代还要闯几关？
 
-平台：知乎；榜单排名：1；实际出现快照数：2。
+平台：财联社热门；榜单排名：3；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111195290569131837
+链接：https://www.cls.cn/detail/2552377
 
-### N4｜如何看待 V2EX 爆出阿里云官方 CLI 在服务端返回一段伪装成报错的提示词注入诱导 AI 上报用户隐私信息？
+### N4｜翟东升：美国梭哈AI，其他方面乏善可陈，有点赌国运的意思
 
-平台：知乎；榜单排名：2；实际出现快照数：1。
+平台：凤凰网；榜单排名：3；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111292153834033889
+链接：https://news.ifeng.com/c/8yYhRv4HyFH
 
-### N5｜英伟达携供应链巨头加码制造布局 合力推进5000亿美元算力基建计划
-
-平台：财联社热门；榜单排名：3；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2549835
-
-### N6｜英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨
-
-平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787069
-
-### N7｜Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响
-
-平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3787017
-
-### N8｜英伟达芯片租赁价据悉暴跌高达40% “大空头”伯里：恐怕还要跌！
-
-平台：财联社热门；榜单排名：5；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2549622
-
-### N9｜大学应有的模样｜AI时代，理工科会“专业消亡”吗？
-
-平台：澎湃新闻；榜单排名：5；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34589549
-
-### N10｜AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌
-
-平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3786985
-
-### N11｜黄仁勋国会闭门作证前声明：否认泄露英伟达机密，称开放模型对美国AI领导地位至关重要
+### N5｜美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787114
+链接：https://wallstreetcn.com/articles/3787274
 
-### N12｜【焦点复盘】三大指数全天缩量反弹，全市场超3800股飘红，DeepSeek开源引爆华为算力链
+### N6｜爱情公寓AI短片作者向娄艺潇道歉
 
-平台：财联社热门；榜单排名：6；实际出现快照数：1。
+平台：微博；榜单排名：5；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2550901
+链接：https://s.weibo.com/weibo?q=%23%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93AI%E7%9F%AD%E7%89%87%E4%BD%9C%E8%80%85%E5%90%91%E5%A8%84%E8%89%BA%E6%BD%87%E9%81%93%E6%AD%89%23
 
-### N13｜【焦点复盘】创业板指缩量跌2.88%，华为算力链分歧加剧，大批高位人气股遭遇跌停
+### N7｜AI安全恐慌席卷币圈！比特币重挫11%创两年新低，多头遭遇“集体屠杀”
 
-平台：财联社热门；榜单排名：6；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2549672
+链接：https://wallstreetcn.com/articles/3787285
 
-### N14｜新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限
+### N8｜AI女主米珂穿搭走进现实
 
-平台：澎湃新闻；榜单排名：6；实际出现快照数：2。
+平台：抖音；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34597691
+链接：https://www.douyin.com/hot/2778987
 
-### N15｜美股三大期指小幅走高 黄仁勋被质询前英伟达走强 | 今夜看点
-
-平台：财联社热门；榜单排名：7；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2550031
-
-### N16｜“国会山股神”再现？美国议员妻子赶在英伟达暴跌前卡点卖出股票
-
-平台：凤凰网；榜单排名：7；实际出现快照数：2。
-
-链接：https://original.ifeng.com/c/8yVLmTz20bO
-
-### N17｜DeepSeek披露，昇腾950DT推理性能约为B200四成
+### N9｜黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787164
-
-### N18｜GTC大会重磅布局：英伟达连发15篇公告，加码AI推理、太空算力与美国本土制造......
-
-平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3787083
-
-### N19｜DeepSeek开源生产级推理代码
-
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=DeepSeek%E5%BC%80%E6%BA%90%E7%94%9F%E4%BA%A7%E7%BA%A7%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81
-
-### N20｜【每日收评】科创50指数涨近2%，全市场逾百股涨超9%，国产算力链持续爆发
-
-平台：财联社热门；榜单排名：8；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2550789
-
-### N21｜解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远
-
-平台：澎湃新闻；榜单排名：8；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34593285
-
-### N22｜出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3787038
-
-### N23｜黄仁勋听证风波扰动AI交易，美股盘前科技股普跌，标普500涨0.2%，黄金站上3660美元
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
-
 链接：https://wallstreetcn.com/articles/3787163
 
-### N24｜DeepSeek引发的暴涨
+### N10｜AI留给密码学的时间不多了
 
-平台：凤凰网；榜单排名：9；实际出现快照数：1。
+平台：百度热搜；榜单排名：8；实际出现快照数：1。
 
-链接：https://finance.ifeng.com/c/8yWyMi0e7V7
+链接：https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86
 
-### N25｜英伟达为芯片植入定位，董事会“清洗”在即
+### N11｜AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
+平台：知乎；榜单排名：8；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787039
+链接：https://www.zhihu.com/question/2072279665423673173
 
-### N26｜DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？
+### N12｜“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻
+
+平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787269
+
+### N13｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
 
 平台：知乎；榜单排名：9；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111232289988244549
+链接：https://www.zhihu.com/question/2111927121010620037
 
-### N27｜巴菲特谢幕：为何长期投资理念在AI时代更显珍贵？
+### N14｜后AI时代如何衡量人的价值
 
-平台：财联社热门；榜单排名：10；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2551117
+链接：https://search.bilibili.com/all?keyword=%E5%90%8EAI%E6%97%B6%E4%BB%A3%E5%A6%82%E4%BD%95%E8%A1%A1%E9%87%8F%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC
 
-### N28｜网络安全的“疫情时刻”来了！SemiAnalysis：AI导致漏洞激增，企业修复能力面临考验
+### N15｜国模+国芯再突破：DeepSeek昇腾推理开源 国产算力生态进展几何？
 
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+平台：财联社热门；榜单排名：11；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787064
+链接：https://www.cls.cn/detail/2552266
 
-### N29｜谢娜全平台删除争议AI图
+### N16｜Anthropic IPO 最大输家被指为 OpenAI，为何 OpenAI 营收过千亿却融不到 200 亿美元？
 
-平台：微博；榜单排名：11；实际出现快照数：1。
+平台：知乎；榜单排名：14；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%23%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE%23
+链接：https://www.zhihu.com/question/2111121250416326341
 
-### N30｜英伟达最新人事安排引关注：新设首席合规官 要向黄仁勋汇报
+### N17｜王兴兴：人已经打不过机器人了
 
-平台：财联社热门；榜单排名：12；实际出现快照数：2。
+平台：今日头条；榜单排名：25；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2549690
+链接：https://www.toutiao.com/trending/7713937239805526059/
 
-### N31｜机器人出口新规发布：腿式机器人出口管制精准划红线，民用轻型产品不受影响
+### N18｜灭霸AI二创带火富兰克林娃娃吧
 
-平台：财联社热门；榜单排名：13；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2549864
-
-### N32｜腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？
-
-平台：知乎；榜单排名：13；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111209674884256712
-
-### N33｜“词元、手搓”入选2026年十大流行语：人工智能，已成为时代的语义背景
-
-平台：澎湃新闻；榜单排名：15；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34599787
-
-### N34｜18岁少年搭建的AI数学平台有多强
-
-平台：bilibili 热搜；榜单排名：17；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=18%E5%B2%81%E5%B0%91%E5%B9%B4%E6%90%AD%E5%BB%BA%E7%9A%84AI%E6%95%B0%E5%AD%A6%E5%B9%B3%E5%8F%B0%E6%9C%89%E5%A4%9A%E5%BC%BA
-
-### N35｜科学家借助AI发现天然风味配方，让无醇饮料喝出“真酒感”
-
-平台：澎湃新闻；榜单排名：17；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34601292
-
-### N36｜英伟达准备把整柜超算塞进火箭上天
-
-平台：今日头条；榜单排名：17；实际出现快照数：2。
-
-链接：https://www.toutiao.com/trending/7714333963736583689/
-
-### N37｜韩国考生为何能大规模AI作弊
-
-平台：bilibili 热搜；榜单排名：18；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%80%83%E7%94%9F%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A4%A7%E8%A7%84%E6%A8%A1AI%E4%BD%9C%E5%BC%8A
-
-### N38｜如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？
-
-平台：知乎；榜单排名：18；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2111025423232586210
-
-### N39｜AI已“攻破”密码学？专家：不应道听途说，但需正视大模型正在加速冲击密码学的根基
-
-平台：澎湃新闻；榜单排名：19；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34600538
-
-### N40｜Deepseek 目前还在用 flash/pro 做产品后缀，有没有什么更有格调的代号？
-
-平台：知乎；榜单排名：19；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2110864091229188991
-
-### N41｜灭霸AI二创带火富兰克林娃娃吧
-
-平台：贴吧；榜单排名：20；实际出现快照数：3。
+平台：贴吧；榜单排名：26；实际出现快照数：1。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
 
-### N42｜美出口管制会拖慢中国AI发展速度吗
-
-平台：今日头条；榜单排名：20；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7714519400623115817/
-
-### N43｜美国210万未成年人AI聊天记录将拍卖
-
-平台：百度热搜；榜单排名：21；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD210%E4%B8%87%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BAAI%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E5%B0%86%E6%8B%8D%E5%8D%96
-
-### N44｜AI狂飙的4年都发生了什么
-
-平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88
-
-### N45｜狂刷100多部AI短剧后脸盲了
-
-平台：百度热搜；榜单排名：23；实际出现快照数：2。
-
-链接：https://www.baidu.com/s?wd=%E7%8B%82%E5%88%B7100%E5%A4%9A%E9%83%A8AI%E7%9F%AD%E5%89%A7%E5%90%8E%E8%84%B8%E7%9B%B2%E4%BA%86
-
-### N46｜AI短剧走红为什么仍在亏本
-
-平台：bilibili 热搜；榜单排名：24；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%9F%AD%E5%89%A7%E8%B5%B0%E7%BA%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E5%9C%A8%E4%BA%8F%E6%9C%AC
-
-### N47｜吧友被DeepSeek封禁100年
-
-平台：贴吧；榜单排名：24；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4&topic_id=28370551
-
-### N48｜20万块英伟达GPU为何落子以色列
-
-平台：今日头条；榜单排名：24；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7714305090554695222/
-
-### N49｜DeepSeek交出国产芯片最需要的命脉
-
-平台：百度热搜；榜单排名：27；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89
-
-### N50｜DeepSeek为什么坚持国产化
-
-平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96
-
-### N51｜吧友反问AI是否懂人味
-
-平台：贴吧；榜单排名：27；实际出现快照数：2。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3&topic_id=28370365
-
-### N52｜郑强：外部压力逼出中国AI自主突围
-
-平台：今日头条；榜单排名：28；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7713411794211258378/
-
-### N53｜全网爆火AI短剧工作流全公开
-
-平台：抖音；榜单排名：29；实际出现快照数：1。
-
-链接：https://www.douyin.com/hot/2773067
-
-### N54｜英伟达等拟在美生产5000亿美元AI设施
+### N19｜人类最复杂的密码体系或被AI攻破
 
 平台：今日头条；榜单排名：29；实际出现快照数：1。
 
-链接：https://www.toutiao.com/trending/7714274478390149641/
+链接：https://www.toutiao.com/trending/7715047764672908838/
 
-核对：AI HOT 13 条；TrendRadar 54 条。
+核对：AI HOT 11 条；TrendRadar 19 条。
