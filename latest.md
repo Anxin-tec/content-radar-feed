@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-04
 
-数据生成时间：2026-12-04T19:14:34+08:00（北京时间）
+数据生成时间：2026-12-04T19:31:15+08:00（北京时间）
 
-AI HOT：16 条；TrendRadar：34 条 AI 相关热点。
+AI HOT：16 条；TrendRadar：35 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -337,23 +337,23 @@ Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司�
 
 链接：https://www.thepaper.cn/newsDetail_forward_34613757
 
-### N31｜娜扎这一段比AI还美
-
-平台：微博；榜单排名：19；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E5%A8%9C%E6%89%8E%E8%BF%99%E4%B8%80%E6%AE%B5%E6%AF%94AI%E8%BF%98%E7%BE%8E%23
-
-### N32｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
+### N31｜如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？
 
 平台：知乎；榜单排名：20；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2111927121010620037
 
-### N33｜王兴兴：人已经打不过机器人了
+### N32｜王兴兴：人已经打不过机器人了
 
 平台：今日头条；榜单排名：22；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7713937239805526059/
+
+### N33｜DeepSeek联手华为硬气
+
+平台：今日头条；榜单排名：26；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7714272308736720932/
 
 ### N34｜灭霸AI二创带火富兰克林娃娃吧
 
@@ -361,4 +361,10 @@ Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司�
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
 
-核对：AI HOT 16 条；TrendRadar 34 条。
+### N35｜AI能破解密码 我们存的钱还安全吗
+
+平台：今日头条；榜单排名：29；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7715368209410428459/
+
+核对：AI HOT 16 条；TrendRadar 35 条。
