@@ -1,8 +1,8 @@
-# AI 日报｜2026-12-05
+# AI 日报｜2026-12-06
 
-数据生成时间：2026-12-05T12:14:39+08:00（北京时间）
+数据生成时间：2026-12-06T06:49:53+08:00（北京时间）
 
-AI HOT：13 条；TrendRadar：32 条 AI 相关热点。
+AI HOT：4 条；TrendRadar：23 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -47,100 +47,19 @@ Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool
 原文：https://x.com/adocomplete/status/2128985231051120656
 收录页：https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu
 
-### A5｜SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH
-
-SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。
-
-来源：SemiAnalysis；发布时间：2026-12-04T22:19:30Z
-
-原文：https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things
-收录页：https://aihot.news/items/rdickp8zooc1r408faowh23p6
-
-### A6｜Amazon 发布 Chronos-3：用自然语言引导时间序列预测
-
-Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。
-
-来源：Amazon Science（RSS）；发布时间：2026-12-04T21:43:06Z
-
-原文：https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language
-收录页：https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp
-
-### A7｜Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半
-
-Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。
-
-来源：X：Artificial Analysis (@ArtificialAnlys)；发布时间：2026-12-04T20:27:32Z
-
-原文：https://x.com/ArtificialAnlys/status/2128949346867843393
-收录页：https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78
-
-### A8｜Anthropic 员工讲解 Claude Code prompt hook 的配置与用法
-
-Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。
-
-来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-04T19:04:15Z
-
-原文：https://x.com/adocomplete/status/2128928384361394413
-收录页：https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk
-
-### A9｜纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数
-
-Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。
-
-来源：X：Satya Nadella (@satyanadella)；发布时间：2026-12-04T18:04:24Z
-
-原文：https://x.com/satyanadella/status/2128913324612219128
-收录页：https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c
-
-### A10｜Comfy Agent 正式登陆 ComfyUI Desktop 本地版
-
-Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。
-
-来源：Comfy Blog；发布时间：2026-12-04T16:35:14Z
-
-原文：https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop
-收录页：https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah
-
-### A11｜OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise
-
-OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。
-
-来源：OpenAI 官网动态；发布时间：2026-12-04T16:00:00Z
-
-原文：https://openai.com/index/expanding-ai-access-california-government
-收录页：https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg
-
-### A12｜MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文
-
-MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。
-
-来源：MiniMax：Blog（网页）；发布时间：2026-12-04T12:00:00Z
-
-原文：https://www.minimax.io/blog/m4
-收录页：https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i
-
-### A13｜据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%
-
-据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。
-
-来源：The Decoder：AI News（RSS）；发布时间：2026-12-04T11:23:35Z
-
-原文：https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/
-收录页：https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
-
 ## TrendRadar 完整 AI 热点
 
-### N1｜5页AI论文攻克百年数学难题
-
-平台：bilibili 热搜；榜单排名：1；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=5%E9%A1%B5AI%E8%AE%BA%E6%96%87%E6%94%BB%E5%85%8B%E7%99%BE%E5%B9%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98
-
-### N2｜AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口
+### N1｜P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？
 
 平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3787343
+链接：https://wallstreetcn.com/articles/3787425
+
+### N2｜【早报】美股三大指数集体收跌，金银大涨；英伟达确认推迟提交季度10-Q文件
+
+平台：财联社热门；榜单排名：2；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2553727
 
 ### N3｜英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”
 
@@ -148,178 +67,124 @@ MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、�
 
 链接：https://wallstreetcn.com/articles/3787396
 
-### N4｜DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？
+### N4｜呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击
 
-平台：知乎；榜单排名：2；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2112152076054688842
+链接：https://wallstreetcn.com/articles/3787423
 
-### N5｜【早报】美股三大指数集体收跌，金银大涨；英伟达确认推迟提交季度10-Q文件
+### N5｜美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低
 
-平台：财联社热门；榜单排名：4；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2553727
-
-### N6｜市值一夜蒸发逾1.8万亿，英伟达官宣：推迟提交季度10-Q文件
-
-平台：凤凰网；榜单排名：5；实际出现快照数：1。
-
-链接：https://news.ifeng.com/c/8ybLejcVzLy
-
-### N7｜AI作弊下的“考试共和国”怪象：高分者被迫自证、失利者陷入虚无
-
-平台：澎湃新闻；榜单排名：5；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34616933
-
-### N8｜营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%
-
-平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787342
-
-### N9｜首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”
-
-平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3787316
-
-### N10｜双枪机器人出枪
-
-平台：百度热搜；榜单排名：6；实际出现快照数：2。
-
-链接：https://www.baidu.com/s?wd=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA
-
-### N11｜AI信仰松动、比特币血崩、加息预期升温，全球市场突然变天
-
-平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787355
-
-### N12｜美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低
-
-平台：财联社热门；榜单排名：7；实际出现快照数：1。
+平台：财联社热门；榜单排名：4；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2553719
 
-### N13｜AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场
+### N6｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
 
-平台：财联社热门；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2553728
-
-### N14｜A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%
-
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787338
-
-### N15｜博主称遭谢娜盗图融 AI 发营业图，谢娜摄影师承认并道歉，你怎么看明星用 AI 发营业照的行为？
-
-平台：知乎；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111546754600657359
-
-### N16｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
-
-平台：财联社热门；榜单排名：10；实际出现快照数：1。
+平台：财联社热门；榜单排名：5；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2553735
 
-### N17｜特斯拉股东会实录：机器人瞄准明年量产，马斯克回应“冯骥之问”
+### N7｜AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口
 
-平台：财联社热门；榜单排名：11；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2553179
+链接：https://wallstreetcn.com/articles/3787343
 
-### N18｜怎么看 OpenAI 业绩暴雷不及预期，2026 Q4 营收比预期低了 20%，连续两月没增长？
+### N8｜伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！
 
-平台：知乎；榜单排名：11；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2112231007864803989
+链接：https://wallstreetcn.com/articles/3787435
 
-### N19｜经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构
+### N9｜钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了
 
-平台：澎湃新闻；榜单排名：12；实际出现快照数：2。
+平台：澎湃新闻；榜单排名：7；实际出现快照数：3。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34613757
+链接：https://www.thepaper.cn/newsDetail_forward_34633311
 
-### N20｜谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？
+### N10｜为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？
+
+平台：知乎；榜单排名：7；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2110839680786874920
+
+### N11｜顶尖华人AI人才为何集体离开美国
+
+平台：今日头条；榜单排名：8；实际出现快照数：3。
+
+链接：https://www.toutiao.com/trending/7714855199348719666/
+
+### N12｜营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3787413
+
+### N13｜AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场
+
+平台：财联社热门；榜单排名：9；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2553728
+
+### N14｜马斯克：我不知道中国以外，还有谁能实现机器人量产
+
+平台：凤凰网；榜单排名：9；实际出现快照数：3。
+
+链接：https://news.ifeng.com/c/8ybvHmcvDFl
+
+### N15｜英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛 湿实验仍是硬门槛
+
+平台：财联社热门；榜单排名：10；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2553335
+
+### N16｜如何评价 OpenAI 公开最新成果，宣称否定四维光滑庞加莱猜想？
 
 平台：知乎；榜单排名：12；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2112199119024427845
+链接：https://www.zhihu.com/question/2112495874643342726
 
-### N21｜【焦点复盘】沪指高开低走失守30日线，全市场超200股跌超9%，华为算力概念活跃依旧
+### N17｜如何看待谷歌 Antigravity（Gemini 开发平台）开始支持中国香港、中国澳门地区？
 
-平台：财联社热门；榜单排名：13；实际出现快照数：3。
+平台：知乎；榜单排名：13；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2553311
+链接：https://www.zhihu.com/question/2111929392238806207
 
-### N22｜加密货币先破防了！AI离攻破密码学还有多远？
+### N18｜如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？
 
-平台：澎湃新闻；榜单排名：17；实际出现快照数：1。
+平台：知乎；榜单排名：16；实际出现快照数：3。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34421660
+链接：https://www.zhihu.com/question/2112449829460824701
 
-### N23｜AI真的能够攻破比特币吗
+### N19｜国产M4吞吐反超英伟达三倍有何意义
 
-平台：今日头条；榜单排名：17；实际出现快照数：1。
+平台：今日头条；榜单排名：19；实际出现快照数：2。
 
-链接：https://www.toutiao.com/trending/7715094068958970419/
+链接：https://www.toutiao.com/trending/7715364187270578715/
 
-### N24｜大学应有的模样｜AI时代，教育还剩下什么不可让渡的内核
+### N20｜字节Seed将用国产卡训练更大模型
 
-平台：澎湃新闻；榜单排名：19；实际出现快照数：1。
+平台：微博；榜单排名：20；实际出现快照数：1。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34608859
+链接：https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82Seed%E5%B0%86%E7%94%A8%E5%9B%BD%E4%BA%A7%E5%8D%A1%E8%AE%AD%E7%BB%83%E6%9B%B4%E5%A4%A7%E6%A8%A1%E5%9E%8B%23
 
-### N25｜AI写真风波 谢娜需要承担法律责任吗
+### N21｜钟南山不认同未来医生会失业，称 AI 无法替代医生沟通与共情能力，有道理吗？AI 时代医生的核心价值是什么？
 
-平台：百度热搜；榜单排名：22；实际出现快照数：1。
+平台：知乎；榜单排名：20；实际出现快照数：3。
 
-链接：https://www.baidu.com/s?wd=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97
+链接：https://www.zhihu.com/question/2112589924520290297
 
-### N26｜DeepSeek联手华为硬气
+### N22｜AI为什么还治不好癌症
 
-平台：今日头条；榜单排名：25；实际出现快照数：1。
+平台：今日头条；榜单排名：23；实际出现快照数：1。
 
-链接：https://www.toutiao.com/trending/7714272308736720932/
+链接：https://www.toutiao.com/trending/7715488196809867826/
 
-### N27｜当AI开始破解密码 八大巨头联合表态
+### N23｜小区禁止外卖上楼 机器人送1次0.99元
 
-平台：今日头条；榜单排名：28；实际出现快照数：1。
+平台：百度热搜；榜单排名：28；实际出现快照数：3。
 
-链接：https://www.toutiao.com/trending/7715454153924808255/
+链接：https://www.baidu.com/s?wd=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83
 
-### N28｜AI交易遭重创 英伟达甲骨文暴跌
-
-平台：百度热搜；榜单排名：29；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=AI%E4%BA%A4%E6%98%93%E9%81%AD%E9%87%8D%E5%88%9B+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%94%B2%E9%AA%A8%E6%96%87%E6%9A%B4%E8%B7%8C
-
-### N29｜币圈“末日”的锅量子计算替AI背了吗
-
-平台：百度热搜；榜单排名：30；实际出现快照数：2。
-
-链接：https://www.baidu.com/s?wd=%E5%B8%81%E5%9C%88%E2%80%9C%E6%9C%AB%E6%97%A5%E2%80%9D%E7%9A%84%E9%94%85%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E6%9B%BFAI%E8%83%8C%E4%BA%86%E5%90%97
-
-### N30｜UP主自制桌面电影带AI回到2008
-
-平台：bilibili 热搜；榜单排名：30；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%87%AA%E5%88%B6%E6%A1%8C%E9%9D%A2%E7%94%B5%E5%BD%B1%E5%B8%A6AI%E5%9B%9E%E5%88%B02008
-
-### N31｜灭霸AI二创带火富兰克林娃娃吧
-
-平台：贴吧；榜单排名：30；实际出现快照数：1。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
-
-### N32｜专家：中美AI走的不是一条路
-
-平台：今日头条；榜单排名：30；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7710770706993349158/
-
-核对：AI HOT 13 条；TrendRadar 32 条。
+核对：AI HOT 4 条；TrendRadar 23 条。
