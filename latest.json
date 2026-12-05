@@ -1,14 +1,14 @@
 {
-  "brief_sha256": "6b37f50f49f0bf9bd60a8bccbe1a114359f0a5a7ef0187c674bae609afce1b9a",
-  "content_sha256": "b49cd99b1448f6f51076229d544bdc569ba100e7074dbdbbcdb6307292c97103",
+  "brief_sha256": "7a4c9ba8b3a90487a2c4920a239c19153fe9b6507155b2babc1a3f352c2459df",
+  "content_sha256": "7a4c9ba8b3a90487a2c4920a239c19153fe9b6507155b2babc1a3f352c2459df",
   "counts": {
-    "aihot_published": 12,
-    "aihot_upstream": 12,
-    "trendradar_matched": 22,
-    "trendradar_published": 22,
-    "trendradar_raw": 286
+    "aihot_published": 16,
+    "aihot_upstream": 16,
+    "trendradar_matched": 26,
+    "trendradar_published": 26,
+    "trendradar_raw": 386
   },
-  "generated_at": "2026-12-04T06:04:48+08:00",
-  "recommendation_count": 5,
-  "report_date": "2026-12-04"
+  "generated_at": "2026-12-05T08:09:44+08:00",
+  "recommendation_count": 0,
+  "report_date": "2026-12-05"
 }
