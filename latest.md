@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-05
 
-数据生成时间：2026-12-05T10:52:26+08:00（北京时间）
+数据生成时间：2026-12-05T11:48:07+08:00（北京时间）
 
-AI HOT：16 条；TrendRadar：33 条 AI 相关热点。
+AI HOT：13 条；TrendRadar：33 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -128,33 +128,6 @@ MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、�
 原文：https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/
 收录页：https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
 
-### A14｜腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver
-
-腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。
-
-来源：公众号：腾讯混元；发布时间：2026-12-04T03:37:40Z
-
-原文：https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A
-收录页：https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12
-
-### A15｜Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型
-
-Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 150B 参数以下最智能的模型。该模型是 Qwen4 家族首个小尺寸开放权重 MoE 模型，Apache 2.0 协议，35B 总参数、3B 激活，含 20B n-gram embedding 和 2B MTP，总计 57B。Intelligence Index 得分 25，领先同尺寸的 Inkling 2 Mini（20）5 分；每任务成本 $0.55，约为 Qwen3.8 27B（$3.53）的 1/6；上下文窗口 1M tokens，定价 $0.06/$0.36 per 1M input/output tokens，缓存命中 $0.003。
-
-来源：X：通义千问 / Qwen (@Alibaba_Qwen)；发布时间：2026-12-04T03:13:04Z
-
-原文：https://x.com/Alibaba_Qwen/status/2128689014370918506
-收录页：https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz
-
-### A16｜Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s
-
-千问官方转发 SGLang 的支持公告，确认 Qwen4-35B-A3B 继承 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，可本地运行。SGLang 在 cc=1 下实测解码速度为 RTX 5090 512.1 tok/s、RTX PRO 6000 435.7 tok/s、DGX Spark 104.1 tok/s；另通过 Paged Experts 让 16 GB NVIDIA GPU 也能运行，16 GB Blackwell 上达 102 tok/s，建议搭配 64 GB 主机内存。
-
-来源：X：通义千问 / Qwen (@Alibaba_Qwen)；发布时间：2026-12-04T02:53:54Z
-
-原文：https://x.com/Alibaba_Qwen/status/2128684188610261276
-收录页：https://aihot.news/items/kpfau9nz82dhl4016wab9t01u
-
 ## TrendRadar 完整 AI 热点
 
 ### N1｜5页AI论文攻克百年数学难题
@@ -175,17 +148,17 @@ Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 15
 
 链接：https://www.zhihu.com/question/2112152076054688842
 
-### N4｜Anthropic官宣两款未发布模型
-
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=Anthropic%E5%AE%98%E5%AE%A3%E4%B8%A4%E6%AC%BE%E6%9C%AA%E5%8F%91%E5%B8%83%E6%A8%A1%E5%9E%8B
-
-### N5｜英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”
+### N4｜英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”
 
 平台：华尔街见闻；榜单排名：2；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3787396
+
+### N5｜谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？
+
+平台：知乎；榜单排名：3；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2112199119024427845
 
 ### N6｜【早报】美股三大指数集体收跌，金银大涨；英伟达确认推迟提交季度10-Q文件
 
@@ -195,7 +168,7 @@ Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 15
 
 ### N7｜市值一夜蒸发逾1.8万亿，英伟达官宣：推迟提交季度10-Q文件
 
-平台：凤凰网；榜单排名：4；实际出现快照数：1。
+平台：凤凰网；榜单排名：5；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8ybLejcVzLy
 
@@ -235,101 +208,101 @@ Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 15
 
 链接：https://www.cls.cn/detail/2553719
 
-### N14｜美股三大指数收跌 英伟达大幅下挫
-
-平台：今日头条；榜单排名：7；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7715590867746033190/
-
-### N15｜AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场
+### N14｜AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场
 
 平台：财联社热门；榜单排名：9；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2553728
 
-### N16｜专家：中美AI走的不是一条路
-
-平台：今日头条；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7710770706993349158/
-
-### N17｜A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%
+### N15｜A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787338
 
-### N18｜博主称遭谢娜盗图融 AI 发营业图，谢娜摄影师承认并道歉，你怎么看明星用 AI 发营业照的行为？
+### N16｜博主称遭谢娜盗图融 AI 发营业图，谢娜摄影师承认并道歉，你怎么看明星用 AI 发营业照的行为？
 
 平台：知乎；榜单排名：9；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2111546754600657359
 
-### N19｜特斯拉股东会实录：机器人瞄准明年量产，马斯克回应“冯骥之问”
+### N17｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
 
-平台：财联社热门；榜单排名：10；实际出现快照数：3。
+平台：财联社热门；榜单排名：10；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2553735
+
+### N18｜特斯拉股东会实录：机器人瞄准明年量产，马斯克回应“冯骥之问”
+
+平台：财联社热门；榜单排名：11；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2553179
 
-### N20｜怎么看 OpenAI  业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？
+### N19｜怎么看 OpenAI  业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2112231007864803989
 
-### N21｜【焦点复盘】沪指高开低走失守30日线，全市场超200股跌超9%，华为算力概念活跃依旧
-
-平台：财联社热门；榜单排名：12；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2553311
-
-### N22｜经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构
+### N20｜经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构
 
 平台：澎湃新闻；榜单排名：12；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34613757
 
-### N23｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
+### N21｜【焦点复盘】沪指高开低走失守30日线，全市场超200股跌超9%，华为算力概念活跃依旧
 
-平台：财联社热门；榜单排名：13；实际出现快照数：1。
+平台：财联社热门；榜单排名：13；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2553735
+链接：https://www.cls.cn/detail/2553311
 
-### N24｜加密货币先破防了！AI离攻破密码学还有多远？
+### N22｜专家：中美AI走的不是一条路
 
-平台：澎湃新闻；榜单排名：16；实际出现快照数：1。
+平台：今日头条；榜单排名：16；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7710770706993349158/
+
+### N23｜加密货币先破防了！AI离攻破密码学还有多远？
+
+平台：澎湃新闻；榜单排名：17；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34421660
 
-### N25｜大学应有的模样｜AI时代，教育还剩下什么不可让渡的内核
+### N24｜大学应有的模样｜AI时代，教育还剩下什么不可让渡的内核
 
 平台：澎湃新闻；榜单排名：19；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34608859
 
-### N26｜AI交易遭重创 英伟达甲骨文暴跌
+### N25｜AI交易遭重创 英伟达甲骨文暴跌
 
-平台：百度热搜；榜单排名：20；实际出现快照数：1。
+平台：百度热搜；榜单排名：22；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E4%BA%A4%E6%98%93%E9%81%AD%E9%87%8D%E5%88%9B+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%94%B2%E9%AA%A8%E6%96%87%E6%9A%B4%E8%B7%8C
 
-### N27｜AI写真风波 谢娜需要承担法律责任吗
+### N26｜AI写真风波 谢娜需要承担法律责任吗
 
 平台：百度热搜；榜单排名：22；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97
 
-### N28｜DeepSeek联手华为硬气
+### N27｜DeepSeek联手华为硬气
 
 平台：今日头条；榜单排名：25；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7714272308736720932/
 
-### N29｜从人工智能到“能工智人”
+### N28｜美股三大指数收跌 英伟达大幅下挫
 
-平台：今日头条；榜单排名：25；实际出现快照数：1。
+平台：今日头条；榜单排名：26；实际出现快照数：1。
 
-链接：https://www.toutiao.com/trending/7715363360912621604/
+链接：https://www.toutiao.com/trending/7715590867746033190/
+
+### N29｜Anthropic官宣两款未发布模型
+
+平台：bilibili 热搜；榜单排名：29；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=Anthropic%E5%AE%98%E5%AE%A3%E4%B8%A4%E6%AC%BE%E6%9C%AA%E5%8F%91%E5%B8%83%E6%A8%A1%E5%9E%8B
 
 ### N30｜币圈“末日”的锅量子计算替AI背了吗
 
@@ -349,10 +322,10 @@ Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 15
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7&topic_id=28370554
 
-### N33｜AI算力为何开始向光行业转移
+### N33｜从人工智能到“能工智人”
 
 平台：今日头条；榜单排名：30；实际出现快照数：1。
 
-链接：https://www.toutiao.com/trending/7715261218017198089/
+链接：https://www.toutiao.com/trending/7715363360912621604/
 
-核对：AI HOT 16 条；TrendRadar 33 条。
+核对：AI HOT 13 条；TrendRadar 33 条。
