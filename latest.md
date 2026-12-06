@@ -1,17 +1,55 @@
-# AI 日报｜2026-12-06
+# AI 日报｜2026-12-07
 
-数据生成时间：2026-12-06T11:28:29+08:00（北京时间）
+数据生成时间：2026-12-07T04:31:21+08:00（北京时间）
 
-AI HOT：2 条；TrendRadar：30 条 AI 相关热点。
-实际采集快照：3 个；平台：11 个。
+AI HOT：5 条；TrendRadar：14 条 AI 相关热点。
+实际采集快照：2 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
+
+采集说明：历史时段未齐或曾有部分平台采集失败；当前来源可用性见下方状态。后续完整采集恢复可用性，仍保留历史不完整记录。单次采集不能据此判断热度升降。
 
 来源状态：AI HOT=live；TrendRadar=live。
 
 ## AI HOT 完整资讯
 
-### A1｜Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude
+### A1｜Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成
+
+Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。
+
+来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-06T19:05:28Z
+
+原文：https://x.com/adocomplete/status/2129653467438624817
+收录页：https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp
+
+### A2｜YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成
+
+Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。
+
+来源：X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)；发布时间：2026-12-06T17:26:36Z
+
+原文：https://x.com/mustafasuleyman/status/2129628585657094295
+收录页：https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6
+
+### A3｜Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频
+
+Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。
+
+来源：X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)；发布时间：2026-12-06T17:10:26Z
+
+原文：https://x.com/ClementDelangue/status/2129624519023469036
+收录页：https://aihot.news/items/xxoh229389ls5p4v77o8sx32a
+
+### A4｜Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金
+
+Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。
+
+来源：The Decoder：AI News（RSS）；发布时间：2026-12-06T13:00:23Z
+
+原文：https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/
+收录页：https://aihot.news/items/is5kvohl0trevkcn7y0exjn48
+
+### A5｜Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude
 
 Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。
 
@@ -20,195 +58,90 @@ Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的�
 原文：https://x.com/adocomplete/status/2129365260142551501
 收录页：https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi
 
-### A2｜François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全
-
-François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。
-
-来源：X：Francois Chollet (@fchollet)；发布时间：2026-12-05T18:43:28Z
-
-原文：https://x.com/fchollet/status/2129285542634570186
-收录页：https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0
-
 ## TrendRadar 完整 AI 热点
 
-### N1｜AI关谷悠悠婚礼创作者对话韦正
+### N1｜英伟达AI服务器暂停出货
 
-平台：bilibili 热搜；榜单排名：1；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：1；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=AI%E5%85%B3%E8%B0%B7%E6%82%A0%E6%82%A0%E5%A9%9A%E7%A4%BC%E5%88%9B%E4%BD%9C%E8%80%85%E5%AF%B9%E8%AF%9D%E9%9F%A6%E6%AD%A3
+链接：https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BEAI%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9A%82%E5%81%9C%E5%87%BA%E8%B4%A7
 
-### N2｜P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？
-
-平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787425
-
-### N3｜英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”
+### N2｜OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限
 
 平台：华尔街见闻；榜单排名：1；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3787396
+链接：https://wallstreetcn.com/articles/3787441
 
-### N4｜【早报】美股三大指数集体收跌，金银大涨；英伟达确认推迟提交季度10-Q文件
+### N3｜怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？
 
-平台：财联社热门；榜单排名：3；实际出现快照数：3。
+平台：知乎；榜单排名：3；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2553727
+链接：https://www.zhihu.com/question/2112841219906736396
 
-### N5｜呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击
-
-平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787423
-
-### N6｜AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口
+### N4｜从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3787343
+链接：https://wallstreetcn.com/articles/3787447
 
-### N7｜伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！
+### N5｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
 
-平台：华尔街见闻；榜单排名：4；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787435
-
-### N8｜美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低
-
-平台：财联社热门；榜单排名：5；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2553719
-
-### N9｜顶尖华人AI人才为何集体离开美国
-
-平台：今日头条；榜单排名：5；实际出现快照数：2。
-
-链接：https://www.toutiao.com/trending/7714855199348719666/
-
-### N10｜字节Seed：未来国产算力可能会为大规模训练提供关键支撑
-
-平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787439
-
-### N11｜张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？
-
-平台：知乎；榜单排名：5；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111721410225894551
-
-### N12｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
-
-平台：财联社热门；榜单排名：6；实际出现快照数：3。
+平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2553735
 
-### N13｜OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限
+### N6｜顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”
 
-平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3787441
+链接：https://wallstreetcn.com/articles/3787445
 
-### N14｜钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了
+### N7｜“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”
 
-平台：澎湃新闻；榜单排名：7；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34633311
+链接：https://wallstreetcn.com/articles/3787443
 
-### N15｜钟南山不认同未来医生会失业，称 AI 无法替代医生沟通与共情能力，有道理吗？AI 时代医生的核心价值是什么？
-
-平台：知乎；榜单排名：7；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2112589924520290297
-
-### N16｜马斯克：我不知道中国以外，还有谁能实现机器人量产
-
-平台：凤凰网；榜单排名：8；实际出现快照数：3。
-
-链接：https://news.ifeng.com/c/8ybvHmcvDFl
-
-### N17｜营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收
+### N8｜机密机制被破？相比AI，比特币更怕“低效的去中心化治理”
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3787413
+链接：https://wallstreetcn.com/articles/3787446
 
-### N18｜AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场
+### N9｜英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近
 
-平台：财联社热门；榜单排名：10；实际出现快照数：3。
+平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2553728
+链接：https://www.cls.cn/detail/2553951
 
-### N19｜英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛 湿实验仍是硬门槛
+### N10｜为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？
 
-平台：财联社热门；榜单排名：11；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2553335
-
-### N20｜英伟达推迟提交 10‑Q 季报，称内控存在重大缺陷，股价下跌近 8%，影响有多大？英伟达可能会做哪些调整？
-
-平台：知乎；榜单排名：11；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2112321945593181625
-
-### N21｜如何评价 OpenAI 公开最新成果，宣称否定四维光滑庞加莱猜想？
-
-平台：知乎；榜单排名：12；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2112495874643342726
-
-### N22｜如何看待谷歌 Antigravity（Gemini 开发平台）开始支持中国香港、中国澳门地区？
-
-平台：知乎；榜单排名：13；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2111929392238806207
-
-### N23｜为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？
-
-平台：知乎；榜单排名：14；实际出现快照数：3。
+平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2110839680786874920
 
-### N24｜小区禁止外卖上楼 机器人送1次0.99元
+### N11｜AI突防加密体系意味着什么
 
-平台：百度热搜；榜单排名：16；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
 
-链接：https://www.baidu.com/s?wd=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83
+链接：https://search.bilibili.com/all?keyword=AI%E7%AA%81%E9%98%B2%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88
 
-### N25｜字节Seed将用国产卡训练更大模型
+### N12｜摩尔线程交付2万卡GPU产品
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%82Seed%E5%B0%86%E7%94%A8%E5%9B%BD%E4%BA%A7%E5%8D%A1%E8%AE%AD%E7%BB%83%E6%9B%B4%E5%A4%A7%E6%A8%A1%E5%9E%8B%23
+链接：https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E4%BA%A4%E4%BB%982%E4%B8%87%E5%8D%A1GPU%E4%BA%A7%E5%93%81%23
 
-### N26｜如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？
+### N13｜专家：AI来了不止外语专业会消失
 
-平台：知乎；榜单排名：20；实际出现快照数：2。
+平台：今日头条；榜单排名：24；实际出现快照数：2。
 
-链接：https://www.zhihu.com/question/2112449829460824701
+链接：https://www.toutiao.com/trending/7716053516615159350/
 
-### N27｜AI为什么还治不好癌症
+### N14｜AI还没动手比特币为什么先崩了
 
-平台：今日头条；榜单排名：23；实际出现快照数：1。
+平台：今日头条；榜单排名：26；实际出现快照数：1。
 
-链接：https://www.toutiao.com/trending/7715488196809867826/
+链接：https://www.toutiao.com/trending/7716173731755724297/
 
-### N28｜AI发现密码学底层数学漏洞
-
-平台：bilibili 热搜；榜单排名：24；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E5%AD%A6%E5%BA%95%E5%B1%82%E6%95%B0%E5%AD%A6%E6%BC%8F%E6%B4%9E
-
-### N29｜AI能破解密码 存在银行的钱还安全吗
-
-平台：百度热搜；榜单排名：25；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=AI%E8%83%BD%E7%A0%B4%E8%A7%A3%E5%AF%86%E7%A0%81+%E5%AD%98%E5%9C%A8%E9%93%B6%E8%A1%8C%E7%9A%84%E9%92%B1%E8%BF%98%E5%AE%89%E5%85%A8%E5%90%97
-
-### N30｜国产M4吞吐反超英伟达三倍有何意义
-
-平台：今日头条；榜单排名：25；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7715364187270578715/
-
-核对：AI HOT 2 条；TrendRadar 30 条。
+核对：AI HOT 5 条；TrendRadar 14 条。
