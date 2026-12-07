@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-07
 
-数据生成时间：2026-12-07T11:47:12+08:00（北京时间）
+数据生成时间：2026-12-07T12:11:53+08:00（北京时间）
 
-AI HOT：8 条；TrendRadar：22 条 AI 相关热点。
+AI HOT：8 条；TrendRadar：21 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -151,70 +151,64 @@ Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的
 
 链接：https://wallstreetcn.com/articles/3787443
 
-### N12｜MiniMax推出AI助手Bunny
+### N12｜美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作
 
-平台：bilibili 热搜；榜单排名：9；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=MiniMax%E6%8E%A8%E5%87%BAAI%E5%8A%A9%E6%89%8BBunny
-
-### N13｜美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作
-
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787463
 
-### N14｜AI或将攻破加密体系？美国安局拟出台限制新规，多家巨头叫停研究！
+### N13｜AI或将攻破加密体系？美国安局拟出台限制新规，多家巨头叫停研究！
 
-平台：财联社热门；榜单排名：10；实际出现快照数：1。
+平台：财联社热门；榜单排名：9；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2554250
 
-### N15｜印度也在拼AI算力，但面临一个意想不到的难题
+### N14｜印度也在拼AI算力，但面临一个意想不到的难题
 
 平台：凤凰网；榜单排名：10；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8yee61WA8hZ
 
-### N16｜英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近
+### N15｜英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近
 
 平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2553951
 
-### N17｜让AI训练一个会踢足球的AI
-
-平台：bilibili 热搜；榜单排名：16；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E8%AE%A9AI%E8%AE%AD%E7%BB%83%E4%B8%80%E4%B8%AA%E4%BC%9A%E8%B8%A2%E8%B6%B3%E7%90%83%E7%9A%84AI
-
-### N18｜为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？
+### N16｜为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？
 
 平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2110839680786874920
 
-### N19｜AI突防加密体系意味着什么
+### N17｜AI突防加密体系意味着什么
 
 平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=AI%E7%AA%81%E9%98%B2%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88
 
-### N20｜摩尔线程交付2万卡GPU产品
+### N18｜摩尔线程交付2万卡GPU产品
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E4%BA%A4%E4%BB%982%E4%B8%87%E5%8D%A1GPU%E4%BA%A7%E5%93%81%23
 
-### N21｜专家：AI来了不止外语专业会消失
+### N19｜专家：AI来了不止外语专业会消失
 
 平台：今日头条；榜单排名：24；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7716053516615159350/
 
-### N22｜AI还没动手比特币为什么先崩了
+### N20｜AI还没动手比特币为什么先崩了
 
 平台：今日头条；榜单排名：26；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7716173731755724297/
 
-核对：AI HOT 8 条；TrendRadar 22 条。
+### N21｜DeepSeek审美能力全方位实测
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=DeepSeek%E5%AE%A1%E7%BE%8E%E8%83%BD%E5%8A%9B%E5%85%A8%E6%96%B9%E4%BD%8D%E5%AE%9E%E6%B5%8B
+
+核对：AI HOT 8 条；TrendRadar 21 条。
