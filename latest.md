@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-07
 
-数据生成时间：2026-12-07T09:28:04+08:00（北京时间）
+数据生成时间：2026-12-07T09:49:10+08:00（北京时间）
 
-AI HOT：8 条；TrendRadar：18 条 AI 相关热点。
+AI HOT：8 条；TrendRadar：19 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -85,71 +85,71 @@ Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜AI研究数学的上限究竟在哪
-
-平台：bilibili 热搜；榜单排名：1；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%A0%94%E7%A9%B6%E6%95%B0%E5%AD%A6%E7%9A%84%E4%B8%8A%E9%99%90%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%93%AA
-
-### N2｜OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限
+### N1｜OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限
 
 平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3787441
 
-### N3｜英伟达AI服务器暂停出货
+### N2｜AI研究数学的上限究竟在哪
 
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BEAI%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9A%82%E5%81%9C%E5%87%BA%E8%B4%A7
+链接：https://search.bilibili.com/all?keyword=AI%E7%A0%94%E7%A9%B6%E6%95%B0%E5%AD%A6%E7%9A%84%E4%B8%8A%E9%99%90%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%93%AA
 
-### N4｜从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮
-
-平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787447
-
-### N5｜怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？
+### N3｜怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？
 
 平台：知乎；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2112841219906736396
 
-### N6｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
+### N4｜从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮
+
+平台：华尔街见闻；榜单排名：4；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3787447
+
+### N5｜市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件
 
 平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2553735
 
-### N7｜顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”
+### N6｜顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”
 
 平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3787445
 
+### N7｜英伟达AI服务器暂停出货
+
+平台：bilibili 热搜；榜单排名：7；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BEAI%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9A%82%E5%81%9C%E5%87%BA%E8%B4%A7
+
 ### N8｜“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3787443
-
-### N9｜机密机制被破？相比AI，比特币更怕“低效的去中心化治理”
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3787446
+链接：https://wallstreetcn.com/articles/3787443
 
-### N10｜英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近
+### N9｜英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近
 
 平台：财联社热门；榜单排名：10；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2553951
 
-### N11｜字节腾讯等算力饥渴
+### N10｜机密机制被破？相比AI，比特币更怕“低效的去中心化治理”
 
-平台：微博；榜单排名：10；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：10；实际出现快照数：3。
 
-链接：https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E8%85%BE%E8%AE%AF%E7%AD%89%E7%AE%97%E5%8A%9B%E9%A5%A5%E6%B8%B4
+链接：https://wallstreetcn.com/articles/3787446
+
+### N11｜印度也在拼AI算力，但面临一个意想不到的难题
+
+平台：凤凰网；榜单排名：11；实际出现快照数：1。
+
+链接：https://news.ifeng.com/c/8yee61WA8hZ
 
 ### N12｜环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？
 
@@ -175,22 +175,28 @@ Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的
 
 链接：https://search.bilibili.com/all?keyword=AI%E7%AA%81%E9%98%B2%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88
 
-### N16｜摩尔线程交付2万卡GPU产品
+### N16｜字节腾讯等算力饥渴
+
+平台：微博；榜单排名：20；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E8%85%BE%E8%AE%AF%E7%AD%89%E7%AE%97%E5%8A%9B%E9%A5%A5%E6%B8%B4
+
+### N17｜摩尔线程交付2万卡GPU产品
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E4%BA%A4%E4%BB%982%E4%B8%87%E5%8D%A1GPU%E4%BA%A7%E5%93%81%23
 
-### N17｜专家：AI来了不止外语专业会消失
+### N18｜专家：AI来了不止外语专业会消失
 
 平台：今日头条；榜单排名：24；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7716053516615159350/
 
-### N18｜AI还没动手比特币为什么先崩了
+### N19｜AI还没动手比特币为什么先崩了
 
 平台：今日头条；榜单排名：26；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7716173731755724297/
 
-核对：AI HOT 8 条；TrendRadar 18 条。
+核对：AI HOT 8 条；TrendRadar 19 条。
