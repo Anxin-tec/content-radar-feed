@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-08
 
-数据生成时间：2026-12-08T13:47:55+08:00（北京时间）
+数据生成时间：2026-12-08T14:15:17+08:00（北京时间）
 
 AI HOT：9 条；TrendRadar：21 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -106,11 +106,11 @@ Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至
 
 链接：https://www.cls.cn/detail/2555529
 
-### N3｜巨头内部AI模型是否垄断科研
+### N3｜网络炸锅！Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”
 
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：3；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E5%B7%A8%E5%A4%B4%E5%86%85%E9%83%A8AI%E6%A8%A1%E5%9E%8B%E6%98%AF%E5%90%A6%E5%9E%84%E6%96%AD%E7%A7%91%E7%A0%94
+链接：https://wallstreetcn.com/articles/3787552
 
 ### N4｜律师沉迷AI短剧 3倍速狂刷五百多部
 
@@ -124,11 +124,11 @@ Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E5%B7%B2%E8%AF%81%E4%BC%AA%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3
 
-### N6｜网络炸锅！Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”
+### N6｜巨头内部AI模型是否垄断科研
 
-平台：华尔街见闻；榜单排名：4；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：5；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787552
+链接：https://search.bilibili.com/all?keyword=%E5%B7%A8%E5%A4%B4%E5%86%85%E9%83%A8AI%E6%A8%A1%E5%9E%8B%E6%98%AF%E5%90%A6%E5%9E%84%E6%96%AD%E7%A7%91%E7%A0%94
 
 ### N7｜英伟达监管逆风叠加网络安全担忧 拖累纳指期货跌超1%｜今夜看点
 
@@ -190,29 +190,29 @@ Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至
 
 链接：https://www.zhihu.com/question/2113565941862884685
 
-### N17｜AI攻克ABC猜想突破有多大
-
-平台：bilibili 热搜；榜单排名：20；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E6%94%BB%E5%85%8BABC%E7%8C%9C%E6%83%B3%E7%AA%81%E7%A0%B4%E6%9C%89%E5%A4%9A%E5%A4%A7
-
-### N18｜数学家称用AI证明数论8类难题
-
-平台：bilibili 热搜；榜单排名：24；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%A7%B0%E7%94%A8AI%E8%AF%81%E6%98%8E%E6%95%B0%E8%AE%BA8%E7%B1%BB%E9%9A%BE%E9%A2%98
-
-### N19｜人形机器人亮相航展 向观众敬礼
+### N17｜人形机器人亮相航展 向观众敬礼
 
 平台：百度热搜；榜单排名：25；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8%E8%88%AA%E5%B1%95+%E5%90%91%E8%A7%82%E4%BC%97%E6%95%AC%E7%A4%BC
 
-### N20｜外媒称英伟达考虑向中国台湾出货
+### N18｜外媒称英伟达考虑向中国台湾出货
 
 平台：微博；榜单排名：26；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%80%83%E8%99%91%E5%90%91%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%87%BA%E8%B4%A7%23
+
+### N19｜数学家称用AI证明数论8类难题
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%A7%B0%E7%94%A8AI%E8%AF%81%E6%98%8E%E6%95%B0%E8%AE%BA8%E7%B1%BB%E9%9A%BE%E9%A2%98
+
+### N20｜AI攻克ABC猜想突破有多大
+
+平台：bilibili 热搜；榜单排名：30；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E6%94%BB%E5%85%8BABC%E7%8C%9C%E6%83%B3%E7%AA%81%E7%A0%B4%E6%9C%89%E5%A4%9A%E5%A4%A7
 
 ### N21｜AI研究数学的上限究竟在哪
 
