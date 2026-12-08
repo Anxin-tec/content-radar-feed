@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-08
 
-数据生成时间：2026-12-08T15:52:04+08:00（北京时间）
+数据生成时间：2026-12-08T16:08:25+08:00（北京时间）
 
-AI HOT：10 条；TrendRadar：20 条 AI 相关热点。
+AI HOT：9 条；TrendRadar：21 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -91,15 +91,6 @@ OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发�
 
 原文：https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
 收录页：https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13
-
-### A10｜Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率
-
-Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。
-
-来源：Ai2 / Allen Institute for AI（RSS）；发布时间：2026-12-07T08:00:00Z
-
-原文：https://allenai.org/blog/weather-downscaling
-收录页：https://aihot.news/items/eekcf18ngib653b02wbk1r3me
 
 ## TrendRadar 完整 AI 热点
 
@@ -193,11 +184,11 @@ Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至
 
 链接：https://www.cls.cn/detail/2554996
 
-### N16｜数学家称用AI证明数论8类难题
+### N16｜巨头内部AI模型是否垄断科研
 
-平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：16；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%A7%B0%E7%94%A8AI%E8%AF%81%E6%98%8E%E6%95%B0%E8%AE%BA8%E7%B1%BB%E9%9A%BE%E9%A2%98
+链接：https://search.bilibili.com/all?keyword=%E5%B7%A8%E5%A4%B4%E5%86%85%E9%83%A8AI%E6%A8%A1%E5%9E%8B%E6%98%AF%E5%90%A6%E5%9E%84%E6%96%AD%E7%A7%91%E7%A0%94
 
 ### N17｜发现AI有点像00年的互联网
 
@@ -217,10 +208,16 @@ Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至
 
 链接：https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%AA%92%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%80%83%E8%99%91%E5%90%91%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%87%BA%E8%B4%A7%23
 
-### N20｜AI研究数学的上限究竟在哪
+### N20｜中国手术机器人在意大利“上岗”
+
+平台：今日头条；榜单排名：29；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7716738191114240522/
+
+### N21｜AI研究数学的上限究竟在哪
 
 平台：bilibili 热搜；榜单排名：30；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=AI%E7%A0%94%E7%A9%B6%E6%95%B0%E5%AD%A6%E7%9A%84%E4%B8%8A%E9%99%90%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%93%AA
 
-核对：AI HOT 10 条；TrendRadar 20 条。
+核对：AI HOT 9 条；TrendRadar 21 条。
