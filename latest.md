@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-09
 
-数据生成时间：2026-12-09T12:39:17+08:00（北京时间）
+数据生成时间：2026-12-09T15:38:17+08:00（北京时间）
 
-AI HOT：28 条；TrendRadar：35 条 AI 相关热点。
+AI HOT：25 条；TrendRadar：40 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -236,33 +236,6 @@ HappyWan 官方宣布其视频模型 HappyWan（Wan4.0）已接入 Runware 创�
 原文：https://x.com/HappyWanAI/status/2130236993410048103
 收录页：https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0
 
-### A26｜Addy Osmani 谈有或没有智能体的好写作
-
-Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。
-
-来源：X：Addy Osmani (@addyosmani)；发布时间：2026-12-08T07:12:24Z
-
-原文：https://x.com/addyosmani/status/2130198795678015606
-收录页：https://aihot.news/items/o47fy1f979e5r1er7htud17m1
-
-### A27｜Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半
-
-Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。
-
-来源：Meta AI：Research Blog（网页）；发布时间：2026-12-08T07:00:00Z
-
-原文：https://research.meta.ai/blog/muse-ember-1-1
-收录页：https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q
-
-### A28｜生数科技开源实时视频模型 Vidu S3，支持 1080p 实时输出
-
-生数科技开源发布新一代实时视频模型 Vidu S3，提供权重、技术报告和在线体验入口。相比 Vidu S2，多步指令全部完成率提升至 56.93%，为基线模型的 2.6 倍；支持消费级 GPU 实时输出 1080p、实时视频编辑换装换景，在 StreamEval 榜单的数字人对话、表演、指令编辑、参考编辑四项综合分均列第一。
-
-来源：公众号：生数科技（Vidu·视频）；发布时间：2026-12-08T04:51:36Z
-
-原文：https://mp.weixin.qq.com/s/36uhR0lpmpga7WYYuMPdbA
-收录页：https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5
-
 ## TrendRadar 完整 AI 热点
 
 ### N1｜【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企
@@ -295,41 +268,41 @@ Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse 
 
 链接：https://wallstreetcn.com/articles/3787583
 
-### N6｜用AI将24岁牺牲的英雄带到航展
+### N6｜中国AI模型为何受海外欢迎
+
+平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BDAI%E6%A8%A1%E5%9E%8B%E4%B8%BA%E4%BD%95%E5%8F%97%E6%B5%B7%E5%A4%96%E6%AC%A2%E8%BF%8E
+
+### N7｜用AI将24岁牺牲的英雄带到航展
 
 平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%B0%8624%E5%B2%81%E7%89%BA%E7%89%B2%E7%9A%84%E8%8B%B1%E9%9B%84%E5%B8%A6%E5%88%B0%E8%88%AA%E5%B1%95
 
-### N7｜Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术
+### N8｜Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术
 
 平台：财联社热门；榜单排名：2；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2556762
 
-### N8｜中国AI模型为何受海外欢迎
+### N9｜国产高端AI内存稳定量产有多难
 
 平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BDAI%E6%A8%A1%E5%9E%8B%E4%B8%BA%E4%BD%95%E5%8F%97%E6%B5%B7%E5%A4%96%E6%AC%A2%E8%BF%8E
+链接：https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E9%AB%98%E7%AB%AFAI%E5%86%85%E5%AD%98%E7%A8%B3%E5%AE%9A%E9%87%8F%E4%BA%A7%E6%9C%89%E5%A4%9A%E9%9A%BE
 
-### N9｜陶哲轩在AI辅助下解读AI论文
+### N10｜陶哲轩在AI辅助下解读AI论文
 
 平台：bilibili 热搜；榜单排名：3；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E9%99%B6%E5%93%B2%E8%BD%A9%E5%9C%A8AI%E8%BE%85%E5%8A%A9%E4%B8%8B%E8%A7%A3%E8%AF%BBAI%E8%AE%BA%E6%96%87
 
-### N10｜美股收盘：三大指数V型收涨 英伟达五连跌 网络安全板块重新活跃
+### N11｜事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚
 
 平台：财联社热门；榜单排名：3；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2556788
-
-### N11｜AI四天击破5个千禧年级难题
-
-平台：bilibili 热搜；榜单排名：4；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E5%9B%9B%E5%A4%A9%E5%87%BB%E7%A0%B45%E4%B8%AA%E5%8D%83%E7%A6%A7%E5%B9%B4%E7%BA%A7%E9%9A%BE%E9%A2%98
+链接：https://www.cls.cn/detail/2556971
 
 ### N12｜【焦点复盘】科创50探底回升涨2.84%，全市场超5200股飘红，机器人概念再现大面积涨停
 
@@ -337,142 +310,172 @@ Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse 
 
 链接：https://www.cls.cn/detail/2556317
 
-### N13｜英伟达拟在周三截止日提交10-Q，同日撞上美联储议息，市场将迎多重冲击！
+### N13｜美股收盘：三大指数V型收涨 英伟达五连跌 网络安全板块重新活跃
 
-平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
+平台：财联社热门；榜单排名：4；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787570
+链接：https://www.cls.cn/detail/2556788
 
-### N14｜事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚
+### N14｜英伟达盘前反弹 美股三大期指携手走高 | 今夜看点
 
-平台：财联社热门；榜单排名：6；实际出现快照数：1。
+平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2556971
+链接：https://www.cls.cn/detail/2556644
 
-### N15｜每个人都在讨论“AI资本开支下调”，彭博率先“开炮”：“AI云”大砍40%，削减5000亿美元
+### N15｜Token用量暴涨，收入却停滞！美银警告AI投资或更早见顶
+
+平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787607
+
+### N16｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
+
+平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787634
+
+### N17｜每个人都在讨论“AI资本开支下调”，彭博率先“开炮”：“AI云”大砍40%，削减5000亿美元
 
 平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787507
 
-### N16｜英伟达盘前反弹 美股三大期指携手走高 | 今夜看点
+### N18｜流向美国的算力金属为何流回中国？
 
-平台：财联社热门；榜单排名：7；实际出现快照数：3。
+平台：凤凰网；榜单排名：7；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2556644
+链接：https://news.ifeng.com/c/8yhEQmTR8AN
 
-### N17｜Token用量暴涨，收入却停滞！美银警告AI投资或更早见顶
+### N19｜网友称不要给 AI 乱传文件，容易泄露隐私并被拿去训练，真有这么严重吗？用 AI 时需要注意哪些隐私安全？
 
-平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
+平台：知乎；榜单排名：7；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787607
+链接：https://www.zhihu.com/question/2063358431243630519
 
-### N18｜字节跳动组织架构调整：CEO梁汝波兼任大模型部门负责人，整合抖音TikTok头条番茄红果等信息平台业务的算法、研发与产品战略团队
+### N20｜字节跳动组织架构调整：CEO梁汝波兼任大模型部门负责人，整合抖音TikTok头条番茄红果等信息平台业务的算法、研发与产品战略团队
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2556542
 
-### N19｜马斯克最新访谈释放重磅预言：AI奇点已经到来 SpaceX有望在2028年载人登月
+### N21｜马斯克最新访谈释放重磅预言：AI奇点已经到来 SpaceX有望在2028年载人登月
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2556698
 
-### N20｜流向美国的算力金属为何流回中国？
+### N22｜“空空荡荡”，美国机器人峰会没人气
 
-平台：凤凰网；榜单排名：8；实际出现快照数：3。
-
-链接：https://news.ifeng.com/c/8yhEQmTR8AN
-
-### N21｜“空空荡荡”，美国机器人峰会没人气
-
-平台：凤凰网；榜单排名：9；实际出现快照数：1。
+平台：凤凰网；榜单排名：8；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8yhqEv1WG3k
 
-### N22｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
+### N23｜微软总裁称AI正在失控
+
+平台：百度热搜；榜单排名：9；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=%E5%BE%AE%E8%BD%AF%E6%80%BB%E8%A3%81%E7%A7%B0AI%E6%AD%A3%E5%9C%A8%E5%A4%B1%E6%8E%A7
+
+### N24｜A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787634
-
-### N23｜A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
 链接：https://wallstreetcn.com/articles/3787558
 
-### N24｜苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕
+### N25｜Anthropic也要造机器人？新招聘启事细节透露：或已悄然启动内部自研
+
+平台：财联社热门；榜单排名：10；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2556991
+
+### N26｜英伟达拟在周三截止日提交10-Q，同日撞上美联储议息，市场将迎多重冲击！
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
+
+链接：https://wallstreetcn.com/articles/3787570
+
+### N27｜为什么能力越强的人越会使用AI
+
+平台：微博；榜单排名：10；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%83%BD%E5%8A%9B%E8%B6%8A%E5%BC%BA%E7%9A%84%E4%BA%BA%E8%B6%8A%E4%BC%9A%E4%BD%BF%E7%94%A8AI
+
+### N28｜苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕
 
 平台：财联社热门；榜单排名：11；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2556771
 
-### N25｜如何看待微软 AI CEO 表示「我们是故意落后 OpenAI 和 Anthropic 的」？
+### N29｜如何看待微软 AI CEO 表示「我们是故意落后 OpenAI 和 Anthropic 的」？
 
 平台：知乎；榜单排名：11；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2113749979558954389
 
-### N26｜怎么看 Google 宣布 Gemini 4 引入 SSD 持久化 KV Cache，全球缓存未命中量减半？
+### N30｜怎么看 Google 宣布 Gemini 4 引入 SSD 持久化 KV Cache，全球缓存未命中量减半？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2113539353624561171
 
-### N27｜谁在批量制造“AI卖家秀”？低质内容充斥电商平台 只生成、不标识乱象待解 | 调查
+### N31｜谁在批量制造“AI卖家秀”？低质内容充斥电商平台 只生成、不标识乱象待解 | 调查
 
 平台：财联社热门；榜单排名：12；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2556910
 
-### N28｜AMD确认明年初开源李飞飞世界模型 ChatGPT推出智能体专属邮箱 | 环球市场
-
-平台：财联社热门；榜单排名：13；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2556820
-
-### N29｜Anthropic为何急于宣布AI攻克ABC猜想
+### N32｜Anthropic为何急于宣布AI攻克ABC猜想
 
 平台：bilibili 热搜；榜单排名：15；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BD%95%E6%80%A5%E4%BA%8E%E5%AE%A3%E5%B8%83AI%E6%94%BB%E5%85%8BABC%E7%8C%9C%E6%83%B3
 
-### N30｜数学家宣称AI创造出新定义
+### N33｜AI 带来的巨大效率红利，在 2026 年都流向了谁？
+
+平台：知乎；榜单排名：15；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2111522390534353730
+
+### N34｜数学家宣称AI创造出新定义
 
 平台：bilibili 热搜；榜单排名：16；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E5%AE%A3%E7%A7%B0AI%E5%88%9B%E9%80%A0%E5%87%BA%E6%96%B0%E5%AE%9A%E4%B9%89
 
-### N31｜网友称不要给 AI 乱传文件，容易泄露隐私并被拿去训练，真有这么严重吗？用 AI 时需要注意哪些隐私安全？
-
-平台：知乎；榜单排名：17；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2063358431243630519
-
-### N32｜阿里巴巴新一代视频生成大模型 HappyWan 正式发布，该产品有哪些值得关注的技术亮点？
+### N35｜阿里巴巴新一代视频生成大模型 HappyWan 正式发布，该产品有哪些值得关注的技术亮点？
 
 平台：知乎；榜单排名：19；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2113536668644947148
 
-### N33｜肖战被AI盗脸
+### N36｜AI发展是否可能威胁人类生存
 
-平台：微博；榜单排名：20；实际出现快照数：1。
+平台：今日头条；榜单排名：20；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%A2%ABAI%E7%9B%97%E8%84%B8%23
+链接：https://www.toutiao.com/trending/7717059573160349227/
 
-### N34｜一批算力金属从美国运抵中国
+### N37｜一批算力金属从美国运抵中国
 
 平台：百度热搜；榜单排名：24；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=%E4%B8%80%E6%89%B9%E7%AE%97%E5%8A%9B%E9%87%91%E5%B1%9E%E4%BB%8E%E7%BE%8E%E5%9B%BD%E8%BF%90%E6%8A%B5%E4%B8%AD%E5%9B%BD
 
-### N35｜华尔街投行唱多中国AI股
+### N38｜AI四天击破5个千禧年级难题
+
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E5%9B%9B%E5%A4%A9%E5%87%BB%E7%A0%B45%E4%B8%AA%E5%8D%83%E7%A6%A7%E5%B9%B4%E7%BA%A7%E9%9A%BE%E9%A2%98
+
+### N39｜华尔街投行唱多中国AI股
 
 平台：今日头条；榜单排名：25；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7716897845072953882/
 
-核对：AI HOT 28 条；TrendRadar 35 条。
+### N40｜马斯克：AI奇点已经到来
+
+平台：百度热搜；榜单排名：26；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9AAI%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%88%B0%E6%9D%A5
+
+核对：AI HOT 25 条；TrendRadar 40 条。
