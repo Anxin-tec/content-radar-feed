@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-10
 
-数据生成时间：2026-12-10T14:26:59+08:00（北京时间）
+数据生成时间：2026-12-10T15:06:17+08:00（北京时间）
 
-AI HOT：23 条；TrendRadar：20 条 AI 相关热点。
+AI HOT：22 条；TrendRadar：19 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -209,15 +209,6 @@ OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估�
 原文：https://openai.com/index/how-much-water-and-electricity-does-ai-use
 收录页：https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife
 
-### A23｜Thinking Machines Lab 推出 Tinker Serving 公测
-
-Thinking Machines Lab 于 12 月 9 日推出 Tinker Serving 公测，Tinker 用户可在同一平台把自定义模型从训练直接上线为生产 API，无需导出权重或自行管理部署，无需排队、使用现有 API key 即可。
-
-来源：Thinking Machines Lab：News（网页）；发布时间：2026-12-09T07:00:00Z
-
-原文：https://thinkingmachines.ai/news/tinker-serving/
-收录页：https://aihot.news/items/xc18txjludoiu1ndo2fb2po0x
-
 ## TrendRadar 完整 AI 热点
 
 ### N1｜英伟达压线提交季报：未重述报表，未将Megaspeed列入关联方，面临大额出口罚单
@@ -226,71 +217,71 @@ Thinking Machines Lab 于 12 月 9 日推出 Tinker Serving 公测，Tinker 用�
 
 链接：https://wallstreetcn.com/articles/3787737
 
-### N2｜谷歌AI用17.8亿行代码攻克数学猜想
-
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E7%94%A817.8%E4%BA%BF%E8%A1%8C%E4%BB%A3%E7%A0%81%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E7%8C%9C%E6%83%B3
-
-### N3｜中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国
+### N2｜中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国
 
 平台：财联社热门；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2557610
 
-### N4｜英伟达压哨补交10-Q表，并宣布黄仁勋基本年薪降至1美元
+### N3｜英伟达压哨补交10-Q表，并宣布黄仁勋基本年薪降至1美元
 
 平台：财联社热门；榜单排名：4；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2557987
 
-### N5｜英伟达回应黄仁勋降薪
+### N4｜英伟达回应黄仁勋降薪
 
 平台：抖音；榜单排名：4；实际出现快照数：1。
 
 链接：https://www.douyin.com/hot/2793191
 
-### N6｜美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望
+### N5｜美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787583
 
-### N7｜美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%
+### N6｜美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787694
 
-### N8｜市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点
+### N7｜市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点
 
 平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2557780
 
-### N9｜中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？
+### N8｜中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？
 
 平台：知乎；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2113239430312076850
 
-### N10｜外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切
+### N9｜外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切
 
 平台：澎湃新闻；榜单排名：6；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34660328
 
-### N11｜【焦点复盘】市场普涨次日现缩量调整，华为算力链大面积退潮，旅游酒店板块逆势走强
+### N10｜【焦点复盘】市场普涨次日现缩量调整，华为算力链大面积退潮，旅游酒店板块逆势走强
 
 平台：财联社热门；榜单排名：7；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2557468
 
-### N12｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
+### N11｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787634
+
+### N12｜SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3787681
 
 ### N13｜AI芯片卖爆了？博通“报喜”：收入同比猛增245%，Q4业绩及指引均超预期！
 
@@ -298,11 +289,11 @@ Thinking Machines Lab 于 12 月 9 日推出 Tinker Serving 公测，Tinker 用�
 
 链接：https://www.cls.cn/detail/2558021
 
-### N14｜SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成
+### N14｜从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻
 
-平台：华尔街见闻；榜单排名：10；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787681
+链接：https://wallstreetcn.com/articles/3787735
 
 ### N15｜美国AI基建遭遇新阻力：共和党参议员拟推动数据中心停建一年
 
@@ -334,10 +325,4 @@ Thinking Machines Lab 于 12 月 9 日推出 Tinker Serving 公测，Tinker 用�
 
 链接：https://search.bilibili.com/all?keyword=AI%E5%9B%9B%E5%A4%A9%E5%87%BB%E7%A0%B45%E4%B8%AA%E5%8D%83%E7%A6%A7%E5%B9%B4%E7%BA%A7%E9%9A%BE%E9%A2%98
 
-### N20｜AI狂奔之际人文能否与之同行
-
-平台：bilibili 热搜；榜单排名：29；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%8B%82%E5%A5%94%E4%B9%8B%E9%99%85%E4%BA%BA%E6%96%87%E8%83%BD%E5%90%A6%E4%B8%8E%E4%B9%8B%E5%90%8C%E8%A1%8C
-
-核对：AI HOT 23 条；TrendRadar 20 条。
+核对：AI HOT 22 条；TrendRadar 19 条。
