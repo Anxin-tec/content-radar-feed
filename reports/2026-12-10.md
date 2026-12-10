@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-10
 
-数据生成时间：2026-12-10T15:53:37+08:00（北京时间）
+数据生成时间：2026-12-10T16:33:20+08:00（北京时间）
 
-AI HOT：22 条；TrendRadar：20 条 AI 相关热点。
+AI HOT：23 条；TrendRadar：20 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -182,7 +182,16 @@ MIT CSAIL 团队在 12 月 1 日发表于 Nature Biomedical Engineering 的开�
 原文：https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
 收录页：https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve
 
-### A20｜OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计
+### A20｜Black Forest Labs 收购苏黎世机器人公司 mimic robotics
+
+Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。
+
+来源：Black Forest Labs：Blog（网页）；发布时间：2026-12-09T16:00:00Z
+
+原文：https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics
+收录页：https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs
+
+### A21｜OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计
 
 OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。
 
@@ -191,7 +200,7 @@ OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计�
 原文：https://openai.com/index/mazda-openai-automotive-design-astra
 收录页：https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w
 
-### A21｜Grok Build 网页端体验提速：进入聊天快 6.8 倍
+### A22｜Grok Build 网页端体验提速：进入聊天快 6.8 倍
 
 Grok Build 作者宣布网页端体验提速：进入聊天快 6.8 倍，从链接打开聊天快 2.4 倍，加载智能体列表快 1.6 倍。
 
@@ -200,7 +209,7 @@ Grok Build 作者宣布网页端体验提速：进入聊天快 6.8 倍，从链�
 原文：https://x.com/mattyp/status/2130663042451165496
 收录页：https://aihot.news/items/rbfpwnc8qto0qges01l5t6xke
 
-### A22｜OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告
+### A23｜OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告
 
 OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。
 
@@ -235,29 +244,29 @@ OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估�
 
 链接：https://www.cls.cn/detail/2557987
 
-### N5｜英伟达回应黄仁勋降薪
-
-平台：抖音；榜单排名：4；实际出现快照数：1。
-
-链接：https://www.douyin.com/hot/2793191
-
-### N6｜美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望
+### N5｜美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787583
 
-### N7｜美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%
+### N6｜美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787694
 
-### N8｜市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点
+### N7｜市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点
 
 平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2557780
+
+### N8｜英伟达回应黄仁勋降薪
+
+平台：抖音；榜单排名：5；实际出现快照数：1。
+
+链接：https://www.douyin.com/hot/2793191
 
 ### N9｜中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？
 
@@ -265,29 +274,29 @@ OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估�
 
 链接：https://www.zhihu.com/question/2113239430312076850
 
-### N10｜外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切
-
-平台：澎湃新闻；榜单排名：6；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34660328
-
-### N11｜【焦点复盘】市场普涨次日现缩量调整，华为算力链大面积退潮，旅游酒店板块逆势走强
+### N10｜【焦点复盘】市场普涨次日现缩量调整，华为算力链大面积退潮，旅游酒店板块逆势走强
 
 平台：财联社热门；榜单排名：7；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2557468
 
-### N12｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
+### N11｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787634
 
-### N13｜SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成
+### N12｜SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787681
+
+### N13｜从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787735
 
 ### N14｜AI芯片卖爆了？博通“报喜”：收入同比猛增245%，Q4业绩及指引均超预期！
 
@@ -295,21 +304,21 @@ OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估�
 
 链接：https://www.cls.cn/detail/2558021
 
-### N15｜从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻
+### N15｜AI基建遇阻：美国参议员霍利拟提议禁止新建数据中心，为期一年
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787735
+链接：https://wallstreetcn.com/articles/3787726
 
-### N16｜美国AI基建遭遇新阻力：共和党参议员拟推动数据中心停建一年
+### N16｜ChatGPT蝉联美国iPhone下载榜冠军 谷歌推出企业AI子智能体 | 环球市场
 
-平台：财联社热门；榜单排名：10；实际出现快照数：1。
+平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2557887
+链接：https://www.cls.cn/detail/2558044
 
 ### N17｜著名作曲家谷建芬发起维权：经典作品被侵权，部分内容被AI化
 
-平台：澎湃新闻；榜单排名：15；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34662636
 
@@ -331,4 +340,4 @@ OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估�
 
 链接：https://search.bilibili.com/all?keyword=AI%E5%9B%9B%E5%A4%A9%E5%87%BB%E7%A0%B45%E4%B8%AA%E5%8D%83%E7%A6%A7%E5%B9%B4%E7%BA%A7%E9%9A%BE%E9%A2%98
 
-核对：AI HOT 22 条；TrendRadar 20 条。
+核对：AI HOT 23 条；TrendRadar 20 条。
