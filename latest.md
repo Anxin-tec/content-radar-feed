@@ -1,8 +1,8 @@
-# AI 日报｜2026-12-10
+# AI 日报｜2026-12-11
 
-数据生成时间：2026-12-10T19:14:22+08:00（北京时间）
+数据生成时间：2026-12-11T16:13:12+08:00（北京时间）
 
-AI HOT：22 条；TrendRadar：22 条 AI 相关热点。
+AI HOT：11 条；TrendRadar：33 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -11,336 +11,303 @@ AI HOT：22 条；TrendRadar：22 条 AI 相关热点。
 
 ## AI HOT 完整资讯
 
-### A1｜Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项
+### A1｜Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件
 
-Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。
+月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。
 
-来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-12-10T03:00:03Z
+来源：公众号：月之暗面（Kimi）；发布时间：2026-12-11T05:00:00Z
 
-原文：https://x.com/rohanpaul_ai/status/2130860063015465419
-收录页：https://aihot.news/items/x9hp09nc4byxuytjglttq6in8
+原文：https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ
+收录页：https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr
 
-### A2｜Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款
+### A2｜从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略
 
-Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。
+作者基于近3周高频更新后的实际使用，发布 Google Antigravity 完全攻略，覆盖安装、界面设置、权限与额度，并演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等命令。
 
-来源：X：indigo (@indigox)；发布时间：2026-12-10T01:39:15Z
+来源：公众号：数字生命卡兹克；发布时间：2026-12-10T23:56:00Z
 
-原文：https://x.com/indigox/status/2130839729851756794
-收录页：https://aihot.news/items/xbmmji4e536z61j349e12go6r
+原文：https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ
+收录页：https://aihot.news/items/xbkt87tgnsc7nky0oerty2rxs
 
-### A3｜Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数
+### A3｜黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案
 
-Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据，面向 Pro、Max、Ultra、Team 和 Enterprise 用户开放。
+黄仁勋第三次出席美国国会作证，宣布英伟达将转向端到端合规业务模式：向云服务商交付完整计算机系统而非单个部件，保留系统所有权并要求披露所有终端用户，必要时需获得美国商务部许可，同时将实地检查设备以核实合规情况。
 
-来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-10T00:41:59Z
+来源：TechCrunch：AI（RSS）；发布时间：2026-12-10T21:20:03Z
 
-原文：https://x.com/adocomplete/status/2130825320840434089
-收录页：https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6
+原文：https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+收录页：https://aihot.news/items/bi697yn36snly72vv5nkkrir0
 
-### A4｜英伟达延迟提交10-Q，风险因素增至11项
+### A4｜Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售
 
-英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。
+Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。
 
-来源：TechCrunch：AI（RSS）；发布时间：2026-12-10T00:38:14Z
+来源：X：Google (@Google)；发布时间：2026-12-10T20:46:57Z
 
-原文：https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
-收录页：https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip
+原文：https://x.com/Google/status/2131128559779614918
+收录页：https://aihot.news/items/ivsgfez985dr835ighdekibw7
 
-### A5｜CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险
+### A5｜英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本
 
-CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。
+英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。
 
-来源：CMU：Machine Learning Blog；发布时间：2026-12-10T00:07:59Z
+来源：The Decoder：AI News（RSS）；发布时间：2026-12-10T19:01:31Z
 
-原文：https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/
-收录页：https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx
+原文：https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/
+收录页：https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72
 
-### A6｜卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同
+### A6｜Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元
 
-作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。
+Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。
 
-来源：公众号：数字生命卡兹克；发布时间：2026-12-09T23:56:00Z
+来源：Epoch AI：Gradient Updates（RSS）；发布时间：2026-12-10T18:26:05Z
 
-原文：https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g
-收录页：https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp
+原文：https://epochai.substack.com/p/what-happens-if-ai-revenue-growth
+收录页：https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau
 
-### A7｜OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型
+### A7｜Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译
 
-OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。
+Josh Woodward 宣布智能眼镜从今天起开售，重 41g，单次充电最长可用 9 小时，支持 70+ 种语言实时翻译，并配有物理开关。他还提到音质表现不错，适合外出通话和听音乐。
 
-来源：X：OpenClaw (@openclaw)；发布时间：2026-12-09T22:34:48Z
+来源：X：Josh Woodward (@joshwoodward, Google Labs VP)；发布时间：2026-12-10T17:11:54Z
 
-原文：https://x.com/openclaw/status/2130793311766233305
-收录页：https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy
+原文：https://x.com/joshwoodward/status/2131074439009947711
+收录页：https://aihot.news/items/sjsjtnpmtellnv30oj3uwas6i
 
-### A8｜Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4
+### A8｜Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型
 
-Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。
+Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。
 
-来源：Google Blog：AI（RSS）；发布时间：2026-12-09T22:30:00Z
+来源：Google Blog：AI（RSS）；发布时间：2026-12-10T17:00:00Z
 
-原文：https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
-收录页：https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6
+原文：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+收录页：https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6
 
-### A9｜Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型
+### A9｜Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分
 
-Midjourney 宣布曾订阅但当前未付费的用户可直接登录，免费获得 25 张图片额度，试用其最新 V9 图像模型。其引用内容介绍 V9 带来 live-image 预览（输入时实时呈现）、4K 放大器、新编辑模型、更好的排版以及支持更长复杂提示词的 thinking mode。
+Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。
 
-来源：X：Midjourney (@midjourney)；发布时间：2026-12-09T22:03:52Z
+来源：X：Microsoft AI (@MicrosoftAI)；发布时间：2026-12-10T16:12:45Z
 
-原文：https://x.com/midjourney/status/2130785527070949681
-收录页：https://aihot.news/items/zhuc4lw7kbf9o3ee1zfic1c9b
+原文：https://x.com/MicrosoftAI/status/2131059553689280603
+收录页：https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h
 
-### A10｜AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破
+### A10｜Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络
 
-Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。
+Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。
 
-来源：Timothy B. Lee：Understanding AI（RSS）；发布时间：2026-12-09T21:45:40Z
+来源：Google DeepMind：Blog（RSS）；发布时间：2026-12-10T13:59:25Z
 
-原文：https://www.understandingai.org/p/the-ai-encryption-scare-explained
-收录页：https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6
+原文：https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+收录页：https://aihot.news/items/qpxu178xrildm3xpyotq3hiet
 
-### A11｜英伟达申报披露黄仁勋年度基本薪资降至1美元
+### A11｜美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布
 
-英伟达12月9日提交的申报披露，黄仁勋复任首席执行官后，年度基本薪资降至1美元，直至2028财年末不参加现金激励计划，也不会在预计于2027年3月进行的2028财年高管薪酬流程中获得新股权奖励。四位高管各获目标价值1,500万美元的限制性股票单位。Colette Kress因代理首席执行官另获25万美元现金津贴及目标价值2,000万美元的限制性股票单位。
+X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。
 
-来源：英伟达证券申报；发布时间：2026-12-09T21:39:34Z
+来源：Hacker News：AI 热帖；发布时间：2026-12-10T09:25:06Z
 
-原文：https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm
-收录页：https://aihot.news/items/wccql804om0qway3ngd09pfw7
-
-### A12｜美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人
-
-美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。
-
-来源：Ars Technica：AI（RSS）；发布时间：2026-12-09T21:15:28Z
-
-原文：https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/
-收录页：https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb
-
-### A13｜Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个
-
-Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。
-
-来源：Cloudflare AI 博客；发布时间：2026-12-09T20:27:24Z
-
-原文：https://blog.cloudflare.com/new-security-audit-skill/
-收录页：https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt
-
-### A14｜Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode
-
-Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。
-
-来源：X：Midjourney (@midjourney)；发布时间：2026-12-09T20:19:52Z
-
-原文：https://x.com/midjourney/status/2130759354194518145
-收录页：https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi
-
-### A15｜MIT 研究用卫星测得 SpaceX Colossus 2 数据中心 NOx 排放
-
-MIT 航空航天团队利用 NASA TEMPO 卫星数据首次量化了一个数据中心从太空可探测的空气污染排放，研究对象是位于孟菲斯的 SpaceX Colossus 2，为美国功率容量最大的数据中心之一，2026 年 1 月投运后主要由临时拖车式燃气轮机供电。
-
-来源：MIT News（RSS）；发布时间：2026-12-09T19:20:00Z
-
-原文：https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
-收录页：https://aihot.news/items/ck3uj76uq5xb6r9u00z666uab
-
-### A16｜Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发
-
-Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。
-
-来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-09T17:50:37Z
-
-原文：https://x.com/adocomplete/status/2130721797083664851
-收录页：https://aihot.news/items/rmhex6paz84r343ev166qjuj8
-
-### A17｜Perplexity 支持在一个 Project 中添加多个 Teammates 协作
-
-Perplexity 宣布可在一个 Project 中添加多个 Teammates，各自拥有独立的指令和工具。用户给出目标后，多个 Teammates 会分工、互相协作并在需要决策时拉入用户；Project 内所有人基于并编辑同一套文件和 artifacts。
-
-来源：X：Perplexity (@perplexity_ai)；发布时间：2026-12-09T17:06:59Z
-
-原文：https://x.com/perplexity_ai/status/2130710815858950333
-收录页：https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x
-
-### A18｜Google 宣布 Gemini agent for business 今日起全球推出
-
-Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。
-
-来源：X：Sundar Pichai (@sundarpichai)；发布时间：2026-12-09T16:54:04Z
-
-原文：https://x.com/sundarpichai/status/2130707563381694577
-收录页：https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss
-
-### A19｜MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型
-
-MIT CSAIL 团队在 12 月 1 日发表于 Nature Biomedical Engineering 的开放获取论文中，提出从睡眠呼吸重构脑活动模式来检测抗抑郁药使用的 AI 模型，配合卧室无接触无线传感器，患者无需记录任何信息。
-
-来源：MIT News（RSS）；发布时间：2026-12-09T16:25:00Z
-
-原文：https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
-收录页：https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve
-
-### A20｜Black Forest Labs 收购苏黎世机器人公司 mimic robotics
-
-Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。
-
-来源：Black Forest Labs：Blog（网页）；发布时间：2026-12-09T16:00:00Z
-
-原文：https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics
-收录页：https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs
-
-### A21｜OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计
-
-OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。
-
-来源：OpenAI 官网动态；发布时间：2026-12-09T16:00:00Z
-
-原文：https://openai.com/index/mazda-openai-automotive-design-astra
-收录页：https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w
-
-### A22｜Grok Build 网页端体验提速：进入聊天快 6.8 倍
-
-Grok Build 作者宣布网页端体验提速：进入聊天快 6.8 倍，从链接打开聊天快 2.4 倍，加载智能体列表快 1.6 倍。
-
-来源：X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)；发布时间：2026-12-09T13:57:09Z
-
-原文：https://x.com/mattyp/status/2130663042451165496
-收录页：https://aihot.news/items/rbfpwnc8qto0qges01l5t6xke
+原文：https://twitter.com/superalesha/status/2130956967006908910
+收录页：https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜美国会提出法案要求平台登记下载中国AI工具的人员，外交部回应
+### N1｜英伟达RTX3070TI或将回归
 
-平台：财联社热门；榜单排名：2；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：1；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2558549
+链接：https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BERTX3070TI%E6%88%96%E5%B0%86%E5%9B%9E%E5%BD%92
 
-### N2｜英伟达回应黄仁勋降薪
+### N2｜鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌
 
-平台：抖音；榜单排名：2；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
 
-链接：https://www.douyin.com/hot/2793191
+链接：https://wallstreetcn.com/articles/3787760
 
 ### N3｜英伟达压线提交季报：未重述报表，未将Megaspeed列入关联方，面临大额出口罚单
 
-平台：华尔街见闻；榜单排名：2；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：2；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787737
 
-### N4｜中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国
+### N4｜外媒称DeepSeek正筹划上市
 
-平台：财联社热门；榜单排名：3；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：3；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2557610
+链接：https://search.bilibili.com/all?keyword=%E5%A4%96%E5%AA%92%E7%A7%B0DeepSeek%E6%AD%A3%E7%AD%B9%E5%88%92%E4%B8%8A%E5%B8%82
 
-### N5｜AI赋能千行百业激活消费新动能
+### N5｜人民日报评论：国产算力 撑起中国AI下一程
 
-平台：微博；榜单排名：3；实际出现快照数：1。
+平台：财联社热门；榜单排名：3；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%23AI%E8%B5%8B%E8%83%BD%E5%8D%83%E8%A1%8C%E7%99%BE%E4%B8%9A%E6%BF%80%E6%B4%BB%E6%B6%88%E8%B4%B9%E6%96%B0%E5%8A%A8%E8%83%BD%23
+链接：https://www.cls.cn/detail/2559501
 
-### N6｜美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望
-
-平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3787583
-
-### N7｜美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%
+### N6｜美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787694
 
-### N8｜市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点
+### N7｜什么信号？马斯克重磅警告：AI数据中心债务危机已至！
 
-平台：财联社热门；榜单排名：5；实际出现快照数：2。
+平台：财联社热门；榜单排名：5；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2557780
+链接：https://www.cls.cn/detail/2559243
 
-### N9｜中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？
+### N8｜字节内部全员信提出学习苹果、台积电，回归职能化管理，为何要这样调整？过去的事业部制不适合 AI 时代了吗？
 
 平台：知乎；榜单排名：5；实际出现快照数：2。
 
-链接：https://www.zhihu.com/question/2113239430312076850
+链接：https://www.zhihu.com/question/2114033366697898064
 
-### N10｜【焦点复盘】市场普涨次日现缩量调整，华为算力链大面积退潮，旅游酒店板块逆势走强
+### N9｜6万亿市值化为乌有！英伟达抹去“黄仁勋回归”以来所有涨幅
 
-平台：财联社热门；榜单排名：7；实际出现快照数：2。
+平台：财联社热门；榜单排名：6；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2557468
+链接：https://www.cls.cn/detail/2559329
 
-### N11｜谷歌AI攻克数学难题展现何种能力
+### N10｜报道：DeepSeek拟在2月初前提交IPO申请，目标估值2500亿美元
 
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B
+链接：https://wallstreetcn.com/articles/3787792
 
-### N12｜Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法
+### N11｜中央经济工作会议关注AI“就业影响”  后续配套政策可期
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+平台：财联社热门；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787634
+链接：https://www.cls.cn/detail/2559218
 
-### N13｜SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成
+### N12｜马上评｜谷建芬维权：AI翻唱走红，不能伤害作曲家
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3787681
-
-### N14｜从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787735
-
-### N15｜马上评｜谷建芬维权：AI翻唱走红，不能伤害作曲家
-
-平台：澎湃新闻；榜单排名：9；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：9；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34666316
 
-### N16｜AI基建遇阻：美国参议员霍利拟提议禁止新建数据中心，为期一年
+### N13｜DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴
+
+平台：财联社热门；榜单排名：10；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2559116
+
+### N14｜经典歌曲未经授权被使用，谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？
+
+平台：澎湃新闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34670612
+
+### N15｜狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787726
+链接：https://wallstreetcn.com/articles/3787852
 
-### N17｜著名作曲家谷建芬发起维权：经典作品被侵权，部分内容被AI化
+### N16｜如何看待 OpenAI 被曝解散数学团队？若消息为真，为什么在这个节点踩刹车？
 
-平台：澎湃新闻；榜单排名：12；实际出现快照数：1。
+平台：知乎；榜单排名：11；实际出现快照数：2。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34662636
+链接：https://www.zhihu.com/question/2114405290032620392
 
-### N18｜“学生盛饭被批监控”系AI生成
+### N17｜Anthropic CEO“隔空炮轰”黄仁勋和扎克伯格：他们不懂AI系统复杂性！
 
-平台：抖音；榜单排名：14；实际出现快照数：1。
+平台：财联社热门；榜单排名：12；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2559311
+
+### N18｜美方调查了DeepSeek，有一个惊人发现！
+
+平台：凤凰网；榜单排名：12；实际出现快照数：2。
+
+链接：https://news.ifeng.com/c/8ykbFPsQ1ZI
+
+### N19｜甲亢哥深圳首播被女机器人整懵
+
+平台：百度热搜；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%B7%B1%E5%9C%B3%E9%A6%96%E6%92%AD%E8%A2%AB%E5%A5%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B4%E6%87%B5
+
+### N20｜一图看懂 | 能应对“AI威胁”的量子科技，有多强大？
+
+平台：财联社热门；榜单排名：13；实际出现快照数：2。
+
+链接：https://www.cls.cn/detail/2558689
+
+### N21｜甲亢哥被中国机器人复刻动作
+
+平台：微博；榜单排名：14；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%A4%8D%E5%88%BB%E5%8A%A8%E4%BD%9C
+
+### N22｜怎么看 Anthropic 正式禁止 Claude 研究破解主流密码学的方法，部分数学研究也可能受限？
+
+平台：知乎；榜单排名：17；实际出现快照数：2。
+
+链接：https://www.zhihu.com/question/2114056669542065348
+
+### N23｜甲亢哥直呼：中国的机器人会飞
+
+平台：百度热搜；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%9B%B4%E5%91%BC%EF%BC%9A%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BC%9A%E9%A3%9E
+
+### N24｜甲亢哥为了踹倒机器人累惨了
+
+平台：微博；榜单排名：18；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%BA%E4%BA%86%E8%B8%B9%E5%80%92%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%B4%AF%E6%83%A8%E4%BA%86%23
+
+### N25｜从特朗普态度转变、撤销安全许可再到年薪砍至 1 美元，客观来看，黄仁勋是不是就不应该回英伟达？
+
+平台：知乎；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2114348735279003410
+
+### N26｜如何看待美东时间 12 月 10 日，Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
+
+平台：知乎；榜单排名：19；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2114469144280183492
+
+### N27｜“学生盛饭被批监控”系AI生成
+
+平台：抖音；榜单排名：20；实际出现快照数：1。
 
 链接：https://www.douyin.com/hot/2794197
 
-### N19｜如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？
+### N28｜英伟达回应黄仁勋降薪
 
-平台：知乎；榜单排名：16；实际出现快照数：2。
+平台：抖音；榜单排名：25；实际出现快照数：2。
 
-链接：https://www.zhihu.com/question/2113933189555283674
+链接：https://www.douyin.com/hot/2793191
 
-### N20｜中国如何把工业优势变成AI优势
+### N29｜机器人完美复刻甲亢哥动作
 
-平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
+平台：今日头条；榜单排名：25；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%A6%82%E4%BD%95%E6%8A%8A%E5%B7%A5%E4%B8%9A%E4%BC%98%E5%8A%BF%E5%8F%98%E6%88%90AI%E4%BC%98%E5%8A%BF
+链接：https://www.toutiao.com/trending/7717633510185615881/
 
-### N21｜AI版的聊斋系列太好看了
+### N30｜英伟达芯片改售为租
 
-平台：抖音；榜单排名：23；实际出现快照数：2。
+平台：微博；榜单排名：27；实际出现快照数：1。
 
-链接：https://www.douyin.com/hot/2791339
+链接：https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F
 
-### N22｜AI四天击破5个千禧年级难题
+### N31｜博主用AI续写《爱情公寓》关谷悠悠婚礼
 
-平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+平台：百度热搜；榜单排名：28；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=AI%E5%9B%9B%E5%A4%A9%E5%87%BB%E7%A0%B45%E4%B8%AA%E5%8D%83%E7%A6%A7%E5%B9%B4%E7%BA%A7%E9%9A%BE%E9%A2%98
+链接：https://www.baidu.com/s?wd=%E5%8D%9A%E4%B8%BB%E7%94%A8AI%E7%BB%AD%E5%86%99%E3%80%8A%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93%E3%80%8B%E5%85%B3%E8%B0%B7%E6%82%A0%E6%82%A0%E5%A9%9A%E7%A4%BC
 
-核对：AI HOT 22 条；TrendRadar 22 条。
+### N32｜找不到外星人与超级AI有关吗
+
+平台：bilibili 热搜；榜单排名：29；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97
+
+### N33｜甲亢哥挑战全球跑步最快机器人
+
+平台：抖音；榜单排名：29；实际出现快照数：2。
+
+链接：https://www.douyin.com/hot/2795693
+
+核对：AI HOT 11 条；TrendRadar 33 条。
