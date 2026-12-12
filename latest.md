@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-12
 
-数据生成时间：2026-12-12T19:58:22+08:00（北京时间）
+数据生成时间：2026-12-12T20:17:55+08:00（北京时间）
 
 AI HOT：18 条；TrendRadar：30 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -235,11 +235,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E5%9C%A8%E6%88%91%E5%9B%BD%E8%AE%BE%E7%AB%8B%E5%85%A8%E8%B5%84%E5%AD%90%E5%85%AC%E5%8F%B8
 
-### N11｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
+### N11｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
 
 平台：财联社热门；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2560346
+链接：https://www.cls.cn/detail/2559772
 
 ### N12｜狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链
 
@@ -247,11 +247,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://wallstreetcn.com/articles/3787852
 
-### N13｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
+### N13｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
 
 平台：财联社热门；榜单排名：8；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2559772
+链接：https://www.cls.cn/detail/2560346
 
 ### N14｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
 
@@ -325,11 +325,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://s.weibo.com/weibo?q=%23OpenAI%E5%9C%A8%E5%8D%8E%E6%88%90%E7%AB%8B%E9%A6%96%E5%AE%B6%E5%AD%90%E5%85%AC%E5%8F%B8%23
 
-### N26｜广电支持平台做付费AI短剧
+### N26｜付费AI短剧
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%E5%B9%BF%E7%94%B5%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0%E5%81%9A%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7
+链接：https://s.weibo.com/weibo?q=%23%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7%23
 
 ### N27｜解读美国为何卡死英伟达
 
