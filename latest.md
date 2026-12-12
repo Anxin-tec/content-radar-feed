@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-12
 
-数据生成时间：2026-12-12T16:57:11+08:00（北京时间）
+数据生成时间：2026-12-12T17:54:51+08:00（北京时间）
 
-AI HOT：18 条；TrendRadar：30 条 AI 相关热点。
+AI HOT：18 条；TrendRadar：32 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -217,17 +217,17 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.thepaper.cn/newsDetail_forward_34670612
 
-### N8｜AI越强，“卖铲人”越危险？高盛交易员看空软件与算力基建，看好头部模型公司
-
-平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787913
-
-### N9｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
+### N8｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
 
 平台：财联社热门；榜单排名：6；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2560346
+
+### N9｜AI越强，“卖铲人”越危险？高盛交易员看空软件与算力基建，看好头部模型公司
+
+平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787913
 
 ### N10｜付费AI短剧
 
@@ -241,89 +241,89 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.zhihu.com/question/2114669405368076052
 
-### N12｜AI是否会取代科学家
-
-平台：bilibili 热搜；榜单排名：7；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E6%98%AF%E5%90%A6%E4%BC%9A%E5%8F%96%E4%BB%A3%E7%A7%91%E5%AD%A6%E5%AE%B6
-
-### N13｜OpenAI在我国设立全资子公司
+### N12｜OpenAI在我国设立全资子公司
 
 平台：bilibili 热搜；榜单排名：7；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E5%9C%A8%E6%88%91%E5%9B%BD%E8%AE%BE%E7%AB%8B%E5%85%A8%E8%B5%84%E5%AD%90%E5%85%AC%E5%8F%B8
 
-### N14｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
+### N13｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
 
 平台：财联社热门；榜单排名：7；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2560364
 
-### N15｜OpenAI 在中国开公司了，瞄准苹果供应链
-
-平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787900
-
-### N16｜狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链
+### N14｜狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787852
 
-### N17｜解读美国为何卡死英伟达
+### N15｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
+
+平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787943
+
+### N16｜AI是否会取代科学家
 
 平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
+链接：https://search.bilibili.com/all?keyword=AI%E6%98%AF%E5%90%A6%E4%BC%9A%E5%8F%96%E4%BB%A3%E7%A7%91%E5%AD%A6%E5%AE%B6
 
-### N18｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
+### N17｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
 
 平台：财联社热门；榜单排名：8；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2560254
 
-### N19｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
+### N18｜OpenAI 在中国开公司了，瞄准苹果供应链
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787943
+链接：https://wallstreetcn.com/articles/3787900
 
-### N20｜盖茨警告AI网络攻击将进入高发期 未来一年或每周都有安全事件
+### N19｜盖茨警告AI网络攻击将进入高发期 未来一年或每周都有安全事件
 
 平台：财联社热门；榜单排名：9；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560208
 
-### N21｜英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
+### N20｜英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
 
 平台：知乎；榜单排名：9；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2114406861415903784
 
-### N22｜首部保代规范出台，首次对AI使用划红线，明确五大从业禁止
-
-平台：财联社热门；榜单排名：10；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2560067
-
-### N23｜黄仁勋迎10天内第三场国会“拷问”，英伟达拟“以租代售”收紧海外AI算力管控
+### N21｜黄仁勋迎10天内第三场国会“拷问”，英伟达拟“以租代售”收紧海外AI算力管控
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787836
 
-### N24｜如何看待 Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
+### N22｜首部保代规范出台，首次对AI使用划红线，明确五大从业禁止
+
+平台：财联社热门；榜单排名：11；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2560067
+
+### N23｜如何看待 Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2114469144280183492
 
-### N25｜OpenAI在中国内地首设子公司
+### N24｜OpenAI在中国内地首设子公司
 
 平台：百度热搜；榜单排名：12；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=OpenAI%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E9%A6%96%E8%AE%BE%E5%AD%90%E5%85%AC%E5%8F%B8
+
+### N25｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
+
+平台：财联社热门；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2559772
 
 ### N26｜Anthropic 宣布推迟训练下一代模型 6 周，为什么这时候选择给竞争对手追赶时间？
 
@@ -337,22 +337,34 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.thepaper.cn/newsDetail_forward_34503692
 
-### N28｜OpenAI在华成立首家子公司
+### N28｜30款主流大模型强度排行
+
+平台：bilibili 热搜；榜单排名：18；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=30%E6%AC%BE%E4%B8%BB%E6%B5%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%BA%E5%BA%A6%E6%8E%92%E8%A1%8C
+
+### N29｜OpenAI在华成立首家子公司
 
 平台：微博；榜单排名：18；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23OpenAI%E5%9C%A8%E5%8D%8E%E6%88%90%E7%AB%8B%E9%A6%96%E5%AE%B6%E5%AD%90%E5%85%AC%E5%8F%B8%23
 
-### N29｜找不到外星人与超级AI有关吗
+### N30｜解读美国为何卡死英伟达
+
+平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
+
+### N31｜找不到外星人与超级AI有关吗
 
 平台：bilibili 热搜；榜单排名：24；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97
 
-### N30｜英伟达从芯片供应商变身算力房东
+### N32｜英伟达从芯片供应商变身算力房东
 
 平台：今日头条；榜单排名：28；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7717845365231452698/
 
-核对：AI HOT 18 条；TrendRadar 30 条。
+核对：AI HOT 18 条；TrendRadar 32 条。
