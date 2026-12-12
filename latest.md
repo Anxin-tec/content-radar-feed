@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-12
 
-数据生成时间：2026-12-12T18:16:40+08:00（北京时间）
+数据生成时间：2026-12-12T18:29:00+08:00（北京时间）
 
 AI HOT：18 条；TrendRadar：32 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -259,11 +259,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560364
 
-### N15｜OpenAI 在中国开公司了，瞄准苹果供应链
+### N15｜四大平台 付费AI短剧
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+平台：百度热搜；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787900
+链接：https://www.baidu.com/s?wd=%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0+%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7
 
 ### N16｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
 
@@ -277,35 +277,35 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560208
 
-### N18｜英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
-
-平台：知乎；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2114406861415903784
-
-### N19｜黄仁勋迎10天内第三场国会“拷问”，英伟达拟“以租代售”收紧海外AI算力管控
+### N18｜黄仁勋迎10天内第三场国会“拷问”，英伟达拟“以租代售”收紧海外AI算力管控
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787836
 
-### N20｜付费AI短剧
+### N19｜付费AI短剧
 
 平台：微博；榜单排名：10；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7%23
 
-### N21｜首部保代规范出台，首次对AI使用划红线，明确五大从业禁止
+### N20｜首部保代规范出台，首次对AI使用划红线，明确五大从业禁止
 
 平台：财联社热门；榜单排名：11；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2560067
 
-### N22｜如何看待 Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
+### N21｜如何看待 Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2114469144280183492
+
+### N22｜英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
+
+平台：知乎；榜单排名：11；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2114406861415903784
 
 ### N23｜OpenAI在中国内地首设子公司
 
@@ -331,27 +331,27 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.thepaper.cn/newsDetail_forward_34503692
 
-### N27｜解读美国为何卡死英伟达
-
-平台：bilibili 热搜；榜单排名：17；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
-
-### N28｜OpenAI在华成立首家子公司
+### N27｜OpenAI在华成立首家子公司
 
 平台：微博；榜单排名：18；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23OpenAI%E5%9C%A8%E5%8D%8E%E6%88%90%E7%AB%8B%E9%A6%96%E5%AE%B6%E5%AD%90%E5%85%AC%E5%8F%B8%23
 
-### N29｜四大平台 付费AI短剧
+### N28｜广电支持平台做付费AI短剧
 
-平台：百度热搜；榜单排名：20；实际出现快照数：1。
+平台：微博；榜单排名：18；实际出现快照数：1。
 
-链接：https://www.baidu.com/s?wd=%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0+%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7
+链接：https://s.weibo.com/weibo?q=%E5%B9%BF%E7%94%B5%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0%E5%81%9A%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7
+
+### N29｜解读美国为何卡死英伟达
+
+平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
 
 ### N30｜GPT-6.3 Astra真实水平如何
 
-平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=GPT-6.3+Astra%E7%9C%9F%E5%AE%9E%E6%B0%B4%E5%B9%B3%E5%A6%82%E4%BD%95
 
