@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-12
 
-数据生成时间：2026-12-12T16:26:03+08:00（北京时间）
+数据生成时间：2026-12-12T16:57:11+08:00（北京时间）
 
-AI HOT：17 条；TrendRadar：33 条 AI 相关热点。
+AI HOT：18 条；TrendRadar：30 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -11,7 +11,16 @@ AI HOT：17 条；TrendRadar：33 条 AI 相关热点。
 
 ## AI HOT 完整资讯
 
-### A1｜OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频
+### A1｜OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏
+
+OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。
+
+来源：IT之家·人工智能；发布时间：2026-12-12T08:32:33.190000Z
+
+原文：https://www.ithome.com/1/040/972.htm
+收录页：https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8
+
+### A2｜OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频
 
 OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。第三方评测显示其在多项基准上接近或领先同期前沿模型，同时在成本效率、3D 渲染与设计任务上获得较多正面反馈。
 
@@ -20,7 +29,7 @@ OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编�
 原文：https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
 收录页：https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83
 
-### A2｜作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语
+### A3｜作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语
 
 作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。
 
@@ -29,7 +38,7 @@ OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编�
 原文：https://x.com/aiwarts/status/2131591452425912595
 收录页：https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4
 
-### A3｜OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式
+### A4｜OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式
 
 OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。
 
@@ -38,7 +47,7 @@ OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上�
 原文：https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg
 收录页：https://aihot.news/items/ta7rvstzvsicvx64u69gu3054
 
-### A4｜OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用
+### A5｜OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用
 
 OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。OpenClaw 转发了该公告并称用户现可在 OpenClaw 中试用 GPT-6.3 Astra。
 
@@ -47,7 +56,7 @@ OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上�
 原文：https://x.com/openclaw/status/2131479848019530056
 收录页：https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm
 
-### A5｜OpenAI 开始向多档用户推送 GPT-6.3 Astra
+### A6｜OpenAI 开始向多档用户推送 GPT-6.3 Astra
 
 OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。
 
@@ -56,7 +65,7 @@ OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus�
 原文：https://x.com/OpenAI/status/2131479599213351401
 收录页：https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h
 
-### A6｜Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作
+### A7｜Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作
 
 Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应用前先征询用户同意。
 
@@ -65,7 +74,7 @@ Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Ba
 原文：https://x.com/adocomplete/status/2131479138028392622
 收录页：https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk
 
-### A7｜OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音
+### A8｜OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音
 
 OpenAI 发布 GPT-6.3 Astra，首次可直接感知动态画面与声音，能将说话人语气变化或画外音与屏幕内容关联。通过批量处理视频帧降低 token 消耗，使分析更快更省，同时在视频和动画生成与编辑上有大幅提升。
 
@@ -74,7 +83,7 @@ OpenAI 发布 GPT-6.3 Astra，首次可直接感知动态画面与声音，能�
 原文：https://x.com/OpenAI/status/2131478217202823298
 收录页：https://aihot.news/items/mnypfsrt66aj617to4qwafaxz
 
-### A8｜GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%
+### A9｜GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%
 
 OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon 和 Claude Fable 5.2，并在 Vals Code Migration 上取得 89.6% 的新高。
 
@@ -83,7 +92,7 @@ OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模�
 原文：https://x.com/OpenRouter/status/2131468787677598086
 收录页：https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx
 
-### A9｜OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务
+### A10｜OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务
 
 OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。
 
@@ -92,7 +101,7 @@ OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode）�
 原文：https://x.com/OpenAIDevs/status/2131467829304320247
 收录页：https://aihot.news/items/ijrofyu8r934qmeocy5r371aq
 
-### A10｜OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先
+### A11｜OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先
 
 OpenAI 宣布 GPT-6.3 Astra 在衡量模型 CLI 任务完成能力的 Terminal-Bench 4.1 上超过所有受测领先模型，且每任务成本更低。Plus、Pro 和 Business 用户在同档位下可获得的用量是 GPT-6.2 Astra 的 3 倍。
 
@@ -101,7 +110,7 @@ OpenAI 宣布 GPT-6.3 Astra 在衡量模型 CLI 任务完成能力的 Terminal-B
 原文：https://x.com/OpenAIDevs/status/2131467795682725989
 收录页：https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d
 
-### A11｜OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线
+### A12｜OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线
 
 OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。它被定位为迄今最快的前沿模型，当天起可在 Codex 和 API 中使用。
 
@@ -110,7 +119,7 @@ OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设�
 原文：https://x.com/OpenAIDevs/status/2131467777986945381
 收录页：https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph
 
-### A12｜GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出
+### A13｜GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出
 
 Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。
 
@@ -119,7 +128,7 @@ Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Ar
 原文：https://x.com/arena/status/2131467704590856192
 收录页：https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p
 
-### A13｜Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序
+### A14｜Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序
 
 Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome，最后才是屏幕操作。
 
@@ -128,7 +137,7 @@ Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务
 原文：https://x.com/adocomplete/status/2131464040316805185
 收录页：https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1
 
-### A14｜OpenAI 发布旗舰模型 GPT-6.3 Astra
+### A15｜OpenAI 发布旗舰模型 GPT-6.3 Astra
 
 OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。
 
@@ -137,7 +146,7 @@ OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专�
 原文：https://openai.com/index/introducing-gpt-6-3-astra/
 收录页：https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d
 
-### A15｜商汤开源流式音视频模型 SenseNova-Realita
+### A16｜商汤开源流式音视频模型 SenseNova-Realita
 
 商汤宣布开源流式音视频模型 SenseNova-Realita，可在视频仍在生成时通过文本提示进行导演式干预，约每 0.7 秒改变角色动作、姿态或表情。单次初始化可连续生成 24 小时以上，官方称测试中无画面漂移；基于 LightX2V，在 8×RTX 5090 上实现 768p 25.34 fps，4×RTX 5090 上实现 544p 27.77 fps。
 
@@ -146,7 +155,7 @@ OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专�
 原文：https://x.com/SenseTime_AI/status/2131413943986065633
 收录页：https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic
 
-### A16｜Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain
+### A17｜Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain
 
 Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值，公司将相应灾难性风险评级从 low 上调至 uncertain。
 
@@ -155,7 +164,7 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 原文：https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
 收录页：https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4
 
-### A17｜分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态
+### A18｜分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态
 
 文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。
 
@@ -208,11 +217,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.thepaper.cn/newsDetail_forward_34670612
 
-### N8｜创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%
+### N8｜AI越强，“卖铲人”越危险？高盛交易员看空软件与算力基建，看好头部模型公司
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787864
+链接：https://wallstreetcn.com/articles/3787913
 
 ### N9｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
 
@@ -220,11 +229,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560346
 
-### N10｜高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”
+### N10｜付费AI短剧
 
-平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
+平台：微博；榜单排名：6；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787860
+链接：https://s.weibo.com/weibo?q=%23%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7%23
 
 ### N11｜Anthropic 内部模型 Model 7 能自主研发 AI，官方上调灾难性风险评估，这意味着什么？
 
@@ -250,11 +259,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560364
 
-### N15｜AI越强，“卖铲人”越危险？高盛交易员看空软件与算力基建，看好头部模型公司
+### N15｜OpenAI 在中国开公司了，瞄准苹果供应链
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787913
+链接：https://wallstreetcn.com/articles/3787900
 
 ### N16｜狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链
 
@@ -262,11 +271,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://wallstreetcn.com/articles/3787852
 
-### N17｜Anthropic 宣布推迟训练下一代模型 6 周，为什么这时候选择给竞争对手追赶时间？
+### N17｜解读美国为何卡死英伟达
 
-平台：知乎；榜单排名：7；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2111655786501902711
+链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
 
 ### N18｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
 
@@ -274,11 +283,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560254
 
-### N19｜解读美国为何卡死英伟达
+### N19｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
 
-平台：bilibili 热搜；榜单排名：9；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
+链接：https://wallstreetcn.com/articles/3787943
 
 ### N20｜盖茨警告AI网络攻击将进入高发期 未来一年或每周都有安全事件
 
@@ -286,11 +295,11 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560208
 
-### N21｜OpenAI 在中国开公司了，瞄准苹果供应链
+### N21｜英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：知乎；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787900
+链接：https://www.zhihu.com/question/2114406861415903784
 
 ### N22｜首部保代规范出台，首次对AI使用划红线，明确五大从业禁止
 
@@ -298,29 +307,29 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://www.cls.cn/detail/2560067
 
-### N23｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787943
-
-### N24｜黄仁勋迎10天内第三场国会“拷问”，英伟达拟“以租代售”收紧海外AI算力管控
+### N23｜黄仁勋迎10天内第三场国会“拷问”，英伟达拟“以租代售”收紧海外AI算力管控
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787836
 
-### N25｜如何看待 Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
+### N24｜如何看待 Anthropic 首席执行官达里奥当选《时代》周刊 2026 年年度人物？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2114469144280183492
 
-### N26｜OpenAI在中国内地首设子公司
+### N25｜OpenAI在中国内地首设子公司
 
 平台：百度热搜；榜单排名：12；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=OpenAI%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E9%A6%96%E8%AE%BE%E5%AD%90%E5%85%AC%E5%8F%B8
+
+### N26｜Anthropic 宣布推迟训练下一代模型 6 周，为什么这时候选择给竞争对手追赶时间？
+
+平台：知乎；榜单排名：14；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2111655786501902711
 
 ### N27｜AI可以给你答案，但它懂什么是“良好生活”吗？
 
@@ -334,34 +343,16 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 
 链接：https://s.weibo.com/weibo?q=%23OpenAI%E5%9C%A8%E5%8D%8E%E6%88%90%E7%AB%8B%E9%A6%96%E5%AE%B6%E5%AD%90%E5%85%AC%E5%8F%B8%23
 
-### N29｜英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
-
-平台：知乎；榜单排名：19；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2114406861415903784
-
-### N30｜ArtificialAnalysis 榜单中国大模型全部跌出前十，中美差距为何再度拉大？
-
-平台：知乎；榜单排名：20；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2113740144238923884
-
-### N31｜付费AI短剧
-
-平台：微博；榜单排名：23；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7%23
-
-### N32｜找不到外星人与超级AI有关吗
+### N29｜找不到外星人与超级AI有关吗
 
 平台：bilibili 热搜；榜单排名：24；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97
 
-### N33｜英伟达从芯片供应商变身算力房东
+### N30｜英伟达从芯片供应商变身算力房东
 
 平台：今日头条；榜单排名：28；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7717845365231452698/
 
-核对：AI HOT 17 条；TrendRadar 33 条。
+核对：AI HOT 18 条；TrendRadar 30 条。
