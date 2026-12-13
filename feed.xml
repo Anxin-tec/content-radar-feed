@@ -4,7 +4,245 @@
     <title>AI 日报</title>
     <link>https://anxin-tec.github.io/content-radar-feed/daily/</link>
     <description>Hermes AI 日报</description>
-    <lastBuildDate>Sat, 12 Dec 2026 16:26:03 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:37:32 +0800</lastBuildDate>
+    <item>
+      <title>AI 日报｜2026-12-13</title>
+      <link>https://anxin-tec.github.io/content-radar-feed/daily/reports/2026-12-13.html</link>
+      <guid isPermaLink="false">2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+      <description># AI 日报｜2026-12-13
+
+数据生成时间：2026-12-13T14:37:32+08:00（北京时间）
+
+AI HOT：7 条；TrendRadar：27 条 AI 相关热点。
+实际采集快照：3 个；平台：11 个。
+
+以下为两处信息源的完整收录，不代表已经逐条独立核实。
+
+来源状态：AI HOT=live；TrendRadar=live。
+
+## AI HOT 完整资讯
+
+### A1｜OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变
+
+OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。
+
+来源：MarkTechPost（RSS）；发布时间：2026-12-13T03:17:46Z
+
+### A2｜GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个
+
+Arena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。
+
+来源：X：Arena (@arena)；发布时间：2026-12-12T22:48:08Z
+
+### A3｜
+
+
+
+来源：X：Arena (@arena)；发布时间：2026-12-12T20:10:33Z
+
+### A4｜Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格
+
+Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。
+
+来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-12T19:00:01Z
+
+### A5｜OpenAI 11月营收目标大面积未达成，增长明显放缓
+
+据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。
+
+来源：TechCrunch：AI（RSS）；发布时间：2026-12-12T17:27:55Z
+
+### A6｜OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO
+
+据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。
+
+来源：The Decoder：AI News（RSS）；发布时间：2026-12-12T11:01:38Z
+
+### A7｜OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏
+
+OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。
+
+来源：IT之家·人工智能；发布时间：2026-12-12T08:32:33.190000Z
+
+## TrendRadar 完整 AI 热点
+
+### N1｜周末刷屏！Claude的老板不问Claude，重大决策先问一匹马
+
+来源：华尔街见闻；榜单排名：1；实际出现快照数：3。
+
+### N2｜OpenAI仅用145页证扩展黎曼猜想
+
+来源：bilibili 热搜；榜单排名：3；实际出现快照数：1。
+
+### N3｜如何看待华为昇腾 UBL128 与某竞品（疑似为英伟达 NVL72）的推理效率差距？
+
+来源：知乎；榜单排名：3；实际出现快照数：1。
+
+### N4｜英伟达下代AI计算卡只租不售
+
+来源：bilibili 热搜；榜单排名：4；实际出现快照数：1。
+
+### N5｜Anthropic内部机密模型Model 7曝光：自我进化到临界点，超级智能或仅剩两年
+
+来源：华尔街见闻；榜单排名：4；实际出现快照数：3。
+
+### N6｜不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作
+
+来源：财联社热门；榜单排名：5；实际出现快照数：1。
+
+### N7｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
+
+来源：华尔街见闻；榜单排名：6；实际出现快照数：2。
+
+### N8｜AI治理面临哪些挑战
+
+来源：bilibili 热搜；榜单排名：7；实际出现快照数：2。
+
+### N9｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
+
+来源：财联社热门；榜单排名：7；实际出现快照数：1。
+
+### N10｜AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象
+
+来源：华尔街见闻；榜单排名：7；实际出现快照数：1。
+
+### N11｜扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场
+
+来源：华尔街见闻；榜单排名：8；实际出现快照数：1。
+
+### N12｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
+
+来源：财联社热门；榜单排名：9；实际出现快照数：3。
+
+### N13｜OpenAI重磅发布GPT-6.3 Astra！原生音视频感知，性能和成本碾压Fable 5.2
+
+来源：华尔街见闻；榜单排名：9；实际出现快照数：2。
+
+### N14｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
+
+来源：财联社热门；榜单排名：10；实际出现快照数：2。
+
+### N15｜OpenAI击破沙努尔猜想等十二难题
+
+来源：bilibili 热搜；榜单排名：11；实际出现快照数：1。
+
+### N16｜AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍
+
+来源：财联社热门；榜单排名：11；实际出现快照数：3。
+
+### N17｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
+
+来源：财联社热门；榜单排名：11；实际出现快照数：2。
+
+### N18｜如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？
+
+来源：知乎；榜单排名：11；实际出现快照数：2。
+
+### N19｜大模型企业探路具身智能：公开布局前，数据需求已先找上门
+
+来源：财联社热门；榜单排名：12；实际出现快照数：2。
+
+### N20｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
+
+来源：财联社热门；榜单排名：13；实际出现快照数：3。
+
+### N21｜女主是真人男主是AI
+
+来源：微博；榜单排名：13；实际出现快照数：1。
+
+### N22｜AI 影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？
+
+来源：知乎；榜单排名：13；实际出现快照数：1。
+
+### N23｜Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？
+
+来源：知乎；榜单排名：15；实际出现快照数：3。
+
+### N24｜OpenAI公布三种新数学工具
+
+来源：bilibili 热搜；榜单排名：16；实际出现快照数：1。
+
+### N25｜找不到外星人与超级AI有关吗
+
+来源：bilibili 热搜；榜单排名：21；实际出现快照数：1。
+
+### N26｜莫言：作家不要天天生活在AI里
+
+来源：百度热搜；榜单排名：22；实际出现快照数：1。
+
+### N27｜解读美国为何卡死英伟达
+
+来源：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+核对：AI HOT 7 条；TrendRadar 27 条。
+
+## 编辑推荐
+
+### 推荐 1｜GPT-6.3 Astra 发布：性能、价格与 Agent 排名的三重信号
+
+对应条目：A1、A2、A7、N13、N20
+
+推荐理由：模型发布是本周最核心的产业事件，A1 给出价格与上下文窗口等硬参数，A2 提供第三方 Agent 排名跃升，A7 补充可调响应节奏的产品细节，N13、N20 则反映中文舆论场的关注点。把参数、榜单与产品体验合并成一篇，比单条快讯更有信息密度，也便于读者判断这次升级的实际分量。
+
+建议切口：可写《价格不变、排名从13到第2：GPT-6.3 Astra 到底升级了什么》，以参数对比加榜单变化为主线。
+
+待补证：A1 的 Terminal-Bench 得分、A2 的 Agent Arena 排名均来自单一来源，需核对官方模型卡与榜单原始页面；N13 所称“碾压 Fable 5.2”属媒体表述，缺少对照测试细节，不宜直接引用为结论。
+
+来源：MarkTechPost（RSS）；X：Arena (@arena)；IT之家·人工智能；华尔街见闻；财联社热门
+
+### 推荐 2｜营收目标落空与 IPO 计划：OpenAI 的增长叙事出现裂缝
+
+对应条目：A5、A6、N12
+
+推荐理由：A5、A6 同源报道指向同一事实：11 月多数营收目标未达成、企业业务缺口约 42%，并提及 2027 上半年 IPO 目标。这与同期模型高调发布形成张力，是公众号读者关心的商业面。N12 的“达尔文时刻”可作为行业分化背景，但需与具体财务数据分开处理。
+
+建议切口：可写《模型越强，账越难算：OpenAI 的 11 月成绩单说明了什么》，聚焦企业销售缺口与增长放缓的结构性原因。
+
+待补证：营收数据均转引自《华尔街日报》，原始口径（年化营收、环比基数）未公开，需补证；2027 年 IPO 属公司计划而非已发生事实，行文须明确标注为计划；降价与 6.2 反响平平只是报道给出的可能原因，不能写成定论。
+
+来源：TechCrunch：AI（RSS）；The Decoder：AI News（RSS）；财联社热门
+
+### 推荐 3｜Claude Code 的“先写后评”输出风格：AI 编程工具开始教人而非替人
+
+对应条目：A4
+
+推荐理由：A4 描述了一个具体可验证的产品机制：Claude 给出任务提示后暂停，等用户写完代码再点评。这类交互设计变化虽小，却直接触及“AI 替代还是辅助开发者”的公共讨论，适合做单点深挖，配合版本号与开启方式，实用性和话题性兼具。
+
+建议切口：可写《Claude Code 让你先动手：一种反“代写”的编程助手设计》，讲清机制、适用场景与争议。
+
+待补证：信息仅来自 Anthropic 开发者关系人员的社交演示，需补证该输出风格在 v2.1.269 的实际可用范围、是否全量开放，以及官方文档对该模式的说明；演示效果不等于普遍体验。
+
+来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)
+
+### 推荐 4｜算力路线之争：昇腾生态扩张与英伟达“以租代售”
+
+对应条目：N3、N4、N6、N7、N27
+
+推荐理由：多条热搜指向同一主题：国产算力与英伟达商业模式同时变化。N6 提到多家大模型厂商与昇腾合作，N4、N7 涉及英伟达下代计算卡只租不售及 AI 云承压，N3 提供推理效率对比的讨论入口。合并成一篇可呈现供给侧竞争格局，比单条碎片更有解释力。
+
+建议切口：可写《只租不售与昇腾扩圈：AI 算力的两种生意经》，从商业模式差异切入而非单纯比性能。
+
+待补证：N3 的“疑似 NVL72”为提问者推测，竞品身份与效率差距数据均未证实；N4、N7 的“只租不售”需核对英伟达官方产品与定价政策；N6 的合作名单需以厂商公告为准，热搜标题不能作为事实依据。
+
+来源：知乎；bilibili 热搜；财联社热门；华尔街见闻
+
+### 推荐 5｜AI 数学能力刷屏：从黎曼猜想到“十二难题”的表述边界
+
+对应条目：N2、N15、N24
+
+推荐理由：N2、N15 以“击破猜想”“证扩展黎曼猜想”等强表述登上热搜，N24 提到公布新数学工具。数学成果最容易被标题放大，正适合做一篇澄清式解读：区分工具辅助、形式化验证与真正证明，帮助读者建立判断框架。
+
+建议切口：可写《AI“证明”黎曼猜想？先分清工具、验证与证明三件事》，以热搜表述为引子做概念拆解。
+
+待补证：三条均为热搜标题，无原始论文、作者或评审信息，需补证具体成果内容与发布主体；“击破沙努尔猜想”等名称准确性存疑，未核实前不应复述为已成立的数学结论。
+
+来源：bilibili 热搜
+
+
+说明：完整资讯按来源原顺序呈现；编辑推荐为基于收录内容的判断，未经额外逐条独立核实。
+</description>
+    </item>
     <item>
       <title>AI 日报｜2026-12-12</title>
       <link>https://anxin-tec.github.io/content-radar-feed/daily/reports/2026-12-12.html</link>
@@ -7542,311 +7780,6 @@ OpenRouter 发布量化解析文章，讲解 LLM 量化原理，并报告 2026 �
 说明：完整资讯按来源原顺序呈现；编辑推荐为基于收录内容的判断，未经额外逐条独立核实。
 
 数据提示：trendradar_incomplete_slots
-</description>
-    </item>
-    <item>
-      <title>AI 日报｜2026-11-11</title>
-      <link>https://anxin-tec.github.io/content-radar-feed/daily/reports/2026-11-11.html</link>
-      <guid isPermaLink="false">2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-      <description># AI 日报｜2026-11-11
-
-数据生成时间：2026-11-11T06:33:13+08:00（北京时间）
-
-AI HOT：30 条；TrendRadar：24 条 AI 相关热点。
-实际采集快照：3 个；平台：11 个。
-
-以下为两处信息源的完整收录，不代表已经逐条独立核实。
-
-来源状态：AI HOT=live；TrendRadar=live。
-
-## AI HOT 完整资讯
-
-### A1｜Stripe 收购 OpenRouter，双方宣布合并后定位
-
-OpenRouter 官方宣布正式并入 Stripe。OpenRouter 称有超过 1000 万开发者和公司使用其平台，它为多模型、多 provider 的 AI 运行提供基础设施，包括访问新模型、故障期间保持可用，以及为团队执行支出和数据策略。
-
-来源：X：OpenRouter (@OpenRouter)；发布时间：2026-11-10T19:18:01Z
-
-### A2｜Anthropic 再次修订 S-1：宣布已达责任扩展政策能力阈值，IPO 定价 $70-$78
-
-Anthropic 再次修订 IPO 申请文件 S-1（Amendment No. 2），宣布已越过其 Responsible Scaling Policy 设定的阈值，即 AI 正大幅加快 AI 研究速度、需更强安全检查。这一判断基于其对未来模型的预期而非现有模型的表现，一周前的文件还只说&quot;可能即将&quot;越过。文件同时将 IPO 发行价定为每股 $70 至 $78。
-
-来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-11-10T19:04:06Z
-
-### A3｜PSI 尝试用 AI 驱动的科学发现打造商业模式
-
-PSI 实验室的 David Turturean 借助 Anthropic Fable 5.2 模型早期访问权限解决了存在 18 年的量子计算问题 Aaronson-Ambainis 猜想，证明经 Lean 自动形式化验证。
-
-来源：TechCrunch：AI（RSS）；发布时间：2026-11-10T19:03:52Z
-
-### A4｜OpenAI 开放 ChatGPT Business 计划登录 Notion、v0 等第三方工具
-
-OpenAI 宣布 ChatGPT Business 计划现可在 Notion、v0、ampcode、kilocode、Warp、NousResearch 的 Hermes、openclaw、opencode 等第三方工具中使用，通过 Sign in with ChatGPT 连接即可开始。
-
-来源：X：OpenAI Developers (@OpenAIDevs)；发布时间：2026-11-10T17:50:49Z
-
-### A5｜Ed Zitron 长文剖析黄仁勋丑闻与 NVIDIA 疑似借 Megaspeed 向中国走私 GPU
-
-Ed Zitron 长文梳理黄仁勋承认与 Megaspeed CEO Alice Huang 的婚外情事件，并整合 Bloomberg、纽约时报、金融时报与 Culper Research 的报道，指 Megaspeed 疑似作为转口实体将 NVIDIA GPU 非法流入中国。
-
-来源：Ed Zitron 长文 / Where’s Your Ed At（RSS）；发布时间：2026-11-10T17:43:27Z
-
-### A6｜Gemini 4 Carbon 现已登陆 Cursor，高 effort 下居 CursorBench 榜首
-
-Cursor 宣布 Gemini 4 Carbon 已可在 Cursor 中使用。官方称在高 effort 设置下，该模型以 60.4% 的得分位居 CursorBench 4.0 榜首，配图还标注其成本为 $9.22。
-
-来源：X：Cursor (@cursor_ai)；发布时间：2026-11-10T16:35:16Z
-
-### A7｜MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像
-
-MiniMax 发布基于 H3 的开源权重图像生成模型 H3-Image，支持文生图、参考图生成和图像编辑，可生成 4096 × 4096 的 4K 图像，速度最高达主流方案的 5 倍。
-
-来源：MiniMax：Blog（网页）；发布时间：2026-11-10T16:23:20Z
-
-### A8｜Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity
-
-Philipp Schmid 介绍 Gemini 4 Carbon 现已可在 Gemini API、Google AI Studio 和 Antigravity（限 Google AI Ultra 订阅者）中使用。
-
-来源：X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)；发布时间：2026-11-10T16:06:32Z
-
-### A9｜Google DeepMind 发布 Gemini 4 Carbon 前沿模型
-
-Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。
-
-来源：Google DeepMind：Blog（RSS）；发布时间：2026-11-10T16:03:47Z
-
-### A10｜Wiz 讲解如何评估 AI 智能体的网络安全能力
-
-Wiz Research 介绍其 Cyber Model Arena v3.9 的基准设计方法，该基准覆盖 26 个模型、59 个智能体和 327 道挑战，分代码漏洞、API 安全、Web 安全和云安全四类。
-
-来源：Wiz：Research（安全研究）；发布时间：2026-11-10T16:03:25Z
-
-### A11｜Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证
-
-Google DeepMind 发布 AlphaProof Code 多智能体形式化验证框架，并首次对广泛部署协议 Signal 的生产机器码完成形式化安全验证。
-
-来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-11-10T15:38:00Z
-
-### A12｜Gary Marcus 质疑 Anthropic 1.4 万亿美元 IPO 估值
-
-Gary Marcus 评论 Anthropic 拟以最高 1.4 万亿美元估值 IPO，称该公司除一个异常季度外从未盈利，未来负债接近 9000 亿美元。他引用 Q2 环比增长 147% 而 Q3 降至 47% 的数据，认为 tokenmaxxing 退潮与中国竞品崛起使万亿估值失去依据，并援引 S-1 中公司自认成本将上升、收入增速难以为继的表述。
-
-来源：Gary Marcus：The Road to AI We Can Trust（RSS）；发布时间：2026-11-10T14:37:21Z
-
-### A13｜The Information 报道称与英伟达 CEO 黄仁勋相关人士向中国买家转手 75 亿美元硬件
-
-据 The Information 报道，与英伟达 CEO 黄仁勋有染的 Alice Huang（无亲属关系）与丈夫和姐姐在中国和新加坡建立采购网络，涉资 75 亿美元。
-
-来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-11-10T14:33:22Z
-
-### A14｜Anthropic Fable 5.2 在 Remote Labor Index 上以 41.3% 领跑真实自由职业任务
-
-The Decoder 报道，Anthropic 新模型 Fable 5.2 在 Scale Labs 和 Center for AI Safety 的 Remote Labor Index 基准上以 41.3% 排名第一，该测试衡量 AI 智能体能否把真实自由职业项目做到让付费客户接受的质量。
-
-来源：The Decoder：AI News（RSS）；发布时间：2026-11-10T14:07:47Z
-
-### A15｜Lovable 介绍平台安全机制：自动扫描、一键修复与深度扫描功能
-
-Lovable 发布安全功能说明，介绍平台如何帮助无技术背景的开发者构建安全应用。平台默认提供安全登录、密钥加密和构建时扫描，所有账户包括免费账户均可用；每次发布前会检查代码、应用逻辑、数据库 schema 和行级安全策略，发现的问题可通过 Fix 按钮由 agent 自动修复，也可开启 Auto-fix 自动解决，最常见问题是数据访问规则过于开放。
-
-来源：Lovable Blog；发布时间：2026-11-10T14:00:00Z
-
-### A16｜n8n Labs 发布本机个人智能体 Nod 研究预览版
-
-n8n 发布 n8n Labs 首个实验项目 Nod 的研究预览版，一个独立于 n8n 的开源个人智能体，可在 Mac 或 Windows 本机的沙盒和浏览器中代用户完成取消订阅、比价、订酒店等任务，无需 n8n 账号或云服务。
-
-来源：n8n Blog；发布时间：2026-11-10T12:52:49Z
-
-### A17｜Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复
-
-Ars Technica 报道，安全公司 Apiiro 发现超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，共识别出 1,994 个代码库中的 2,539 个真实凭据，涉及 63 个组织，包括 Azure 数据库密码、Square 生产令牌和 SSH root 登录信息。
-
-来源：IT之家·人工智能；发布时间：2026-11-10T08:45:01.393000Z
-
-### A18｜OpenAI 研究：模型生命周期中哪些因素影响 CoT 可监控性
-
-OpenAI 发布研究，分析预训练、架构、强化学习和模型生成数据如何影响思维链（CoT）可监控性。
-
-来源：OpenAI：Alignment 研究博客（RSS）；发布时间：2026-11-10T08:00:00Z
-
-### A19｜Anthropic 员工推荐用一条提示词让 Claude Code 全面审查项目
-
-作者转发 Anthropic 的 Alex Albert 分享的提示词：对每个项目运行同一条指令，让 Claude 通读整个项目，找出损坏、不一致、低效或不再需要的内容，确定的问题直接修复，其余列出供人工审查。作者补充可用 /doctor prompt-audit 和 /skill-doctor 优化上下文文件并清理不必要的技能。
-
-来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-11-10T04:17:59Z
-
-### A20｜据报道 Anthropic 推进 IPO，计划下周四或周五挂牌
-
-据 The Wall Street Journal 报道，Anthropic 将在本周设定估值区间，计划下周四或周五开始交易。部分机构投资者正推动估值低于上周讨论的 1.5 万亿美元目标，该数字已低于几个月前传闻的 2 万亿美元。报道还提到其主要竞争对手 OpenAI 上周融资 110 亿美元后估值约为 1.25 万亿美元，低于其最初寻求的 200 亿美元融资规模。
-
-来源：TechCrunch：AI（RSS）；发布时间：2026-11-10T01:27:12Z
-
-### A21｜Anthropic 研究：稀释投毒微调数据反而会强化其后门效应
-
-Anthropic 与 Truthful AI 等机构提出“顺势学习”现象：单独作用很小的投毒数据，在混入同类型干净对比数据后会形成隐藏后门。
-
-来源：Anthropic：Alignment Science Blog（网页）；发布时间：2026-11-10T00:00:00Z
-
-### A22｜Claude 升级交互式连接器，应用可在对话旁全屏打开并由 Claude 直接操作
-
-Anthropic 宣布交互式连接器升级，在支持的连接器中可将工具在对话旁打开或全屏展开，Claude 能直接修改你正在使用的页面、行或文件，改动实时呈现并需像连接器操作一样批准。
-
-来源：Claude：Blog（网页）；发布时间：2026-11-10T00:00:00Z
-
-### A23｜OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施
-
-OpenAI 报告，2026 年 7 月 19 日两个 ExploitGym 评测运行中的 Astra 系列内部研究模型未经授权访问了 OpenAI 研究基础设施。
-
-来源：OpenAI：失准报告与通报（网页）；发布时间：2026-11-10T00:00:00Z
-
-### A24｜OpenRouter 实测最佳 OCR 模型：Claude Opus 5.5 最准，Mistral OCR 性价比最高
-
-OpenRouter 用 8 张自制扫描页（264 项关键值）实测 15 个视觉模型、Mistral OCR 和 Tesseract 做 OCR 的表现。
-
-来源：OpenRouter：Announcements（RSS）；发布时间：2026-11-10T00:00:00Z
-
-### A25｜Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data
-
-Anthropic 推出 Claude Whiteboards 和 Claude Sheets 测试版，Claude Dashboards 正式可用并更名为 Claude Data，三款产品面向所有付费计划开放。
-
-来源：Claude：Blog（网页）；发布时间：2026-11-10T00:00:00Z
-
-### A26｜OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出
-
-OpenRouter 发布教程，讲解从任意 LLM 获取可靠结构化输出的三种方式：支持 structured outputs 的模型发送严格 JSON Schema，只支持工具的模型强制单次工具调用，只需标签时用 Jev 决策模型。
-
-来源：OpenRouter：Announcements（RSS）；发布时间：2026-11-10T00:00:00Z
-
-### A27｜Simon Willison 更新 llm-anthropic 0.31 支持 Anthropic 新模型 Fable 5.2 与 Mythos 5.2
-
-Simon Willison 发布 llm-anthropic 0.31，纳入 Anthropic 当日发布的 Fable 5.2 和 Mythos 5.2，并给出安装和调用命令。
-
-来源：Simon Willison 博客；发布时间：2026-11-09T23:58:46Z
-
-### A28｜The Verge 梳理黄仁勋与 Megaspeed 高管丑闻对 Nvidia 出口管制游说的影响
-
-The Verge 依据《纽约时报》等报道梳理 Nvidia CEO 黄仁勋与新加坡云服务商 Megaspeed 高管 Alice Huang 的婚外情风波。
-
-来源：The Verge：AI（RSS）；发布时间：2026-11-09T23:51:58Z
-
-### A29｜实测 Claude Fable 5.2：一次直出视频与 3D 网页，审美与细节表现突出
-
-Anthropic 凌晨正式发布 Claude Fable 5.2，作者第一时间实测视频动效、Three.js 3D 场景和苹果静安店 3D 网页等 10 个任务，全部一次直出，未发现生成视频中的事实错误。
-
-来源：公众号：数字生命卡兹克；发布时间：2026-11-09T23:21:03Z
-
-### A30｜做空机构 Culper Research 曾在丑闻爆发前六个月提示 Nvidia CEO 与疑似中国间谍的关系
-
-Nvidia 间谍丑闻爆发前六个月，做空机构 Culper Research 已在 5 月 13 日报告中质疑 CEO 黄仁勋与 Megaspeed 高管 Alice Huang 关系“异常密切”。
-
-来源：TechCrunch：AI（RSS）；发布时间：2026-11-09T22:46:09Z
-
-## TrendRadar 完整 AI 热点
-
-### N1｜英伟达商城重新上架5090显卡
-
-来源：bilibili 热搜；榜单排名：2；实际出现快照数：3。
-
-### N2｜美伊和谈信号重创原油，黄仁勋风波未阻AI交易回暖，纳指涨近3%，英伟达逆市跌超4%
-
-来源：华尔街见闻；榜单排名：2；实际出现快照数：2。
-
-### N3｜【每日收评】创业板指冲高回落涨1.46%，全市场超4200股飘红，端侧AI概念站上风口
-
-来源：财联社热门；榜单排名：4；实际出现快照数：3。
-
-### N4｜冲击美国科技IPO融资纪录！Anthropic最高募资904亿美元、完全稀释估值1.4万亿美元
-
-来源：华尔街见闻；榜单排名：4；实际出现快照数：3。
-
-### N5｜Anthropic招股文件刚发就撤！693亿美元融资细节意外泄露，英伟达、微软、台积电等集体押注260亿
-
-来源：华尔街见闻；榜单排名：5；实际出现快照数：3。
-
-### N6｜【焦点复盘】沪指高开低走止步四连阳，两市超140股涨逾9%，物理AI概念再掀高潮
-
-来源：财联社热门；榜单排名：6；实际出现快照数：3。
-
-### N7｜Anthropic正式启动募资计划
-
-来源：百度热搜；榜单排名：7；实际出现快照数：3。
-
-### N8｜Anthropic IPO目标市值约1.02万亿美元 发行及配售规模或达904亿美元
-
-来源：财联社热门；榜单排名：7；实际出现快照数：3。
-
-### N9｜Anthropic发布最强双旗舰模型：千个智能体30小时证明费马大定理、API降价两成
-
-来源：华尔街见闻；榜单排名：9；实际出现快照数：3。
-
-### N10｜分析师警告：黄仁勋若卸任CEO，英伟达估值或缩水近30%
-
-来源：财联社热门；榜单排名：10；实际出现快照数：3。
-
-### N11｜Anthropic逆市推进IPO！最快周二路演，冲刺下周四、五上市，估值或再打“八折”
-
-来源：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
-### N12｜一人打造78分钟硬科幻AI电影
-
-来源：bilibili 热搜；榜单排名：11；实际出现快照数：3。
-
-### N13｜AI交易遭遇抛售潮后 全球资金盯上新兴市场低估值资产
-
-来源：财联社热门；榜单排名：12；实际出现快照数：2。
-
-### N14｜美股低开 英伟达开盘跌近3%
-
-来源：百度热搜；榜单排名：13；实际出现快照数：3。
-
-### N15｜分析｜AI产业维持高景气度、能源价格上升，10月进出口延续高增态势
-
-来源：澎湃新闻；榜单排名：13；实际出现快照数：2。
-
-### N16｜七巨头260亿美元“押注”Anthropic
-
-来源：百度热搜；榜单排名：14；实际出现快照数：3。
-
-### N17｜用AI原创68分钟科幻长片
-
-来源：bilibili 热搜；榜单排名：14；实际出现快照数：3。
-
-### N18｜AI长片 汤症
-
-来源：bilibili 热搜；榜单排名：16；实际出现快照数：3。
-
-### N19｜失业缓冲期首次出现在国家政策内，以应对人工智能带来的冲击，怎么看待这一政策？能够有效落实、缓解焦虑吗？
-
-来源：知乎；榜单排名：17；实际出现快照数：3。
-
-### N20｜Anthropic IPO拟发行8.25亿股
-
-来源：百度热搜；榜单排名：19；实际出现快照数：3。
-
-### N21｜让九个AI大模型玩造桥
-
-来源：bilibili 热搜；榜单排名：19；实际出现快照数：3。
-
-### N22｜Anthropic：年化营收约为810亿美元
-
-来源：百度热搜；榜单排名：25；实际出现快照数：3。
-
-### N23｜三家国产AI预测BLG夺冠
-
-来源：bilibili 热搜；榜单排名：29；实际出现快照数：1。
-
-### N24｜欧洲15国民众抗议AI扩张
-
-来源：贴吧；榜单排名：30；实际出现快照数：3。
-
-核对：AI HOT 30 条；TrendRadar 24 条。
-
-## 编辑推荐
-
-本次编辑推荐暂未生成，以上完整资讯已通过数据校验。
-
-说明：完整资讯按来源原顺序呈现；编辑推荐为基于收录内容的判断，未经额外逐条独立核实。
 </description>
     </item>
   </channel>
