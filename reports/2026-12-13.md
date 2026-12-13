@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-13
 
-数据生成时间：2026-12-13T15:43:39+08:00（北京时间）
+数据生成时间：2026-12-13T16:09:08+08:00（北京时间）
 
 AI HOT：7 条；TrendRadar：28 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -82,11 +82,11 @@ OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra �
 
 链接：https://wallstreetcn.com/articles/3787959
 
-### N2｜英伟达下代AI计算卡只租不售
+### N2｜丈母娘疯抢的AI从业者不受大厂待见了
 
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
+平台：百度热搜；榜单排名：4；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%8B%E4%BB%A3AI%E8%AE%A1%E7%AE%97%E5%8D%A1%E5%8F%AA%E7%A7%9F%E4%B8%8D%E5%94%AE
+链接：https://www.baidu.com/s?wd=%E4%B8%88%E6%AF%8D%E5%A8%98%E7%96%AF%E6%8A%A2%E7%9A%84AI%E4%BB%8E%E4%B8%9A%E8%80%85%E4%B8%8D%E5%8F%97%E5%A4%A7%E5%8E%82%E5%BE%85%E8%A7%81%E4%BA%86
 
 ### N3｜不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作
 
@@ -106,17 +106,17 @@ OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra �
 
 链接：https://www.zhihu.com/question/2111198110630295372
 
-### N6｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
+### N6｜扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场
+
+平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787976
+
+### N7｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
 
 平台：财联社热门；榜单排名：6；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2560588
-
-### N7｜扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场
-
-平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3787976
 
 ### N8｜英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累
 
@@ -126,7 +126,7 @@ OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra �
 
 ### N9｜AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787973
 
@@ -142,105 +142,105 @@ OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra �
 
 链接：https://wallstreetcn.com/articles/3787933
 
-### N12｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
+### N12｜AI能否带来基础科学的全新范式
+
+平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%90%A6%E5%B8%A6%E6%9D%A5%E5%9F%BA%E7%A1%80%E7%A7%91%E5%AD%A6%E7%9A%84%E5%85%A8%E6%96%B0%E8%8C%83%E5%BC%8F
+
+### N13｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
 
 平台：财联社热门；榜单排名：10；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560364
 
-### N13｜AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍
+### N14｜AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3787972
+
+### N15｜AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍
 
 平台：财联社热门；榜单排名：11；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2560376
 
-### N14｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
+### N16｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
 
 平台：财联社热门；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560254
 
-### N15｜如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？
+### N17｜如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2111778680821358829
 
-### N16｜AI治理面临哪些挑战
-
-平台：bilibili 热搜；榜单排名：12；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=AI%E6%B2%BB%E7%90%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98
-
-### N17｜大模型企业探路具身智能：公开布局前，数据需求已先找上门
+### N18｜大模型企业探路具身智能：公开布局前，数据需求已先找上门
 
 平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560541
 
-### N18｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
+### N19｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
 
 平台：财联社热门；榜单排名：13；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2560346
 
-### N19｜AI 影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？
+### N20｜AI 影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2104229786180645670
 
-### N20｜Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？
+### N21｜Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？
 
 平台：知乎；榜单排名：15；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2114682158409447398
 
-### N21｜OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？
+### N22｜OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？
 
 平台：知乎；榜单排名：16；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2115266573271421948
 
-### N22｜找不到外星人与超级AI有关吗
+### N23｜AI开始自己造科研工具了
+
+平台：今日头条；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7718662075827883539/
+
+### N24｜AI治理面临哪些挑战
+
+平台：bilibili 热搜；榜单排名：19；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=AI%E6%B2%BB%E7%90%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98
+
+### N25｜找不到外星人与超级AI有关吗
 
 平台：bilibili 热搜；榜单排名：21；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97
 
-### N23｜莫言：作家不要天天生活在AI里
+### N26｜女主是真人男主是AI
+
+平台：微博；榜单排名：21；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI%23
+
+### N27｜莫言：作家不要天天生活在AI里
 
 平台：百度热搜；榜单排名：22；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=%E8%8E%AB%E8%A8%80%EF%BC%9A%E4%BD%9C%E5%AE%B6%E4%B8%8D%E8%A6%81%E5%A4%A9%E5%A4%A9%E7%94%9F%E6%B4%BB%E5%9C%A8AI%E9%87%8C
 
-### N24｜女主是真人男主是AI
-
-平台：微博；榜单排名：22；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI%23
-
-### N25｜AI能否带来基础科学的全新范式
-
-平台：bilibili 热搜；榜单排名：25；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%90%A6%E5%B8%A6%E6%9D%A5%E5%9F%BA%E7%A1%80%E7%A7%91%E5%AD%A6%E7%9A%84%E5%85%A8%E6%96%B0%E8%8C%83%E5%BC%8F
-
-### N26｜丈母娘疯抢的AI从业者不受大厂待见了
-
-平台：百度热搜；榜单排名：27；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E4%B8%88%E6%AF%8D%E5%A8%98%E7%96%AF%E6%8A%A2%E7%9A%84AI%E4%BB%8E%E4%B8%9A%E8%80%85%E4%B8%8D%E5%8F%97%E5%A4%A7%E5%8E%82%E5%BE%85%E8%A7%81%E4%BA%86
-
-### N27｜90后靠AI宠物视频副业月入超10万
-
-平台：百度热搜；榜单排名：30；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=90%E5%90%8E%E9%9D%A0AI%E5%AE%A0%E7%89%A9%E8%A7%86%E9%A2%91%E5%89%AF%E4%B8%9A%E6%9C%88%E5%85%A5%E8%B6%8510%E4%B8%87
-
 ### N28｜OpenAI公布三种新数学工具
 
-平台：bilibili 热搜；榜单排名：30；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E5%85%AC%E5%B8%83%E4%B8%89%E7%A7%8D%E6%96%B0%E6%95%B0%E5%AD%A6%E5%B7%A5%E5%85%B7
 
