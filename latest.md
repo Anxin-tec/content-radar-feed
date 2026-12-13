@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-13
 
-数据生成时间：2026-12-13T14:37:32+08:00（北京时间）
+数据生成时间：2026-12-13T15:03:03+08:00（北京时间）
 
 AI HOT：7 条；TrendRadar：27 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -118,123 +118,123 @@ OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra �
 
 链接：https://wallstreetcn.com/articles/3787943
 
-### N8｜AI治理面临哪些挑战
-
-平台：bilibili 热搜；榜单排名：7；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=AI%E6%B2%BB%E7%90%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98
-
-### N9｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
+### N8｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
 
 平台：财联社热门；榜单排名：7；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2560588
 
-### N10｜AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象
+### N9｜扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787973
+链接：https://wallstreetcn.com/articles/3787976
 
-### N11｜扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场
+### N10｜AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787976
+链接：https://wallstreetcn.com/articles/3787973
 
-### N12｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
+### N11｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
 
 平台：财联社热门；榜单排名：9；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2559772
 
-### N13｜OpenAI重磅发布GPT-6.3 Astra！原生音视频感知，性能和成本碾压Fable 5.2
+### N12｜OpenAI重磅发布GPT-6.3 Astra！原生音视频感知，性能和成本碾压Fable 5.2
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787933
 
-### N14｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
+### N13｜智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场
 
 平台：财联社热门；榜单排名：10；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560364
 
-### N15｜OpenAI击破沙努尔猜想等十二难题
+### N14｜OpenAI击破沙努尔猜想等十二难题
 
 平台：bilibili 热搜；榜单排名：11；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E5%87%BB%E7%A0%B4%E6%B2%99%E5%8A%AA%E5%B0%94%E7%8C%9C%E6%83%B3%E7%AD%89%E5%8D%81%E4%BA%8C%E9%9A%BE%E9%A2%98
 
-### N16｜AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍
+### N15｜AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍
 
 平台：财联社热门；榜单排名：11；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2560376
 
-### N17｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
+### N16｜OpenAI中国首家实体公司来了：不做大模型，专攻供应链
 
 平台：财联社热门；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560254
 
-### N18｜如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？
+### N17｜如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2111778680821358829
 
-### N19｜大模型企业探路具身智能：公开布局前，数据需求已先找上门
+### N18｜大模型企业探路具身智能：公开布局前，数据需求已先找上门
 
 平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560541
 
-### N20｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
+### N19｜GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天
 
 平台：财联社热门；榜单排名：13；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2560346
 
-### N21｜女主是真人男主是AI
-
-平台：微博；榜单排名：13；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI%23
-
-### N22｜AI 影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？
+### N20｜AI 影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2104229786180645670
 
-### N23｜Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？
+### N21｜OpenAI公布三种新数学工具
+
+平台：bilibili 热搜；榜单排名：15；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=OpenAI%E5%85%AC%E5%B8%83%E4%B8%89%E7%A7%8D%E6%96%B0%E6%95%B0%E5%AD%A6%E5%B7%A5%E5%85%B7
+
+### N22｜Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？
 
 平台：知乎；榜单排名：15；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2114682158409447398
 
-### N24｜OpenAI公布三种新数学工具
-
-平台：bilibili 热搜；榜单排名：16；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=OpenAI%E5%85%AC%E5%B8%83%E4%B8%89%E7%A7%8D%E6%96%B0%E6%95%B0%E5%AD%A6%E5%B7%A5%E5%85%B7
-
-### N25｜找不到外星人与超级AI有关吗
+### N23｜找不到外星人与超级AI有关吗
 
 平台：bilibili 热搜；榜单排名：21；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97
 
-### N26｜莫言：作家不要天天生活在AI里
+### N24｜莫言：作家不要天天生活在AI里
 
 平台：百度热搜；榜单排名：22；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=%E8%8E%AB%E8%A8%80%EF%BC%9A%E4%BD%9C%E5%AE%B6%E4%B8%8D%E8%A6%81%E5%A4%A9%E5%A4%A9%E7%94%9F%E6%B4%BB%E5%9C%A8AI%E9%87%8C
 
+### N25｜女主是真人男主是AI
+
+平台：微博；榜单排名：23；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI%23
+
+### N26｜AI治理面临哪些挑战
+
+平台：bilibili 热搜；榜单排名：29；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=AI%E6%B2%BB%E7%90%86%E9%9D%A2%E4%B8%B4%E5%93%AA%E4%BA%9B%E6%8C%91%E6%88%98
+
 ### N27｜解读美国为何卡死英伟达
 
-平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：30；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
 
