@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-14
 
-数据生成时间：2026-12-14T18:11:48+08:00（北京时间）
+数据生成时间：2026-12-14T18:39:27+08:00（北京时间）
 
-AI HOT：3 条；TrendRadar：42 条 AI 相关热点。
+AI HOT：3 条；TrendRadar：38 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -58,29 +58,29 @@ OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明�
 
 链接：https://www.zhihu.com/question/2115281658421298540
 
-### N4｜数学家如何应对AI发明新工具
+### N4｜AI被断网还能赢职业棋手吗
+
+平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E8%A2%AB%E6%96%AD%E7%BD%91%E8%BF%98%E8%83%BD%E8%B5%A2%E8%81%8C%E4%B8%9A%E6%A3%8B%E6%89%8B%E5%90%97
+
+### N5｜数学家如何应对AI发明新工具
 
 平台：bilibili 热搜；榜单排名：2；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9AI%E5%8F%91%E6%98%8E%E6%96%B0%E5%B7%A5%E5%85%B7
 
-### N5｜英伟达转向海外GPU只租不卖模式 下财年营收预计减少约246亿美元
+### N6｜英伟达转向海外GPU只租不卖模式 下财年营收预计减少约246亿美元
 
 平台：财联社热门；榜单排名：2；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2561055
 
-### N6｜OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉
+### N7｜OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉
 
 平台：华尔街见闻；榜单排名：2；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787978
-
-### N7｜拆解2026国产算力与大模型变局
-
-平台：bilibili 热搜；榜单排名：4；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A32026%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%98%E5%B1%80
 
 ### N8｜12年“造车梦”碎、五年市值近清零  贾跃亭出售整车业务ALL IN机器人
 
@@ -94,71 +94,71 @@ OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明�
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
 
-### N10｜OpenAI好大的瓜，奥特曼又要失位CEO了…
+### N10｜硅谷“AI末日邪教”、扳倒黄仁勋的幕后黑手、Anthropic创始金主——“有效利他主义”
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787989
+链接：https://wallstreetcn.com/articles/3788002
 
-### N11｜AI基建热潮“投机真相”浮出水面：得州七成数据中心还没找到客户！
+### N11｜拆解2026国产算力与大模型变局
+
+平台：bilibili 热搜；榜单排名：5；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A32026%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%98%E5%B1%80
+
+### N12｜AI基建热潮“投机真相”浮出水面：得州七成数据中心还没找到客户！
 
 平台：财联社热门；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2561006
 
-### N12｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
+### N13｜物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相
 
 平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2560588
 
-### N13｜AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等
+### N14｜AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等
 
 平台：澎湃新闻；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34689109
 
-### N14｜AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象
+### N15｜AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787973
 
-### N15｜硅谷“AI末日邪教”、扳倒黄仁勋的幕后黑手、Anthropic创始金主——“有效利他主义”
+### N16｜OpenAI好大的瓜，奥特曼又要失位CEO了…
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788002
+链接：https://wallstreetcn.com/articles/3787989
 
-### N16｜画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？
+### N17｜画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？
 
 平台：知乎；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2113287899252891819
 
-### N17｜AI时代的学术成果该归谁
+### N18｜AI时代的学术成果该归谁
 
 平台：bilibili 热搜；榜单排名：6；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=AI%E6%97%B6%E4%BB%A3%E7%9A%84%E5%AD%A6%E6%9C%AF%E6%88%90%E6%9E%9C%E8%AF%A5%E5%BD%92%E8%B0%81
 
-### N18｜AI手机碰上“生态墙” 豆包手机助手下线系统级智能体服务
+### N19｜AI手机碰上“生态墙” 豆包手机助手下线系统级智能体服务
 
 平台：财联社热门；榜单排名：6；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2561216
 
-### N19｜“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司
+### N20｜“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司
 
 平台：华尔街见闻；榜单排名：6；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787977
-
-### N20｜加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”
-
-平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3788004
 
 ### N21｜为什么 AI 没有帮助游戏像短剧一样爆发？
 
@@ -166,53 +166,53 @@ OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明�
 
 链接：https://www.zhihu.com/question/2107863979511042821
 
-### N22｜AI能够建立数学理论吗
+### N22｜加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”
+
+平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3788004
+
+### N23｜怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？
+
+平台：知乎；榜单排名：7；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2115751957419792180
+
+### N24｜AI能够建立数学理论吗
 
 平台：bilibili 热搜；榜单排名：8；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%A4%9F%E5%BB%BA%E7%AB%8B%E6%95%B0%E5%AD%A6%E7%90%86%E8%AE%BA%E5%90%97
 
-### N23｜用GPT-6.3 Astra做游戏效果如何
-
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%B8%B8%E6%88%8F%E6%95%88%E6%9E%9C%E5%A6%82%E4%BD%95
-
-### N24｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
+### N25｜算力、模型环节分化显现 AI产业进入“达尔文时刻”
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2559772
 
-### N25｜90后女子靠AI宠物视频月入超10万
+### N26｜90后女子靠AI宠物视频月入超10万
 
 平台：今日头条；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7718646409906520627/
 
-### N26｜实测用GPT-6.3Astra做文旅宣传片
+### N27｜实测用GPT-6.3Astra做文旅宣传片
 
 平台：抖音；榜单排名：9；实际出现快照数：2。
 
 链接：https://www.douyin.com/hot/2803429
 
-### N27｜英伟达“只租不卖”转型的启示
+### N28｜英伟达“只租不卖”转型的启示
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3787988
 
-### N28｜AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势
+### N29｜AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3787972
-
-### N29｜怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？
-
-平台：知乎；榜单排名：10；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2115751957419792180
 
 ### N30｜大模型企业探路具身智能：公开布局前，数据需求已先找上门
 
@@ -220,76 +220,52 @@ OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明�
 
 链接：https://www.cls.cn/detail/2560541
 
-### N31｜怎么看 GPT-6.2 在 GitHub 三家大客户同期支出暴跌 95%，OpenAI 紧急推出 GPT-6.3？
-
-平台：知乎；榜单排名：11；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2115017996183790325
-
-### N32｜用GPT-6.3Astra做文旅宣传片
+### N31｜用GPT-6.3Astra做文旅宣传片
 
 平台：百度热搜；榜单排名：12；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%96%87%E6%97%85%E5%AE%A3%E4%BC%A0%E7%89%87
 
-### N33｜实测 GPT-6.3Astra 后不少用户称眩晕瘫坐，这款模型实际体验如何？
+### N32｜马上评｜“手搓”不是抗拒 AI，是拥抱人的温度
 
-平台：知乎；榜单排名：14；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：15；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2115078405897168123
+链接：https://www.thepaper.cn/newsDetail_forward_34695044
 
-### N34｜OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？
+### N33｜OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？
 
 平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2115266573271421948
 
-### N35｜冯骥称 GPT-6.3 强到惨绝人寰，建议用 AI 节省的时间休息玩乐，未来将稀缺前沿模型，怎样看待他的观点？
+### N34｜OpenAI数学团队该解散吗
 
-平台：知乎；榜单排名：18；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2115254797825851404
-
-### N36｜用GPT-6.3复原圆明园
-
-平台：百度热搜；榜单排名：19；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E7%94%A8GPT-6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD
-
-### N37｜OpenAI数学团队该解散吗
-
-平台：bilibili 热搜；榜单排名：26；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E6%95%B0%E5%AD%A6%E5%9B%A2%E9%98%9F%E8%AF%A5%E8%A7%A3%E6%95%A3%E5%90%97
 
-### N38｜DeepSeek上市传闻引发概念股躁动
+### N35｜DeepSeek上市传闻引发概念股躁动
 
 平台：百度热搜；榜单排名：28；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=DeepSeek%E4%B8%8A%E5%B8%82%E4%BC%A0%E9%97%BB%E5%BC%95%E5%8F%91%E6%A6%82%E5%BF%B5%E8%82%A1%E8%BA%81%E5%8A%A8
 
-### N39｜解读美国为何卡死英伟达
+### N36｜解读美国为何卡死英伟达
 
 平台：bilibili 热搜；榜单排名：28；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E8%A7%A3%E8%AF%BB%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%8D%A1%E6%AD%BB%E8%8B%B1%E4%BC%9F%E8%BE%BE
 
-### N40｜AI证明黎曼猜想的一题多解
+### N37｜AI证明黎曼猜想的一题多解
 
 平台：bilibili 热搜；榜单排名：29；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E7%9A%84%E4%B8%80%E9%A2%98%E5%A4%9A%E8%A7%A3
 
-### N41｜网友用GPT-6.3自制流浪地球3预告片
+### N38｜网友用GPT-6.3自制流浪地球3预告片
 
 平台：今日头条；榜单排名：29；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7718752604355936777/
 
-### N42｜AI 珍妮机
-
-平台：百度热搜；榜单排名：30；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=AI+%E7%8F%8D%E5%A6%AE%E6%9C%BA
-
-核对：AI HOT 3 条；TrendRadar 42 条。
+核对：AI HOT 3 条；TrendRadar 38 条。
