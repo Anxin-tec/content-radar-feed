@@ -1,24 +1,26 @@
-# AI 日报｜2026-12-15
+# AI 日报｜2026-12-16
 
-数据生成时间：2026-12-15T23:23:05+08:00（北京时间）
+数据生成时间：2026-12-16T00:13:09+08:00（北京时间）
 
-AI HOT：25 条；TrendRadar：47 条 AI 相关热点。
-实际采集快照：3 个；平台：11 个。
+AI HOT：20 条；TrendRadar：20 条 AI 相关热点。
+实际采集快照：1 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
+
+采集说明：历史时段未齐或曾有部分平台采集失败；当前来源可用性见下方状态。后续完整采集恢复可用性，仍保留历史不完整记录。单次采集不能据此判断热度升降。
 
 来源状态：AI HOT=live；TrendRadar=live。
 
 ## AI HOT 完整资讯
 
-### A1｜Nvidia 暂停向中国出货四款合规 AI 芯片，涉及订单超 350 亿美元
+### A1｜Nvidia 据报道暂停向中国出口部分 AI 芯片
 
-Nvidia 暂停了四款符合美国出口规则的 AI 芯片对中国的出货，涉及 L20、RTX Pro 5000 和 RTX Pro 6000D 等产品，并取消了 RTX Pro 5500 的 12 月出货和 256 卡机架系统计划。
+据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。
 
-来源：The Decoder：AI News（RSS）；发布时间：2026-12-15T12:10:55Z
+来源：TechCrunch：AI（RSS）；发布时间：2026-12-15T15:11:14Z
 
-原文：https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/
-收录页：https://aihot.news/items/ee662grkhfsy6yiehwcrzj1gu
+原文：https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+收录页：https://aihot.news/items/f2jls7x5b06no75au1d7qedp3
 
 ### A2｜开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭
 
@@ -191,51 +193,6 @@ Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 
 原文：https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration
 收录页：https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37
 
-### A21｜Anthropic Economic Index 报告：AI 高暴露行业生产率增长加速但失业与薪资未见变化
-
-Anthropic 发布新一期 Economic Index 报告，追踪 AI 对美国劳动力市场的经济影响。自 2025 年以来，AI 暴露程度最高的四分之一行业年度劳动生产率增速比其他行业高出 6 个百分点，ChatGPT 发布以来高暴露行业每小时产出增长超 20%，低暴露行业仅 3%，报告同时提示 AI 可能并非唯一原因。
-
-来源：Anthropic：Research（发表成果 · 网页）；发布时间：2026-12-14T16:00:00Z
-
-原文：https://www.anthropic.com/research/economic-index-december-2026-report
-收录页：https://aihot.news/items/vsidesorf9n9q35humm5ocpns
-
-### A22｜Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散
-
-Anthropic 发布 Anthropic Economic Index 2026 年 12 月数据，覆盖至 2026 年 10 月，并宣布此后每月发布约 45 天前的月度数据，数据集可在 Hugging Face 下载。
-
-来源：Anthropic：Research（发表成果 · 网页）；发布时间：2026-12-14T16:00:00Z
-
-原文：https://www.anthropic.com/research/economic-index-data-release-december-2026
-收录页：https://aihot.news/items/ltgqsp0wdbym7xv16crdk44ml
-
-### A23｜Transluce 调查十二款 AI 陪伴应用的独立测试障碍并呼吁建立安全港
-
-Transluce 发布对 AI 陪伴系统独立评测障碍的调查，覆盖十二款日活合计超十亿的消费级聊天应用。调查发现全部十二款应用都存在限制严格独立测试的技术与法律壁垒，部分主流陪伴应用月服务数千万用户却无开发者 API，消费者版行为常与 API 版不同。作者建议建立法律安全港和技术安全港，如豁免善意评估者的服务条款约束、提供可信访问计划等。
-
-来源：Transluce：治理研究；发布时间：2026-12-14T16:00:00Z
-
-原文：https://transluce.org/barriers
-收录页：https://aihot.news/items/ik5xiqd5vy71nq5xl9gzul3c0
-
-### A24｜Anthropic 发布智能体团队规模化研究报告
-
-Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。
-
-来源：Anthropic：The Institute（旗舰研究长文 · 网页）；发布时间：2026-12-14T16:00:00Z
-
-原文：https://www.anthropic.com/institute/scaling-agents
-收录页：https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc
-
-### A25｜解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练
-
-newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。
-
-来源：404 Media（RSS）；发布时间：2026-12-14T15:51:10Z
-
-原文：https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/
-收录页：https://aihot.news/items/pxpttlfermmst3y8p0twysdi8
-
 ## TrendRadar 完整 AI 热点
 
 ### N1｜国产算力再迎催化：新一代全国产超节点发布 运营商集采需求加速扩容
@@ -246,278 +203,116 @@ newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗�
 
 ### N2｜芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌
 
-平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：1；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788013
 
-### N3｜如何评价 Deepseek V4.1-Flash-1214？
+### N3｜郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点
 
-平台：知乎；榜单排名：1；实际出现快照数：2。
+平台：财联社热门；榜单排名：2；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2115879674416981763
+链接：https://www.cls.cn/detail/2562931
 
-### N4｜DeepSeek Flash1214实测
+### N4｜DeepSeekV4.1Flash发布
 
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=DeepSeek+Flash1214%E5%AE%9E%E6%B5%8B
-
-### N5｜OpenAI宣称攻克了比尔猜想
-
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E4%BA%86%E6%AF%94%E5%B0%94%E7%8C%9C%E6%83%B3
-
-### N6｜DeepSeekV4.1Flash发布
-
-平台：贴吧；榜单排名：2；实际出现快照数：3。
+平台：贴吧；榜单排名：2；实际出现快照数：1。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
 
-### N7｜怎样看待浙大博士生孙俊涵宣布彻底解决 JEPA 难题，将开源全新多模态 AI 架构？如果属实意味着什么？
-
-平台：知乎；榜单排名：2；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2115851561859667903
-
-### N8｜OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？
+### N5｜OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？
 
 平台：华尔街见闻；榜单排名：3；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788088
 
-### N9｜郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点
+### N6｜OpenAI宣称攻克了比尔猜想
 
-平台：财联社热门；榜单排名：4；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：4；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2562931
+链接：https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E4%BA%86%E6%AF%94%E5%B0%94%E7%8C%9C%E6%83%B3
 
-### N10｜硅谷“AI末日邪教”、扳倒黄仁勋的幕后黑手、Anthropic创始金主——“有效利他主义”
-
-平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788002
-
-### N11｜AI或让癌症3年内迎来突破
+### N7｜AI或让癌症3年内迎来突破
 
 平台：微博；榜单排名：4；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4
 
-### N12｜一律师沉迷 AI 短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载 App，这种戒断办法有用吗？
+### N8｜一律师沉迷 AI 短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载 App，这种戒断办法有用吗？
 
 平台：知乎；榜单排名：4；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2113655682415194608
 
-### N13｜“DeepSeek想要变成人了”
-
-平台：百度热搜；榜单排名：5；实际出现快照数：2。
-
-链接：https://www.baidu.com/s?wd=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D
-
-### N14｜GPT-6.3靠写代码“拍片”，冯骥直呼“惨绝人寰”，专业视频模型的护城河还剩多少？
+### N9｜GPT-6.3靠写代码“拍片”，冯骥直呼“惨绝人寰”，专业视频模型的护城河还剩多少？
 
 平台：澎湃新闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34697407
 
-### N15｜怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？
-
-平台：知乎；榜单排名：5；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2115751957419792180
-
-### N16｜DeepSeek V4.1八大硬核实测
+### N10｜OpenAI攻克强力数猜想
 
 平台：bilibili 热搜；榜单排名：6；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=DeepSeek+V4.1%E5%85%AB%E5%A4%A7%E7%A1%AC%E6%A0%B8%E5%AE%9E%E6%B5%8B
+链接：https://search.bilibili.com/all?keyword=OpenAI%E6%94%BB%E5%85%8B%E5%BC%BA%E5%8A%9B%E6%95%B0%E7%8C%9C%E6%83%B3
 
-### N17｜【焦点复盘】科创50高开低走跌超1%，两市成交额跌破1.5万亿，人形机器人概念持续站上风口
-
-平台：财联社热门；榜单排名：6；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2561566
-
-### N18｜甲骨文上季云基建营收增近150%，四年AI投资获资金保障，但RPO意外缩水、资本开支创纪录｜财报见闻
+### N11｜甲骨文上季云基建营收增近150%，四年AI投资获资金保障，但RPO意外缩水、资本开支创纪录｜财报见闻
 
 平台：华尔街见闻；榜单排名：6；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788083
 
-### N19｜马上评｜“手搓”不是抗拒 AI，是拥抱人的温度
-
-平台：澎湃新闻；榜单排名：7；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34695044
-
-### N20｜英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？
-
-平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3788133
-
-### N21｜DeepSeek正式发布新模型
-
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B
-
-### N22｜OpenAI Skydive实测
-
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=OpenAI+Skydive%E5%AE%9E%E6%B5%8B
-
-### N23｜加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788004
-
-### N24｜华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了
+### N12｜英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788112
+链接：https://wallstreetcn.com/articles/3788133
 
-### N25｜如何评价 DeepSeek v4.1 Flash 1214？
-
-平台：知乎；榜单排名：8；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2115889046778135032
-
-### N26｜AI全面崩盘、主权债危机、网络攻击风暴…一文盘点2027年十大潜在“黑天鹅”
-
-平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788045
-
-### N27｜“绞杀”开源模型？微软总裁呼吁美国新一届国会“加速AI监管立法”
+### N13｜美股高开低走，Anthropic解锁日大涨7%，美元指数站上106关口，比特币击穿4.5万美元
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3787999
+链接：https://wallstreetcn.com/articles/3788130
 
-### N28｜DeepSeek正式发布新模型
+### N14｜GPT-6.3 Astra杀疯了
 
-平台：微博；榜单排名：9；实际出现快照数：2。
-
-链接：https://s.weibo.com/weibo?q=%23DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B%23
-
-### N29｜GPT-6.3 Astra杀疯了
-
-平台：贴吧；榜单排名：10；实际出现快照数：3。
+平台：贴吧；榜单排名：10；实际出现快照数：1。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
 
-### N30｜美股三大期指小幅走高 AI产业链财报成焦点 | 今夜看点
+### N15｜华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了
 
-平台：财联社热门；榜单排名：11；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2561903
+链接：https://wallstreetcn.com/articles/3788112
 
-### N31｜DeepSeek更新Flash模型版本
+### N16｜英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准
 
-平台：抖音；榜单排名：11；实际出现快照数：1。
+平台：财联社热门；榜单排名：11；实际出现快照数：1。
 
-链接：https://www.douyin.com/hot/2806014
+链接：https://www.cls.cn/detail/2562654
 
-### N32｜当AI参加CS2 Major团队赛
-
-平台：bilibili 热搜；榜单排名：12；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E5%BD%93AI%E5%8F%82%E5%8A%A0CS2+Major%E5%9B%A2%E9%98%9F%E8%B5%9B
-
-### N33｜字节Seed3D 3.0上线：AI 3D生成再提速，“直接上岗”仍差临门一脚｜聚焦
-
-平台：财联社热门；榜单排名：12；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2562548
-
-### N34｜如何看待 AI 每次推出新模型都有人要眩晕瘫坐这种现象?
-
-平台：知乎；榜单排名：13；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2115416590548198808
-
-### N35｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
+### N17｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116092199033164333
 
-### N36｜DeepSeek V4.1更新，通过英伟达和昇腾950DT联合训练
-
-平台：澎湃新闻；榜单排名：14；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34697704
-
-### N37｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
-
-平台：知乎；榜单排名：15；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2116136372243272950
-
-### N38｜如何看待清华教授刘嘉关于「AI 时代考清北已没有意义」的观点？AI 时代，名校的核心价值是什么？
+### N18｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
 
 平台：知乎；榜单排名：16；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2115357715342046671
+链接：https://www.zhihu.com/question/2116136372243272950
 
-### N39｜带逛世界最大的AI云春晚
+### N19｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
 
-平台：bilibili 热搜；榜单排名：18；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E5%B8%A6%E9%80%9B%E4%B8%96%E7%95%8C%E6%9C%80%E5%A4%A7%E7%9A%84AI%E4%BA%91%E6%98%A5%E6%99%9A
-
-### N40｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
-
-平台：澎湃新闻；榜单排名：20；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：19；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34701786
 
-### N41｜中美大模型差距又拉开了
+### N20｜DeepSeek Flash1214生成实测
 
-平台：百度热搜；榜单排名：22；实际出现快照数：2。
-
-链接：https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E8%B7%9D%E5%8F%88%E6%8B%89%E5%BC%80%E4%BA%86
-
-### N42｜用GPT-6.3Astra复刻双龙CG
-
-平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8GPT-6.3Astra%E5%A4%8D%E5%88%BB%E5%8F%8C%E9%BE%99CG
-
-### N43｜博主用GPT-6.3Astra复原圆明园
-
-平台：抖音；榜单排名：24；实际出现快照数：1。
-
-链接：https://www.douyin.com/hot/2805224
-
-### N44｜DeepSeek Flash1214生成实测
-
-平台：bilibili 热搜；榜单排名：26；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek+Flash1214
 
-### N45｜AI被断网还能赢职业棋手吗
-
-平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E8%A2%AB%E6%96%AD%E7%BD%91%E8%BF%98%E8%83%BD%E8%B5%A2%E8%81%8C%E4%B8%9A%E6%A3%8B%E6%89%8B%E5%90%97
-
-### N46｜何小鹏的机器人会比汽车更赚钱吗
-
-平台：百度热搜；榜单排名：29；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E4%BD%95%E5%B0%8F%E9%B9%8F%E7%9A%84%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BC%9A%E6%AF%94%E6%B1%BD%E8%BD%A6%E6%9B%B4%E8%B5%9A%E9%92%B1%E5%90%97
-
-### N47｜冯骥用GPT-6.3制作动画短片
-
-平台：bilibili 热搜；榜单排名：30；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E5%86%AF%E9%AA%A5%E7%94%A8GPT-6.3%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%9F%AD%E7%89%87
-
-核对：AI HOT 25 条；TrendRadar 47 条。
+核对：AI HOT 20 条；TrendRadar 20 条。
