@@ -1,6 +1,6 @@
 {
   "brief_sha256": "a5401aa8d7b47c9674841007808d8e75a9429e0a7952b0613b5b6d7e060ea1a6",
-  "content_sha256": "a5401aa8d7b47c9674841007808d8e75a9429e0a7952b0613b5b6d7e060ea1a6",
+  "content_sha256": "4eaa270c055843b33221f67109515248f58c0bb3668df6395d75e49988c3b34a",
   "counts": {
     "aihot_published": 20,
     "aihot_upstream": 20,
@@ -9,6 +9,6 @@
     "trendradar_raw": 255
   },
   "generated_at": "2026-12-16T00:13:09+08:00",
-  "recommendation_count": 0,
+  "recommendation_count": 5,
   "report_date": "2026-12-16"
 }
