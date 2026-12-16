@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-16
 
-数据生成时间：2026-12-16T16:48:06+08:00（北京时间）
+数据生成时间：2026-12-16T17:10:31+08:00（北京时间）
 
-AI HOT：11 条；TrendRadar：36 条 AI 相关热点。
+AI HOT：11 条；TrendRadar：37 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -166,166 +166,172 @@ Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis D
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
 
-### N10｜不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”
+### N10｜中方回应中美是否就AI管控达成一致
+
+平台：今日头条；榜单排名：5；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7719802999970729523/
+
+### N11｜不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788206
 
-### N11｜OpenAI攻克强力数猜想
+### N12｜OpenAI攻克强力数猜想
 
 平台：bilibili 热搜；榜单排名：7；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E6%94%BB%E5%85%8B%E5%BC%BA%E5%8A%9B%E6%95%B0%E7%8C%9C%E6%83%B3
 
-### N12｜甲骨文上季云基建营收增近150%，四年AI投资获资金保障，但RPO意外缩水、资本开支创纪录｜财报见闻
+### N13｜芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜”
+
+平台：财联社热门；榜单排名：7；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2563456
+
+### N14｜甲骨文上季云基建营收增近150%，四年AI投资获资金保障，但RPO意外缩水、资本开支创纪录｜财报见闻
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788083
 
-### N13｜英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准
+### N15｜【每日收评】创业板指冲高回落涨超1%，机器人概念股反复活跃，算力硬件方向集体反弹
+
+平台：财联社热门；榜单排名：8；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2563794
+
+### N16｜英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2562654
 
-### N14｜AI或让癌症3年内迎来突破
+### N17｜AI或让癌症3年内迎来突破
 
 平台：微博；榜单排名：8；实际出现快照数：2。
 
 链接：https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4
 
-### N15｜英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？
+### N18｜英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？
 
 平台：知乎；榜单排名：8；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116175132351910211
 
-### N16｜芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜”
-
-平台：财联社热门；榜单排名：9；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2563456
-
-### N17｜英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？
+### N19｜英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788133
 
-### N18｜用OpenAI Skydive打开B站
+### N20｜主流大模型围观GPT6.3Astra
 
 平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8OpenAI+Skydive%E6%89%93%E5%BC%80B%E7%AB%99
+链接：https://search.bilibili.com/all?keyword=%E4%B8%BB%E6%B5%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B4%E8%A7%82GPT6.3Astra
 
-### N19｜华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了
+### N21｜华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788112
 
-### N20｜GPT-6.3 称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？
+### N22｜GPT-6.3 称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2115833257485001571
 
-### N21｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
+### N23｜2分钟产一台服务器 机器人在近700亿产值工厂里当上“熟练工”
+
+平台：财联社热门；榜单排名：12；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2563480
+
+### N24｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
 
 平台：知乎；榜单排名：12；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116459641458668892
 
-### N22｜2分钟产一台服务器 机器人在近700亿产值工厂里当上“熟练工”
+### N25｜【午报】双创指数探底回升均涨超1%，算力硬件、半导体板块联袂走强
 
 平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2563480
+链接：https://www.cls.cn/detail/2563499
 
-### N23｜GPT-6.3 Astra杀疯了
+### N26｜GPT-6.3 Astra杀疯了
 
 平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
 
-### N24｜如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？
+### N27｜如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116101745856222039
 
-### N25｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
+### N28｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
 
 平台：知乎；榜单排名：13；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116092199033164333
 
-### N26｜GPT-6.3 Astra复原碎纸文件
-
-平台：bilibili 热搜；榜单排名：14；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=GPT-6.3+Astra%E5%A4%8D%E5%8E%9F%E7%A2%8E%E7%BA%B8%E6%96%87%E4%BB%B6
-
-### N27｜AI应用覆盖全球九成以上职业
+### N29｜AI应用覆盖全球九成以上职业
 
 平台：百度热搜；榜单排名：15；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A
 
-### N28｜中方回应中美是否就AI管控达成一致
-
-平台：今日头条；榜单排名：16；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7719802999970729523/
-
-### N29｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
+### N30｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
 
 平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116136372243272950
 
-### N30｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
+### N31｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
 
 平台：澎湃新闻；榜单排名：19；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34701786
 
-### N31｜AI提出的科研方案能落地吗
+### N32｜用OpenAI Skydive打开B站
 
-平台：bilibili 热搜；榜单排名：21；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=AI%E6%8F%90%E5%87%BA%E7%9A%84%E7%A7%91%E7%A0%94%E6%96%B9%E6%A1%88%E8%83%BD%E8%90%BD%E5%9C%B0%E5%90%97
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8OpenAI+Skydive%E6%89%93%E5%BC%80B%E7%AB%99
 
-### N32｜GPT-6.3 Astra还原碎纸文件
+### N33｜GPT-6.3 Astra还原碎纸文件
 
-平台：今日头条；榜单排名：21；实际出现快照数：1。
+平台：今日头条；榜单排名：22；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7719696445146464794/
 
-### N33｜DeepSeek最新模型十项全能测试
+### N34｜无人机大雪中吊运机器人清除覆冰
+
+平台：今日头条；榜单排名：25；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7719530864742236722/
+
+### N35｜DeepSeek最新模型十项全能测试
 
 平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek%E6%9C%80%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8D%81%E9%A1%B9%E5%85%A8%E8%83%BD%E6%B5%8B%E8%AF%95
 
-### N34｜主流大模型围观GPT6.3Astra
-
-平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E4%B8%BB%E6%B5%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B4%E8%A7%82GPT6.3Astra
-
-### N35｜DeepSeek Flash1214生成实测
+### N36｜DeepSeek Flash1214生成实测
 
 平台：bilibili 热搜；榜单排名：29；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek+Flash1214
 
-### N36｜当AI参加CS2 Major团队赛
+### N37｜当AI参加CS2 Major团队赛
 
 平台：bilibili 热搜；榜单排名：30；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E5%BD%93AI%E5%8F%82%E5%8A%A0CS2+Major%E5%9B%A2%E9%98%9F%E8%B5%9B
 
-核对：AI HOT 11 条；TrendRadar 36 条。
+核对：AI HOT 11 条；TrendRadar 37 条。
