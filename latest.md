@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-16
 
-数据生成时间：2026-12-16T17:10:31+08:00（北京时间）
+数据生成时间：2026-12-16T17:30:32+08:00（北京时间）
 
 AI HOT：11 条；TrendRadar：37 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -250,47 +250,47 @@ Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis D
 
 链接：https://www.cls.cn/detail/2563480
 
-### N24｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
-
-平台：知乎；榜单排名：12；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2116459641458668892
-
-### N25｜【午报】双创指数探底回升均涨超1%，算力硬件、半导体板块联袂走强
+### N24｜【午报】双创指数探底回升均涨超1%，算力硬件、半导体板块联袂走强
 
 平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2563499
 
-### N26｜GPT-6.3 Astra杀疯了
+### N25｜GPT-6.3 Astra杀疯了
 
 平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
 
-### N27｜如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？
+### N26｜如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116101745856222039
 
-### N28｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
+### N27｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
 
 平台：知乎；榜单排名：13；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116092199033164333
 
-### N29｜AI应用覆盖全球九成以上职业
+### N28｜AI应用覆盖全球九成以上职业
 
 平台：百度热搜；榜单排名：15；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A
 
-### N30｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
+### N29｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
 
 平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116136372243272950
+
+### N30｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
+
+平台：知乎；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2116459641458668892
 
 ### N31｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
 
