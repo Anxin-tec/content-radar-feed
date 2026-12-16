@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-16
 
-数据生成时间：2026-12-16T17:30:32+08:00（北京时间）
+数据生成时间：2026-12-16T18:10:48+08:00（北京时间）
 
-AI HOT：11 条；TrendRadar：37 条 AI 相关热点。
+AI HOT：11 条；TrendRadar：33 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -47,7 +47,16 @@ ChatGPT 宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可
 原文：https://x.com/ChatGPT/status/2132955232338424057
 收录页：https://aihot.news/items/ao74grk99lajqn93fjqds0ape
 
-### A5｜Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作
+### A5｜Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击
+
+Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。
+
+来源：Wiz：Research（安全研究）；发布时间：2026-12-15T20:19:30Z
+
+原文：https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation
+收录页：https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83
+
+### A6｜Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作
 
 Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。
 
@@ -56,7 +65,7 @@ Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共�
 原文：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
 收录页：https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd
 
-### A6｜OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行
+### A7｜OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行
 
 OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。
 
@@ -65,7 +74,7 @@ OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在�
 原文：https://openai.com/index/dynamic-weird-machine-programming
 收录页：https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319
 
-### A7｜Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例
+### A8｜Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例
 
 Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。
 
@@ -74,7 +83,7 @@ Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速�
 原文：https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
 收录页：https://aihot.news/items/xevabqh4io2zi61cs88bk24tr
 
-### A8｜WorkBuddy 现已支持体验 GPT-6.3 Astra
+### A9｜WorkBuddy 现已支持体验 GPT-6.3 Astra
 
 WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。
 
@@ -83,7 +92,7 @@ WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra
 原文：https://x.com/WorkBuddy_AI/status/2132880959481803040
 收录页：https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1
 
-### A9｜Nvidia 据报道暂停向中国出口部分 AI 芯片
+### A10｜Nvidia 据报道暂停向中国出口部分 AI 芯片
 
 据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。
 
@@ -92,7 +101,7 @@ WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra
 原文：https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
 收录页：https://aihot.news/items/f2jls7x5b06no75au1d7qedp3
 
-### A10｜开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭
+### A11｜开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭
 
 软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。
 
@@ -100,15 +109,6 @@ WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra
 
 原文：https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/
 收录页：https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz
-
-### A11｜Google DeepMind 发布 Gemini Decision 2 决策模型
-
-Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。
-
-来源：Google DeepMind：Blog（RSS）；发布时间：2026-12-15T09:55:26Z
-
-原文：https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
-收录页：https://aihot.news/items/vbj99a725hztidz61bhr44jg9
 
 ## TrendRadar 完整 AI 热点
 
@@ -154,71 +154,71 @@ Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis D
 
 链接：https://www.zhihu.com/question/2113655682415194608
 
-### N8｜湖北一企业拟用 AI 降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗？
-
-平台：知乎；榜单排名：4；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2115849021113775607
-
-### N9｜DeepSeekV4.1Flash发布
+### N8｜DeepSeekV4.1Flash发布
 
 平台：贴吧；榜单排名：5；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
 
-### N10｜中方回应中美是否就AI管控达成一致
-
-平台：今日头条；榜单排名：5；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7719802999970729523/
-
-### N11｜不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”
+### N9｜不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788206
 
-### N12｜OpenAI攻克强力数猜想
+### N10｜中方回应中美是否就AI管控达成一致
+
+平台：今日头条；榜单排名：6；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7719802999970729523/
+
+### N11｜OpenAI攻克强力数猜想
 
 平台：bilibili 热搜；榜单排名：7；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=OpenAI%E6%94%BB%E5%85%8B%E5%BC%BA%E5%8A%9B%E6%95%B0%E7%8C%9C%E6%83%B3
 
-### N13｜芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜”
-
-平台：财联社热门；榜单排名：7；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2563456
-
-### N14｜甲骨文上季云基建营收增近150%，四年AI投资获资金保障，但RPO意外缩水、资本开支创纪录｜财报见闻
+### N12｜甲骨文上季云基建营收增近150%，四年AI投资获资金保障，但RPO意外缩水、资本开支创纪录｜财报见闻
 
 平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788083
 
-### N15｜【每日收评】创业板指冲高回落涨超1%，机器人概念股反复活跃，算力硬件方向集体反弹
+### N13｜Claude锐评要被AI替代的职业
+
+平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=Claude%E9%94%90%E8%AF%84%E8%A6%81%E8%A2%ABAI%E6%9B%BF%E4%BB%A3%E7%9A%84%E8%81%8C%E4%B8%9A
+
+### N14｜【每日收评】创业板指冲高回落涨超1%，机器人概念股反复活跃，算力硬件方向集体反弹
 
 平台：财联社热门；榜单排名：8；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2563794
 
-### N16｜英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准
+### N15｜英伟达多重利空压顶！“木头姐”抛不停 “华尔街之狼”直言不符选股标准
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2562654
 
-### N17｜AI或让癌症3年内迎来突破
+### N16｜AI或让癌症3年内迎来突破
 
 平台：微博；榜单排名：8；实际出现快照数：2。
 
 链接：https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4
 
-### N18｜英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？
+### N17｜英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？
 
 平台：知乎；榜单排名：8；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116175132351910211
+
+### N18｜芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜”
+
+平台：财联社热门；榜单排名：9；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2563456
 
 ### N19｜英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？
 
@@ -226,112 +226,88 @@ Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis D
 
 链接：https://wallstreetcn.com/articles/3788133
 
-### N20｜主流大模型围观GPT6.3Astra
-
-平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E4%B8%BB%E6%B5%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B4%E8%A7%82GPT6.3Astra
-
-### N21｜华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了
+### N20｜华尔街Anthropic首批覆盖报告发布！“近乎无限增长、迈向奇点首选”，投行夸得要词穷了
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788112
 
-### N22｜GPT-6.3 称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？
+### N21｜GPT-6.3 称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？
 
 平台：知乎；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2115833257485001571
 
-### N23｜2分钟产一台服务器 机器人在近700亿产值工厂里当上“熟练工”
-
-平台：财联社热门；榜单排名：12；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2563480
-
-### N24｜【午报】双创指数探底回升均涨超1%，算力硬件、半导体板块联袂走强
-
-平台：财联社热门；榜单排名：13；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2563499
-
-### N25｜GPT-6.3 Astra杀疯了
+### N22｜GPT-6.3 Astra杀疯了
 
 平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
 
-### N26｜如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？
+### N23｜如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116101745856222039
 
-### N27｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
+### N24｜如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
 
 平台：知乎；榜单排名：13；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116092199033164333
 
-### N28｜AI应用覆盖全球九成以上职业
+### N25｜AI应用覆盖全球九成以上职业
 
 平台：百度热搜；榜单排名：15；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E5%BA%94%E7%94%A8%E8%A6%86%E7%9B%96%E5%85%A8%E7%90%83%E4%B9%9D%E6%88%90%E4%BB%A5%E4%B8%8A%E8%81%8C%E4%B8%9A
 
-### N29｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
+### N26｜如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？
 
 平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116136372243272950
 
-### N30｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
-
-平台：知乎；榜单排名：18；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2116459641458668892
-
-### N31｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
+### N27｜G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？
 
 平台：澎湃新闻；榜单排名：19；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34701786
 
-### N32｜用OpenAI Skydive打开B站
+### N28｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
+
+平台：知乎；榜单排名：19；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2116459641458668892
+
+### N29｜莱文特的数学成果能超过OpenAI吗
 
 平台：bilibili 热搜；榜单排名：22；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8OpenAI+Skydive%E6%89%93%E5%BC%80B%E7%AB%99
+链接：https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97
 
-### N33｜GPT-6.3 Astra还原碎纸文件
-
-平台：今日头条；榜单排名：22；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7719696445146464794/
-
-### N34｜无人机大雪中吊运机器人清除覆冰
-
-平台：今日头条；榜单排名：25；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7719530864742236722/
-
-### N35｜DeepSeek最新模型十项全能测试
+### N30｜DeepSeek最新模型十项全能测试
 
 平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek%E6%9C%80%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8D%81%E9%A1%B9%E5%85%A8%E8%83%BD%E6%B5%8B%E8%AF%95
 
-### N36｜DeepSeek Flash1214生成实测
+### N31｜主流大模型围观GPT6.3Astra
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E4%B8%BB%E6%B5%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B4%E8%A7%82GPT6.3Astra
+
+### N32｜DeepSeek Flash1214生成实测
 
 平台：bilibili 热搜；榜单排名：29；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek+Flash1214
 
-### N37｜当AI参加CS2 Major团队赛
+### N33｜当AI参加CS2 Major团队赛
 
 平台：bilibili 热搜；榜单排名：30；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E5%BD%93AI%E5%8F%82%E5%8A%A0CS2+Major%E5%9B%A2%E9%98%9F%E8%B5%9B
 
-核对：AI HOT 11 条；TrendRadar 37 条。
+核对：AI HOT 11 条；TrendRadar 33 条。
