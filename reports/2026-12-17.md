@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-17
 
-数据生成时间：2026-12-17T09:22:18+08:00（北京时间）
+数据生成时间：2026-12-17T09:46:26+08:00（北京时间）
 
-AI HOT：16 条；TrendRadar：35 条 AI 相关热点。
+AI HOT：16 条；TrendRadar：37 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -163,17 +163,17 @@ Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在
 
 链接：https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%94%A8AI%E9%87%8D%E7%BC%96%E5%90%8C%E6%B5%8E%E9%AB%98%E6%95%B0%E6%95%99%E6%9D%90
 
-### N2｜央视曝光AI短剧培训乱象
+### N2｜XQC靠吐槽AI做出游戏
+
+平台：贴吧；榜单排名：1；实际出现快照数：3。
+
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
+
+### N3｜央视曝光AI短剧培训乱象
 
 平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89AI%E7%9F%AD%E5%89%A7%E5%9F%B9%E8%AE%AD%E4%B9%B1%E8%B1%A1
-
-### N3｜XQC靠吐槽AI做出游戏
-
-平台：贴吧；榜单排名：2；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
 
 ### N4｜两党罕见联手，四州检察长起诉AI巨头，要求叫停新模型训练开发
 
@@ -181,29 +181,29 @@ Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在
 
 链接：https://wallstreetcn.com/articles/3788262
 
-### N5｜明年AI带来的冲击感将是今年的十倍
-
-平台：百度热搜；榜单排名：4；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4AI%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%86%B2%E5%87%BB%E6%84%9F%E5%B0%86%E6%98%AF%E4%BB%8A%E5%B9%B4%E7%9A%84%E5%8D%81%E5%80%8D
-
-### N6｜Anthropic再谋170亿美元融资 拟用于采购英伟达芯片
+### N5｜Anthropic再谋170亿美元融资 拟用于采购英伟达芯片
 
 平台：财联社热门；榜单排名：4；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2564313
 
-### N7｜不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”
+### N6｜不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788206
 
-### N8｜AI风向明年大变？民主党发布“监管蓝图”，安全、数据中心、税改多管齐下！
+### N7｜AI风向明年大变？民主党发布“监管蓝图”，安全、数据中心、税改多管齐下！
 
 平台：财联社热门；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2564387
+
+### N8｜火爆AI圈的JEPA到底是什么
+
+平台：抖音；榜单排名：5；实际出现快照数：1。
+
+链接：https://www.douyin.com/hot/2811637
 
 ### N9｜美股三大期指集体反弹 AI概念股回暖纳指期货涨1.4% | 今夜看点
 
@@ -211,23 +211,23 @@ Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在
 
 链接：https://www.cls.cn/detail/2564140
 
-### N10｜火爆AI圈的JEPA到底是什么
+### N10｜英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？
 
-平台：抖音；榜单排名：6；实际出现快照数：1。
+平台：知乎；榜单排名：6；实际出现快照数：1。
 
-链接：https://www.douyin.com/hot/2811637
+链接：https://www.zhihu.com/question/2116464003002152082
 
-### N11｜李连杰AI新片首映
-
-平台：今日头条；榜单排名：6；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7719881406322639411/
-
-### N12｜【每日收评】创业板指冲高回落涨超1%，机器人概念股反复活跃，算力硬件方向集体反弹
+### N11｜【每日收评】创业板指冲高回落涨超1%，机器人概念股反复活跃，算力硬件方向集体反弹
 
 平台：财联社热门；榜单排名：7；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2563794
+
+### N12｜李连杰AI新片首映
+
+平台：今日头条；榜单排名：7；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7719881406322639411/
 
 ### N13｜英伟达涨超3% 半导体、存储股大爆发
 
@@ -235,77 +235,77 @@ Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在
 
 链接：https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%B6%A8%E8%B6%853%25+%E5%8D%8A%E5%AF%BC%E4%BD%93%E3%80%81%E5%AD%98%E5%82%A8%E8%82%A1%E5%A4%A7%E7%88%86%E5%8F%91
 
-### N14｜Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍
+### N14｜AI股抛售何时结束？大摩、美银后 瑞银首席策略师也给出时间表
+
+平台：财联社热门；榜单排名：8；实际出现快照数：2。
+
+链接：https://www.cls.cn/detail/2564089
+
+### N15｜Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2563762
 
-### N15｜DeepSeekV4.1Flash发布
+### N16｜谷歌发布新版Gemini智能体
 
-平台：贴吧；榜单排名：8；实际出现快照数：3。
+平台：抖音；榜单排名：8；实际出现快照数：1。
 
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
+链接：https://www.douyin.com/hot/2811761
 
-### N16｜谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化
+### N17｜GPT-6.3满分通关ARC-AGI-3
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+平台：今日头条；榜单排名：8；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788279
+链接：https://www.toutiao.com/trending/7720070311592332850/
 
-### N17｜RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，该显卡值得入手吗？
+### N18｜百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？
 
 平台：知乎；榜单排名：8；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2114895308991755808
+链接：https://www.zhihu.com/question/2116551503343382643
 
-### N18｜AI股抛售何时结束？大摩、美银后 瑞银首席策略师也给出时间表
+### N19｜DeepSeekV4.1Flash发布
 
-平台：财联社热门；榜单排名：9；实际出现快照数：2。
+平台：贴吧；榜单排名：9；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2564089
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
 
-### N19｜Astra 6.3和Skydive突破之后，网络热议：OpenAI将在6个月内解决机器人技术难题？
+### N20｜谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788208
+链接：https://wallstreetcn.com/articles/3788279
 
-### N20｜Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局
+### N21｜Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局
 
 平台：财联社热门；榜单排名：11；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2564302
 
-### N21｜DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？
+### N22｜圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？
+
+平台：澎湃新闻；榜单排名：11；实际出现快照数：1。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34715063
+
+### N23｜DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？
 
 平台：知乎；榜单排名：11；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2116243809835152317
 
-### N22｜英伟达，突发惊天大盗案
+### N24｜英伟达，突发惊天大盗案
 
 平台：凤凰网；榜单排名：12；实际出现快照数：2。
 
 链接：https://news.ifeng.com/c/8yuhajnwVZN
 
-### N23｜抛售愈演愈烈！华尔街科技老将清仓英伟达 料美股明年Q1触底
+### N25｜抛售愈演愈烈！华尔街科技老将清仓英伟达 料美股明年Q1触底
 
 平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2563805
-
-### N24｜谷歌发布新版Gemini智能体
-
-平台：抖音；榜单排名：14；实际出现快照数：1。
-
-链接：https://www.douyin.com/hot/2811761
-
-### N25｜GPT-6.3 Astra杀疯了
-
-平台：贴吧；榜单排名：14；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
 
 ### N26｜许宏宇用Seedance创作AI短片
 
@@ -313,58 +313,70 @@ Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在
 
 链接：https://www.douyin.com/hot/2810984
 
-### N27｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
+### N27｜GPT-6.3 Astra杀疯了
+
+平台：贴吧；榜单排名：15；实际出现快照数：3。
+
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=GPT-6.3+Astra%E6%9D%80%E7%96%AF%E4%BA%86&topic_id=28374681
+
+### N28｜怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？
 
 平台：知乎；榜单排名：17；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116459641458668892
 
-### N28｜DeepSeek心理医生让我崩溃
+### N29｜腾讯旗下阅文宣布汇报不超三层，干部深入一线， CEO 称「 AI 越强大越需善用 AI 」，你怎么看？
+
+平台：知乎；榜单排名：17；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2116191906434753897
+
+### N30｜DeepSeek心理医生让我崩溃
 
 平台：微博；榜单排名：18；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=DeepSeek%E5%BF%83%E7%90%86%E5%8C%BB%E7%94%9F%E8%AE%A9%E6%88%91%E5%B4%A9%E6%BA%83
 
-### N29｜AI抗癌药研发或迎3年突破
+### N31｜RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，该显卡值得入手吗？
 
-平台：微博；榜单排名：19；实际出现快照数：1。
+平台：知乎；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2114895308991755808
+
+### N32｜AI抗癌药研发或迎3年突破
+
+平台：微博；榜单排名：20；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=AI%E6%8A%97%E7%99%8C%E8%8D%AF%E7%A0%94%E5%8F%91%E6%88%96%E8%BF%8E3%E5%B9%B4%E7%AA%81%E7%A0%B4
 
-### N30｜莱文特的数学成果能超过OpenAI吗
-
-平台：bilibili 热搜；榜单排名：20；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97
-
-### N31｜如果让你用 AI 为家乡的风土文化做一个交互作品，你会选择哪一段记忆？设计什么玩法？
+### N33｜如果让你用 AI 为家乡的风土文化做一个交互作品，你会选择哪一段记忆？设计什么玩法？
 
 平台：知乎；榜单排名：20；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2110782009974813081
 
-### N32｜腾讯旗下阅文宣布汇报不超三层，干部深入一线， CEO 称「 AI 越强大越需善用 AI 」，你怎么看？
-
-平台：知乎；榜单排名：20；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2116191906434753897
-
-### N33｜英伟达大涨
-
-平台：微博；榜单排名：22；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E6%B6%A8%23
-
 ### N34｜到2030年全国算力要吃掉8个三峡大坝
 
-平台：百度热搜；榜单排名：25；实际出现快照数：1。
+平台：百度热搜；榜单排名：23；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=%E5%88%B02030%E5%B9%B4%E5%85%A8%E5%9B%BD%E7%AE%97%E5%8A%9B%E8%A6%81%E5%90%83%E6%8E%898%E4%B8%AA%E4%B8%89%E5%B3%A1%E5%A4%A7%E5%9D%9D
 
-### N35｜谷歌进军消费级AI智能体市场
+### N35｜莱文特的数学成果能超过OpenAI吗
 
-平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97
+
+### N36｜英伟达大涨
+
+平台：微博；榜单排名：25；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E6%B6%A8%23
+
+### N37｜谷歌进军消费级AI智能体市场
+
+平台：bilibili 热搜；榜单排名：30；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E8%BF%9B%E5%86%9B%E6%B6%88%E8%B4%B9%E7%BA%A7AI%E6%99%BA%E8%83%BD%E4%BD%93%E5%B8%82%E5%9C%BA
 
-核对：AI HOT 16 条；TrendRadar 35 条。
+核对：AI HOT 16 条；TrendRadar 37 条。
