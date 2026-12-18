@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-19
 
-数据生成时间：2026-12-19T07:02:09+08:00（北京时间）
+数据生成时间：2026-12-19T07:29:26+08:00（北京时间）
 
-AI HOT：19 条；TrendRadar：22 条 AI 相关热点。
+AI HOT：19 条；TrendRadar：24 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -190,21 +190,21 @@ Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧�
 
 链接：https://wallstreetcn.com/articles/3788332
 
-### N2｜工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎
+### N2｜如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？
+
+平台：知乎；榜单排名：2；实际出现快照数：2。
+
+链接：https://www.zhihu.com/question/2117404159565620833
+
+### N3｜工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎
 
 平台：财联社热门；榜单排名：3；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2566458
 
-### N3｜如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？
-
-平台：知乎；榜单排名：3；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2117404159565620833
-
 ### N4｜期权到期放大反弹，美股三连涨，Anthropic市值大涨破2万亿，布油三连涨
 
-平台：华尔街见闻；榜单排名：4；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788416
 
@@ -232,41 +232,41 @@ Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧�
 
 链接：https://wallstreetcn.com/articles/3788395
 
-### N9｜贝森特称：未来比 H200 更先进芯片或卖给中国，英伟达涨近 12%，大空头伯里已买英伟达看涨期权，怎么看？
-
-平台：知乎；榜单排名：7；实际出现快照数：3。
-
-链接：https://www.zhihu.com/question/2117197249088452464
-
-### N10｜数学家联名信批AI证猜想难验证
+### N9｜数学家联名信批AI证猜想难验证
 
 平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E8%81%94%E5%90%8D%E4%BF%A1%E6%89%B9AI%E8%AF%81%E7%8C%9C%E6%83%B3%E9%9A%BE%E9%AA%8C%E8%AF%81
 
-### N11｜【每日收评】创业板指高开低走跌超1%，海南自贸概念全线爆发，机器人概产业链陷入调整
+### N10｜【每日收评】创业板指高开低走跌超1%，海南自贸概念全线爆发，机器人概产业链陷入调整
 
 平台：财联社热门；榜单排名：8；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2566156
 
-### N12｜伯恩斯坦帮英伟达算了一笔账：“包租公”比“卖铲人”更赚钱，但也将背上重资产风险
+### N11｜伯恩斯坦帮英伟达算了一笔账：“包租公”比“卖铲人”更赚钱，但也将背上重资产风险
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788399
 
-### N13｜上半年笑“老登”，年底抢着和“老登”坐一桌，AI基金遭白酒反超
+### N12｜上半年笑“老登”，年底抢着和“老登”坐一桌，AI基金遭白酒反超
 
 平台：财联社热门；榜单排名：9；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2566130
 
-### N14｜阿里、腾讯、字节据称寻求缩减韩国存储芯片订单，AI算力需求变化冲击长期采购计划
+### N13｜阿里、腾讯、字节据称寻求缩减韩国存储芯片订单，AI算力需求变化冲击长期采购计划
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788370
+
+### N14｜贝森特称：未来比 H200 更先进芯片或卖给中国，英伟达涨近 12%，大空头伯里已买英伟达看涨期权，怎么看？
+
+平台：知乎；榜单排名：9；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2117197249088452464
 
 ### N15｜谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？
 
@@ -280,40 +280,52 @@ Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧�
 
 链接：https://www.cls.cn/detail/2566122
 
-### N17｜XQC靠吐槽AI做出游戏
+### N17｜美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿
+
+平台：财联社热门；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2566695
+
+### N18｜XQC靠吐槽AI做出游戏
 
 平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
 
-### N18｜我们是否高估了部分千禧年数学问题的难度分类，以至于被 ai 解决时难以接受？
+### N19｜我们是否高估了部分千禧年数学问题的难度分类，以至于被 ai 解决时难以接受？
 
 平台：知乎；榜单排名：19；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2108944054037780316
 
-### N19｜00后创业者称将筹资千亿造机器人
+### N20｜Anthropic砸1亿美元求科学家验AI猜想
+
+平台：微博；榜单排名：20；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%23Anthropic%E7%A0%B81%E4%BA%BF%E7%BE%8E%E5%85%83%E6%B1%82%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%AA%8CAI%E7%8C%9C%E6%83%B3%23
+
+### N21｜00后创业者称将筹资千亿造机器人
 
 平台：今日头条；榜单排名：23；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7720220080197354010/
 
-### N20｜日食记回应未使用AI
+### N22｜日食记回应未使用AI
 
-平台：bilibili 热搜；榜单排名：25；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：27；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI
 
-### N21｜270项AI生物学猜想都是什么
+### N23｜270项AI生物学猜想都是什么
 
 平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=270%E9%A1%B9AI%E7%94%9F%E7%89%A9%E5%AD%A6%E7%8C%9C%E6%83%B3%E9%83%BD%E6%98%AF%E4%BB%80%E4%B9%88
 
-### N22｜这组实拍图震撼到被说一眼AI
+### N24｜这组实拍图震撼到被说一眼AI
 
 平台：bilibili 热搜；榜单排名：29；实际出现快照数：3。
 
 链接：https://search.bilibili.com/all?keyword=%E8%BF%99%E7%BB%84%E5%AE%9E%E6%8B%8D%E5%9B%BE%E9%9C%87%E6%92%BC%E5%88%B0%E8%A2%AB%E8%AF%B4%E4%B8%80%E7%9C%BCAI
 
-核对：AI HOT 19 条；TrendRadar 22 条。
+核对：AI HOT 19 条；TrendRadar 24 条。
