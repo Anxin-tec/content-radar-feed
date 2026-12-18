@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-18
 
-数据生成时间：2026-12-18T08:26:25+08:00（北京时间）
+数据生成时间：2026-12-18T09:43:58+08:00（北京时间）
 
-AI HOT：13 条；TrendRadar：39 条 AI 相关热点。
+AI HOT：11 条；TrendRadar：42 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -11,7 +11,16 @@ AI HOT：13 条；TrendRadar：39 条 AI 相关热点。
 
 ## AI HOT 完整资讯
 
-### A1｜卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流
+### A1｜FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解
+
+据彭博社 17 日报道和 FTC 16 日公布的诉讼材料，谷歌内部文件显示公司曾计划为不满 13 岁用户默认开启 Gemini，高管要求员工别当“乖孩子”，把征求家长同意比作“减速带”。FTC 指控谷歌未经家长同意向儿童开放 Gemini，双方达成和解，谷歌同意支付 10 亿美元罚款并为学校提供不带 AI 聊天功能的搜索版本；截至今年 5 月，美国超过 99% 的儿童账户未开启 Gemini。
+
+来源：IT之家·人工智能；发布时间：2026-12-18T00:06:56.617000Z
+
+原文：https://www.ithome.com/1/043/810.htm
+收录页：https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj
+
+### A2｜卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流
 
 卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。
 
@@ -20,7 +29,7 @@ AI HOT：13 条；TrendRadar：39 条 AI 相关热点。
 原文：https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ
 收录页：https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg
 
-### A2｜Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用
+### A3｜Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用
 
 Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。
 
@@ -29,7 +38,7 @@ Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已�
 原文：https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno
 收录页：https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm
 
-### A3｜Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想
+### A4｜Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想
 
 Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。
 
@@ -38,7 +47,7 @@ Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智
 原文：https://x.com/DarioAmodei/status/2133656852638634030
 收录页：https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn
 
-### A4｜美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证
+### A5｜美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证
 
 参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。
 
@@ -47,7 +56,7 @@ Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智
 原文：https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
 收录页：https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx
 
-### A5｜Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源
+### A6｜Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源
 
 Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。
 
@@ -56,7 +65,7 @@ Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数�
 原文：https://mistral.ai/news/mistral-5/
 收录页：https://aihot.news/items/bjcwenk1d25weuy0sk1948562
 
-### A6｜报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道
+### A7｜报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道
 
 据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。
 
@@ -65,7 +74,7 @@ Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数�
 原文：https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/
 收录页：https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht
 
-### A7｜Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责
+### A8｜Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责
 
 MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。
 
@@ -74,7 +83,7 @@ MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpö
 原文：https://www.ithome.com/1/043/583.htm
 收录页：https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6
 
-### A8｜Thinking Machines Lab 发布实时交互模型 Inkling Interaction
+### A9｜Thinking Machines Lab 发布实时交互模型 Inkling Interaction
 
 Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。
 
@@ -83,7 +92,7 @@ Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Ink
 原文：https://thinkingmachines.ai/news/inkling-interaction/
 收录页：https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar
 
-### A9｜Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用
+### A10｜Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用
 
 Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。
 
@@ -92,7 +101,7 @@ Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体
 原文：https://research.meta.ai/blog/muse-realtime-voice
 收录页：https://aihot.news/items/kx01o941ddigcat4ktxoam38c
 
-### A10｜Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂
+### A11｜Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂
 
 Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。
 
@@ -100,33 +109,6 @@ Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigen
 
 原文：https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
 收录页：https://aihot.news/items/lozwftsrl31exd2s09yafklc1
-
-### A11｜GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词
-
-作者整理了GPT-6.3 Astra发布后四天内全网出现的20类玩法，包括3D复原苏特罗浴场与《清明上河图》、纯代码做3D游戏、听车内异响判断故障零件并建3D透视爆炸图、白墙反光猜出《速度与激情10》片段、碎纸机残片还原、16KiB逐字节手写ELF二进制等，并尽量附上原作者公开的原版提示词。
-
-来源：公众号：卡尔的AI沃茨；发布时间：2026-12-17T02:35:01Z
-
-原文：https://mp.weixin.qq.com/s/VK7h4k-mO3H8vQXetblctQ
-收录页：https://aihot.news/items/vkq52squerh8l4bxokif6f5ok
-
-### A12｜OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现
-
-OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。
-
-来源：IT之家·人工智能；发布时间：2026-12-17T01:28:39.943000Z
-
-原文：https://www.ithome.com/1/043/225.htm
-收录页：https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6
-
-### A13｜Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一
-
-Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。
-
-来源：X：Artificial Analysis (@ArtificialAnlys)；发布时间：2026-12-17T00:31:33Z
-
-原文：https://x.com/ArtificialAnlys/status/2133359406905761985
-收录页：https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms
 
 ## TrendRadar 完整 AI 热点
 
@@ -136,107 +118,107 @@ Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的�
 
 链接：https://www.cls.cn/detail/2565550
 
-### N2｜英伟达市值暴涨2.4万亿元
+### N2｜圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？
+
+平台：澎湃新闻；榜单排名：1；实际出现快照数：2。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34715063
+
+### N3｜英伟达市值暴涨2.4万亿元
 
 平台：今日头条；榜单排名：1；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7720408222871326227/
 
-### N3｜空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨
+### N4｜空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨
 
 平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788332
 
-### N4｜以史为鉴：英伟达腰斩后终将再创新高 “大空头”已出手买入看涨期权
+### N5｜以史为鉴：英伟达腰斩后终将再创新高 “大空头”已出手买入看涨期权
 
 平台：财联社热门；榜单排名：2；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2564982
 
-### N5｜圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？
+### N6｜如何看待湖北劲牌宣布 2027 年起全员每周工作 4.5 天、年涨薪 6000 元且不裁员，称这是 AI 带来的红利？
 
-平台：澎湃新闻；榜单排名：2；实际出现快照数：3。
+平台：知乎；榜单排名：2；实际出现快照数：2。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34715063
+链接：https://www.zhihu.com/question/2116860774421369286
 
-### N6｜算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单
+### N7｜日食记回应未使用AI
 
-平台：华尔街见闻；榜单排名：2；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788281
+链接：https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI
 
-### N7｜美股收盘：英伟达升近12%带动科技股狂飙 纳指涨超4%领跑三大指数
+### N8｜美股收盘：英伟达升近12%带动科技股狂飙 纳指涨超4%领跑三大指数
 
-平台：财联社热门；榜单排名：4；实际出现快照数：1。
+平台：财联社热门；榜单排名：3；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2565533
 
-### N8｜鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变
+### N9｜AI存储持续火热！美光财季业绩超预期 长期合同已锁定至2031年
+
+平台：财联社热门；榜单排名：4；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2565539
+
+### N10｜鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788292
 
-### N9｜老E在线对AI许愿
+### N11｜老E在线对AI许愿
 
 平台：bilibili 热搜；榜单排名：5；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E8%80%81E+AI
 
-### N10｜【焦点复盘】沪指三连跌险守30日线，端侧AI概念持续活跃，华为算力链低迷依旧
+### N12｜【焦点复盘】沪指三连跌险守30日线，端侧AI概念持续活跃，华为算力链低迷依旧
 
 平台：财联社热门；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2565076
 
-### N11｜如何看待湖北劲牌宣布 2027 年起全员每周工作 4.5 天、年涨薪 6000 元且不裁员，称这是 AI 带来的红利？
+### N13｜算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单
 
-平台：知乎；榜单排名：5；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2116860774421369286
+链接：https://wallstreetcn.com/articles/3788281
 
-### N12｜美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点
+### N14｜怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？
 
-平台：财联社热门；榜单排名：6；实际出现快照数：3。
+平台：知乎；榜单排名：5；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2565387
+链接：https://www.zhihu.com/question/2116651805094437071
 
-### N13｜AI存储持续火热！美光财季业绩超预期 长期合同已锁定至2031年
+### N15｜AI用22分钟破解打马赛克的聊天记录
+
+平台：百度热搜；榜单排名：7；实际出现快照数：1。
+
+链接：https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95
+
+### N16｜英伟达新商业模式细节曝光 拟每块GPU出租一小时先拿5美元
 
 平台：财联社热门；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2565539
+链接：https://www.cls.cn/detail/2565510
 
-### N14｜ai 时代普通人何去何从？
+### N17｜ai 时代普通人何去何从？
 
 平台：知乎；榜单排名：7；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/9583592844
 
-### N15｜怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？
-
-平台：知乎；榜单排名：7；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2116651805094437071
-
-### N16｜【每日收评】三大指数缩量震荡涨跌不一，机器人产业链持续活跃，网络安全概念股集体反弹
+### N18｜【每日收评】三大指数缩量震荡涨跌不一，机器人产业链持续活跃，网络安全概念股集体反弹
 
 平台：财联社热门；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2564986
-
-### N17｜英伟达新商业模式细节曝光 拟每块GPU出租一小时先拿5美元
-
-平台：财联社热门；榜单排名：8；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2565510
-
-### N18｜大空头Burry转向？清仓英伟达看跌期权，买入长期看涨期权
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3788331
 
 ### N19｜谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化
 
@@ -250,118 +232,136 @@ Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的�
 
 链接：https://www.zhihu.com/question/2116265796653545099
 
-### N21｜XQC靠吐槽AI做出游戏
+### N21｜美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点
 
-平台：贴吧；榜单排名：10；实际出现快照数：3。
+平台：财联社热门；榜单排名：9；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2565387
+
+### N22｜XQC靠吐槽AI做出游戏
+
+平台：贴吧；榜单排名：9；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
 
-### N22｜美联储哈马克预计明年还需加息数次 古尔斯比警告AI热潮推高通胀
+### N23｜大空头Burry转向？清仓英伟达看跌期权，买入长期看涨期权
 
-平台：财联社热门；榜单排名：11；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：9；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2565443
+链接：https://wallstreetcn.com/articles/3788331
 
-### N23｜打马赛克也不安全了？记者实测：AI用22分钟破解聊天记录
+### N24｜九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系
+
+平台：财联社热门；榜单排名：10；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2565612
+
+### N25｜股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3788377
+
+### N26｜打马赛克也不安全了？记者实测：AI用22分钟破解聊天记录
 
 平台：凤凰网；榜单排名：11；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8ywPgYmpz69
 
-### N24｜怎么看 Anthropic 称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？
+### N27｜怎么看 Anthropic 称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？
 
 平台：知乎；榜单排名：11；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116588866421445398
 
-### N25｜高盛预计AI投资增速将见顶，美股面临重新定价风险
+### N28｜高盛预计AI投资增速将见顶，美股面临重新定价风险
 
 平台：财联社热门；榜单排名：12；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2565416
 
-### N26｜AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线
+### N29｜AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线
 
 平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2564878
 
-### N27｜AI用22分钟破解打马赛克的聊天记录
+### N30｜美联储哈马克预计明年还需加息数次 古尔斯比警告AI热潮推高通胀
 
-平台：百度热搜；榜单排名：14；实际出现快照数：1。
+平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
-链接：https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95
+链接：https://www.cls.cn/detail/2565443
 
-### N28｜美股纳指高开1.8% 英伟达大涨超6%
+### N31｜人工除冰VS机器人作业
+
+平台：今日头条；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7719531732140229147/
+
+### N32｜从实测结果来看，Deepseek v4.1 flash 1214 究竟怎么样？
+
+平台：知乎；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2116700550863627710
+
+### N33｜美股纳指高开1.8% 英伟达大涨超6%
 
 平台：百度热搜；榜单排名：14；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E7%BA%B3%E6%8C%87%E9%AB%98%E5%BC%801.8%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E6%B6%A8%E8%B6%856%25
 
-### N29｜杀戮尖塔2 人类队大战AI队
+### N34｜如何看待 xQc 用 Claude 「咆哮式编程」做游戏？
+
+平台：知乎；榜单排名：14；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2115761072330351605
+
+### N35｜杀戮尖塔2 人类队大战AI队
 
 平台：bilibili 热搜；榜单排名：15；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E6%9D%80%E6%88%AE%E5%B0%96%E5%A1%942+%E4%BA%BA%E7%B1%BB%E9%98%9F%E5%A4%A7%E6%88%98AI%E9%98%9F
 
-### N30｜2030年全国算力或将吃掉8个三峡大坝
+### N36｜2030年全国算力或将吃掉8个三峡大坝
 
 平台：今日头条；榜单排名：15；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7720045707248648713/
 
-### N31｜美国四州起诉OpenAI等AI企业
+### N37｜DeepSeekV4.1Flash发布
+
+平台：贴吧；榜单排名：17；实际出现快照数：3。
+
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
+
+### N38｜美国四州起诉OpenAI等AI企业
 
 平台：bilibili 热搜；榜单排名：18；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A
 
-### N32｜DeepSeekV4.1Flash发布
+### N39｜美国四州起诉OpenAI等AI企业
 
-平台：贴吧；榜单排名：18；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
-
-### N33｜英伟达美股盘前大涨
-
-平台：微博；榜单排名：18；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%BE%8E%E8%82%A1%E7%9B%98%E5%89%8D%E5%A4%A7%E6%B6%A8
-
-### N34｜美国四州起诉OpenAI等AI企业
-
-平台：微博；榜单排名：20；实际出现快照数：1。
+平台：微博；榜单排名：19；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A
 
-### N35｜中国团队用AI推进哥德巴赫猜想
+### N40｜AI读取大脑能否成为现实
+
+平台：bilibili 热搜；榜单排名：20；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E8%AF%BB%E5%8F%96%E5%A4%A7%E8%84%91%E8%83%BD%E5%90%A6%E6%88%90%E4%B8%BA%E7%8E%B0%E5%AE%9E
+
+### N41｜中国团队用AI推进哥德巴赫猜想
 
 平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%9B%A2%E9%98%9F%E7%94%A8AI%E6%8E%A8%E8%BF%9B%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3
 
-### N36｜华尔街科技老将清仓英伟达股份
-
-平台：今日头条；榜单排名：24；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7719823657899737651/
-
-### N37｜日食记回应未使用AI
-
-平台：bilibili 热搜；榜单排名：25；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI
-
-### N38｜英伟达市值大增3520亿美元
-
-平台：微博；榜单排名：25；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E5%A4%A7%E5%A2%9E3520%E4%BA%BF%E7%BE%8E%E5%85%83%23
-
-### N39｜用AI猜猜Knight说了什么
+### N42｜用AI猜猜Knight说了什么
 
 平台：bilibili 热搜；榜单排名：29；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E7%8C%9C%E7%8C%9CKnight%E8%AF%B4%E4%BA%86%E4%BB%80%E4%B9%88
 
-核对：AI HOT 13 条；TrendRadar 39 条。
+核对：AI HOT 11 条；TrendRadar 42 条。
