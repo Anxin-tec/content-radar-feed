@@ -1,6 +1,6 @@
 # AI 日报｜2026-12-18
 
-数据生成时间：2026-12-18T09:43:58+08:00（北京时间）
+数据生成时间：2026-12-18T10:08:40+08:00（北京时间）
 
 AI HOT：11 条；TrendRadar：42 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -184,17 +184,17 @@ Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigen
 
 链接：https://www.cls.cn/detail/2565076
 
-### N13｜算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单
-
-平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3788281
-
-### N14｜怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？
+### N13｜怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？
 
 平台：知乎；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116651805094437071
+
+### N14｜算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单
+
+平台：华尔街见闻；榜单排名：6；实际出现快照数：2。
+
+链接：https://wallstreetcn.com/articles/3788281
 
 ### N15｜AI用22分钟破解打马赛克的聊天记录
 
@@ -220,47 +220,47 @@ Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigen
 
 链接：https://www.cls.cn/detail/2564986
 
-### N19｜谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化
+### N19｜股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3788377
+
+### N20｜谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化
 
 平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788279
 
-### N20｜OpenAI 发明了新数学工具”算术张量几何“，是否意味着 2030 菲尔兹奖已经提前锁定一席？
+### N21｜OpenAI 发明了新数学工具”算术张量几何“，是否意味着 2030 菲尔兹奖已经提前锁定一席？
 
 平台：知乎；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2116265796653545099
 
-### N21｜美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点
+### N22｜美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点
 
 平台：财联社热门；榜单排名：9；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2565387
 
-### N22｜XQC靠吐槽AI做出游戏
+### N23｜XQC靠吐槽AI做出游戏
 
 平台：贴吧；榜单排名：9；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
 
-### N23｜大空头Burry转向？清仓英伟达看跌期权，买入长期看涨期权
+### N24｜大空头Burry转向？清仓英伟达看跌期权，买入长期看涨期权
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788331
 
-### N24｜九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系
+### N25｜九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系
 
 平台：财联社热门；榜单排名：10；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2565612
-
-### N25｜股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3788377
 
 ### N26｜打马赛克也不安全了？记者实测：AI用22分钟破解聊天记录
 
@@ -328,29 +328,29 @@ Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigen
 
 链接：https://www.toutiao.com/trending/7720045707248648713/
 
-### N37｜DeepSeekV4.1Flash发布
-
-平台：贴吧；榜单排名：17；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
-
-### N38｜美国四州起诉OpenAI等AI企业
+### N37｜美国四州起诉OpenAI等AI企业
 
 平台：bilibili 热搜；榜单排名：18；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A
 
-### N39｜美国四州起诉OpenAI等AI企业
+### N38｜DeepSeekV4.1Flash发布
 
-平台：微博；榜单排名：19；实际出现快照数：1。
+平台：贴吧；榜单排名：18；实际出现快照数：2。
 
-链接：https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83&topic_id=28374706
 
-### N40｜AI读取大脑能否成为现实
+### N39｜AI读取大脑能否成为现实
 
 平台：bilibili 热搜；榜单排名：20；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=AI%E8%AF%BB%E5%8F%96%E5%A4%A7%E8%84%91%E8%83%BD%E5%90%A6%E6%88%90%E4%B8%BA%E7%8E%B0%E5%AE%9E
+
+### N40｜美国四州起诉OpenAI等AI企业
+
+平台：微博；榜单排名：20；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A
 
 ### N41｜中国团队用AI推进哥德巴赫猜想
 
