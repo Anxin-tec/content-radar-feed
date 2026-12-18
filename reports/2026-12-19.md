@@ -1,13 +1,11 @@
 # AI 日报｜2026-12-19
 
-数据生成时间：2026-12-19T05:19:09+08:00（北京时间）
+数据生成时间：2026-12-19T06:24:40+08:00（北京时间）
 
-AI HOT：16 条；TrendRadar：21 条 AI 相关热点。
-实际采集快照：2 个；平台：11 个。
+AI HOT：17 条；TrendRadar：21 条 AI 相关热点。
+实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
-
-采集说明：历史时段未齐或曾有部分平台采集失败；当前来源可用性见下方状态。后续完整采集恢复可用性，仍保留历史不完整记录。单次采集不能据此判断热度升降。
 
 来源状态：AI HOT=live；TrendRadar=live。
 
@@ -157,59 +155,68 @@ OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具�
 原文：https://openai.com/index/market-beyond-your-means
 收录页：https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6
 
+### A17｜Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私
+
+Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。
+
+来源：Google Research：Blog（网页）；发布时间：2026-12-18T00:00:00Z
+
+原文：https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
+收录页：https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg
+
 ## TrendRadar 完整 AI 热点
 
 ### N1｜空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨
 
-平台：华尔街见闻；榜单排名：2；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：2；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788332
 
 ### N2｜工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎
 
-平台：财联社热门；榜单排名：3；实际出现快照数：2。
+平台：财联社热门；榜单排名：3；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2566458
 
 ### N3｜如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？
 
-平台：知乎；榜单排名：3；实际出现快照数：1。
+平台：知乎；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2117404159565620833
 
-### N4｜股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局
+### N4｜美国四州起诉中美9家AI巨头
 
-平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788377
-
-### N5｜美国四州起诉中美9家AI巨头
-
-平台：贴吧；榜单排名：6；实际出现快照数：2。
+平台：贴吧；榜单排名：6；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4&topic_id=28375042
 
+### N5｜股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局
+
+平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788377
+
 ### N6｜【焦点复盘】沪指尾盘回升微幅收涨，大消费板块表现回暖，算力硬件股再度承压
 
-平台：财联社热门；榜单排名：7；实际出现快照数：2。
+平台：财联社热门；榜单排名：7；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2566195
 
-### N7｜数学家联名信批AI证猜想难验证
+### N7｜贝森特称：未来比 H200 更先进芯片或卖给中国，英伟达涨近 12%，大空头伯里已买英伟达看涨期权，怎么看？
 
-平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
+平台：知乎；榜单排名：7；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E8%81%94%E5%90%8D%E4%BF%A1%E6%89%B9AI%E8%AF%81%E7%8C%9C%E6%83%B3%E9%9A%BE%E9%AA%8C%E8%AF%81
+链接：https://www.zhihu.com/question/2117197249088452464
 
 ### N8｜【每日收评】创业板指高开低走跌超1%，海南自贸概念全线爆发，机器人概产业链陷入调整
 
-平台：财联社热门；榜单排名：8；实际出现快照数：2。
+平台：财联社热门；榜单排名：8；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2566156
 
 ### N9｜沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788395
 
@@ -221,7 +228,7 @@ OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具�
 
 ### N11｜伯恩斯坦帮英伟达算了一笔账：“包租公”比“卖铲人”更赚钱，但也将背上重资产风险
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788399
 
@@ -231,47 +238,47 @@ OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具�
 
 链接：https://wallstreetcn.com/articles/3788370
 
-### N13｜贝森特称：未来比 H200 更先进芯片或卖给中国，英伟达涨近 12%，大空头伯里已买英伟达看涨期权，怎么看？
+### N13｜谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？
 
-平台：知乎；榜单排名：9；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2117197249088452464
-
-### N14｜谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？
-
-平台：知乎；榜单排名：11；实际出现快照数：2。
+平台：知乎；榜单排名：11；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2117209904180207647
 
-### N15｜【图解牛熊股】蹭上人形机器人概念，地产股牛股本周涨超50%
+### N14｜【图解牛熊股】蹭上人形机器人概念，地产股牛股本周涨超50%
 
-平台：财联社热门；榜单排名：12；实际出现快照数：2。
+平台：财联社热门；榜单排名：12；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2566122
 
-### N16｜XQC靠吐槽AI做出游戏
+### N15｜XQC靠吐槽AI做出游戏
 
-平台：贴吧；榜单排名：13；实际出现快照数：2。
+平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
 
-### N17｜日食记回应未使用AI
-
-平台：bilibili 热搜；榜单排名：16；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI
-
-### N18｜我们是否高估了部分千禧年数学问题的难度分类，以至于被 ai 解决时难以接受？
+### N16｜我们是否高估了部分千禧年数学问题的难度分类，以至于被 ai 解决时难以接受？
 
 平台：知乎；榜单排名：19；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2108944054037780316
 
-### N19｜00后创业者称将筹资千亿造机器人
+### N17｜00后创业者称将筹资千亿造机器人
 
 平台：今日头条；榜单排名：23；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7720220080197354010/
+
+### N18｜日食记回应未使用AI
+
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI
+
+### N19｜数学家联名信批AI证猜想难验证
+
+平台：bilibili 热搜；榜单排名：27；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=%E6%95%B0%E5%AD%A6%E5%AE%B6%E8%81%94%E5%90%8D%E4%BF%A1%E6%89%B9AI%E8%AF%81%E7%8C%9C%E6%83%B3%E9%9A%BE%E9%AA%8C%E8%AF%81
 
 ### N20｜270项AI生物学猜想都是什么
 
@@ -285,4 +292,4 @@ OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具�
 
 链接：https://search.bilibili.com/all?keyword=%E8%BF%99%E7%BB%84%E5%AE%9E%E6%8B%8D%E5%9B%BE%E9%9C%87%E6%92%BC%E5%88%B0%E8%A2%AB%E8%AF%B4%E4%B8%80%E7%9C%BCAI
 
-核对：AI HOT 16 条；TrendRadar 21 条。
+核对：AI HOT 17 条；TrendRadar 21 条。
