@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-20
 
-数据生成时间：2026-12-20T04:30:19+08:00（北京时间）
+数据生成时间：2026-12-20T05:39:55+08:00（北京时间）
 
-AI HOT：1 条；TrendRadar：17 条 AI 相关热点。
+AI HOT：1 条；TrendRadar：18 条 AI 相关热点。
 实际采集快照：2 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -56,7 +56,7 @@ Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前�
 
 ### N6｜英伟达被曝再“收紧”或拖慢芯片交付：要求“新云”审查“客户的客户”、上报违规线索
 
-平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788474
 
@@ -68,33 +68,33 @@ Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前�
 
 ### N8｜国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788443
 
-### N9｜OpenAI升级语音模型 ChatGPT向真人交流体验再进一步
+### N9｜怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？
+
+平台：知乎；榜单排名：7；实际出现快照数：2。
+
+链接：https://www.zhihu.com/question/2117571799584133320
+
+### N10｜OpenAI升级语音模型 ChatGPT向真人交流体验再进一步
 
 平台：财联社热门；榜单排名：10；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2566671
 
-### N10｜AI投资进入下半场 2027半导体产业何去何从？
+### N11｜AI投资进入下半场 2027半导体产业何去何从？
 
 平台：财联社热门；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2566809
 
-### N11｜疯狂！美国科技巨头让AI“读书”，把书脊切掉放进扫描仪
+### N12｜疯狂！美国科技巨头让AI“读书”，把书脊切掉放进扫描仪
 
 平台：凤凰网；榜单排名：11；实际出现快照数：2。
 
 链接：https://news.ifeng.com/c/8yzRukYIWAE
-
-### N12｜如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？
-
-平台：知乎；榜单排名：11；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2117572483922633444
 
 ### N13｜借力中国开源模型，法国AI独苗叫板DeepSeek
 
@@ -102,15 +102,15 @@ Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前�
 
 链接：https://news.ifeng.com/c/8yzGLsfqBEo
 
-### N14｜怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？
+### N14｜如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？
 
-平台：知乎；榜单排名：13；实际出现快照数：2。
+平台：知乎；榜单排名：12；实际出现快照数：2。
 
-链接：https://www.zhihu.com/question/2117571799584133320
+链接：https://www.zhihu.com/question/2117572483922633444
 
 ### N15｜网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？
 
-平台：知乎；榜单排名：16；实际出现快照数：2。
+平台：知乎；榜单排名：17；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2117276225890807907
 
@@ -120,10 +120,16 @@ Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前�
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4&topic_id=28375042
 
-### N17｜XQC靠吐槽AI做出游戏
+### N17｜博后用AI研究密码学被封号
+
+平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E5%8D%9A%E5%90%8E%E7%94%A8AI%E7%A0%94%E7%A9%B6%E5%AF%86%E7%A0%81%E5%AD%A6%E8%A2%AB%E5%B0%81%E5%8F%B7
+
+### N18｜XQC靠吐槽AI做出游戏
 
 平台：贴吧；榜单排名：24；实际出现快照数：2。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
 
-核对：AI HOT 1 条；TrendRadar 17 条。
+核对：AI HOT 1 条；TrendRadar 18 条。
