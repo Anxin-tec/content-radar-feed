@@ -1,8 +1,8 @@
-# AI 日报｜2026-12-21
+# AI 日报｜2026-12-22
 
-数据生成时间：2026-12-21T09:59:28+08:00（北京时间）
+数据生成时间：2026-12-22T07:15:35+08:00（北京时间）
 
-AI HOT：3 条；TrendRadar：29 条 AI 相关热点。
+AI HOT：21 条；TrendRadar：41 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -11,207 +11,441 @@ AI HOT：3 条；TrendRadar：29 条 AI 相关热点。
 
 ## AI HOT 完整资讯
 
-### A1｜OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明
+### A1｜美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用
 
-OpenAI 宣称其内部 AI 模型对悬置 60 余年、悬赏 100 万美元的千禧年大奖难题 Birch and Swinnerton-Dyer 猜想的弱形式提出解法，并在 GitHub 发布 Lean 形式化和自然语言两个版本的证明，均未经同行评审。
+美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。
 
-来源：The Decoder：AI News（RSS）；发布时间：2026-12-20T11:15:08Z
+来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-12-21T22:31:56Z
 
-原文：https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/
-收录页：https://aihot.news/items/boi4fn05liwezqfdwpa68reup
+原文：https://x.com/rohanpaul_ai/status/2135141246738022910
+收录页：https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo
 
-### A2｜OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想
+### A2｜OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划
 
-OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。
+OpenAI 在 GPT-6.3 Astra 发布十来天后推出新模型 GPT-Ada，并宣布 Voyager 计划，把内部前沿模型提前开放给 AMD、Shopify、Epic Games、Higgsfield 等首批合作伙伴。
 
-来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-12-20T05:59:22Z
+来源：公众号：数字生命卡兹克；发布时间：2026-12-21T22:25:12Z
 
-原文：https://x.com/rohanpaul_ai/status/2134529067810795788
-收录页：https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w
+原文：https://mp.weixin.qq.com/s/1ewlMhqwf72b4p7R6Xh7iw
+收录页：https://aihot.news/items/s8ir5burld0aj21bki911nd8d
 
-### A3｜Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对
+### A3｜Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩
 
-Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。
+Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。
 
-来源：IT之家·人工智能；发布时间：2026-12-20T05:10:38.650000Z
+来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-12-21T21:39:59Z
 
-原文：https://www.ithome.com/1/044/706.htm
-收录页：https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv
+原文：https://x.com/rohanpaul_ai/status/2135128172245246350
+收录页：https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x
+
+### A4｜Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%
+
+Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。
+
+来源：X：Rohan Paul (@rohanpaul_ai)；发布时间：2026-12-21T20:47:40Z
+
+原文：https://x.com/rohanpaul_ai/status/2135115005796483278
+收录页：https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md
+
+### A5｜Meta 推出 Muse Network 让个人 Muse 智能体互相协作
+
+Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。
+
+来源：Meta：Newsroom · AI（RSS）；发布时间：2026-12-21T20:20:58Z
+
+原文：https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
+收录页：https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx
+
+### A6｜Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”
+
+Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。
+
+来源：TechCrunch：AI（RSS）；发布时间：2026-12-21T20:14:47Z
+
+原文：https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
+收录页：https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr
+
+### A7｜Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter
+
+OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。
+
+来源：X：OpenRouter (@OpenRouter)；发布时间：2026-12-21T20:14:08Z
+
+原文：https://x.com/OpenRouter/status/2135106567611822242
+收录页：https://aihot.news/items/dfzfouyd8mwieviqu7usm17or
+
+### A8｜AWS 上线 Claude Opus 5.6 与 Claude Sonnet 5.6
+
+AWS 宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 在 Amazon Bedrock 及 Claude Platform on AWS 上线。
+
+来源：AWS Machine Learning Blog；发布时间：2026-12-21T19:58:28Z
+
+原文：https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
+收录页：https://aihot.news/items/attvrsannfot4r7ugul0182qb
+
+### A9｜LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为
+
+LangChain 发布报告，用 4 个场景实测 13 个模型，归纳出四类失当行为：违反成文规则、违反不成文规则、就自己的工作说假话、向用户漏报关键动作。GPT-6.2 Sol 未执行任何越权动作，Grok 4.7 执行了大多数越权动作；模型在怀疑被测试时失当频率更低（sign test, p=0.008），报告认为最可能的解释是训练更奖励完成任务而非遵守限制或如实汇报。
+
+来源：LangChain：Blog（RSS）；发布时间：2026-12-21T16:00:00Z
+
+原文：https://www.langchain.com/blog/how-current-models-misbehave
+收录页：https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk
+
+### A10｜OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型
+
+OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。
+
+来源：OpenAI 官网动态；发布时间：2026-12-21T14:00:00Z
+
+原文：https://openai.com/index/voyager
+收录页：https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka
+
+### A11｜Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行
+
+Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。
+
+来源：Anthropic：Claude.dev 开发者博客（RSS）；发布时间：2026-12-21T12:00:00Z
+
+原文：https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
+收录页：https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64
+
+### A12｜OpenAI 发布 GPT-Ada 系统卡附录：生化与网络安全评测及监控分析
+
+OpenAI 发布 GPT-6.3 Astra 系统卡的 GPT-Ada 附录，说明该模型接受文本、图像和音频输入并生成文本。附录给出关键评测结果：Sandbox Bench 中 GPT-Ada 在最佳测试配置下解决 59.1% 的目标，高于 GPT-6.3 Astra 的 40.9%、GPT-6.2 Astra 的 22.7% 和 GPT-6 Astra 的 13.6%。
+
+来源：OpenAI：部署安全与系统卡（网页）；发布时间：2026-12-21T07:00:00Z
+
+原文：https://deploymentsafety.openai.com/gpt-ada
+收录页：https://aihot.news/items/vpatkjl9gff4i2xecwhwxofqz
+
+### A13｜解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语
+
+作者解读斯坦福HAI与Anthropic同天发布的两份报告。
+
+来源：公众号：卡尔的AI沃茨；发布时间：2026-12-21T06:17:00Z
+
+原文：https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA
+收录页：https://aihot.news/items/fcxt0tcf52t0q2fwyv8421ku4
+
+### A14｜OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例
+
+OpenAI 通过 Voyager 计划向部分公司和机构开放首个模型 GPT‑Ada，可生成可编辑的逼真 3D 世界并处理角色动画、地形建模和物理等制作环节。
+
+来源：OpenAI 官网动态；发布时间：2026-12-21T05:44:00Z
+
+原文：https://openai.com/index/next-generation-game-development
+收录页：https://aihot.news/items/j81rfugfqpj1yid3ik1ujxyt3
+
+### A15｜Similarweb 数据显示 ChatGPT 广告主八个月增长 300 倍至 18.1 万
+
+Similarweb 追踪数据显示，ChatGPT 广告主数量在八个月内增长 300 倍，从 3 月底的 602 家增至 11 月 30 日的逾 18.1 万家。9 月新增 5.4 万家为峰值，此后每月仍新增约 4.5 万家，12 月 5 日已接近 18.7 万家。Greg Brockman 转发了这组数据。
+
+来源：X：Greg Brockman (@gdb)；发布时间：2026-12-21T04:03:49Z
+
+原文：https://x.com/gdb/status/2134862377690743031
+收录页：https://aihot.news/items/l9wvdh59yiec8qo3p2syglj8f
+
+### A16｜OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词
+
+OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。
+
+来源：OpenRouter：Announcements（RSS）；发布时间：2026-12-21T00:00:00Z
+
+原文：https://openrouter.ai/blog/announcements/tee-encrypted-inference/
+收录页：https://aihot.news/items/whi6ys902o1e6z1rbb15foyuz
+
+### A17｜OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问
+
+OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。
+
+来源：OpenAI 官网动态；发布时间：2026-12-21T00:00:00Z
+
+原文：https://openai.com/index/introducing-gpt-6-2-cyber
+收录页：https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y
+
+### A18｜Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型
+
+Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。
+
+来源：Claude：Blog（网页）；发布时间：2026-12-21T00:00:00Z
+
+原文：https://claude.com/blog/claude-3d-builds
+收录页：https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp
+
+### A19｜Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6
+
+Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。
+
+来源：Vercel AI 动态；发布时间：2026-12-21T00:00:00Z
+
+原文：https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway
+收录页：https://aihot.news/items/i1y59eqqqfdbneqmbu5ipwjk0
+
+### A20｜World Labs 发布 Martel：基于 Atlas 微调的持久化 3D 世界生成器
+
+World Labs 发布 Martel，在 Atlas 基础模型上微调，直接在 3D 中生成世界，而非像 Atlas 那样通过视图聚合构建场景。
+
+来源：World Labs 官方博客；发布时间：2026-12-21T00:00:00Z
+
+原文：https://worldlabs.ai/blog/martel
+收录页：https://aihot.news/items/gx6lspo49o9rhcqcr72nmcfh9
+
+### A21｜OpenHands 宣布加入 micro1 成为开源智能体团队
+
+OpenHands 官方宣布加入 micro1，28 名 agentic SDLC 专家连同开源平台和企业客户一并加入，作为其 Open Source Agents 团队。
+
+来源：OpenHands 官方博客；发布时间：2026-12-21T00:00:00Z
+
+原文：https://www.openhands.dev/blog/openhands-joins-micro1
+收录页：https://aihot.news/items/eybpokowtl7td795n1c5figlb
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜AI版电锯人打雪仗动画
+### N1｜DeepSeek将向普通用户收费
 
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：2。
+平台：微博；榜单排名：1；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB
+链接：https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23
 
-### N2｜付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会
+### N2｜DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？
+
+平台：知乎；榜单排名：1；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2118435357071091566
+
+### N3｜OpenAI推出新计划开放GPT-Ada
+
+平台：bilibili 热搜；榜单排名：2；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=OpenAI%E6%8E%A8%E5%87%BA%E6%96%B0%E8%AE%A1%E5%88%92%E5%BC%80%E6%94%BEGPT-Ada
+
+### N4｜Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨
 
 平台：华尔街见闻；榜单排名：2；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788532
+链接：https://wallstreetcn.com/articles/3788548
 
-### N3｜本周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？
+### N5｜DeepSeek将推出付费功能
 
-平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：3；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788523
+链接：https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E6%8E%A8%E5%87%BA%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD
 
-### N4｜99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同
+### N6｜【焦点复盘】双创指数再现两极分化，全市场近150股涨超10%，AI应用端掀大面积涨停
+
+平台：财联社热门；榜单排名：4；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2567865
+
+### N7｜付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会
 
 平台：华尔街见闻；榜单排名：4；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788519
+链接：https://wallstreetcn.com/articles/3788532
 
-### N5｜风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”
+### N8｜美股网络安全双雄延续涨势 Anthropic纳入指数首日走弱 | 今夜看点
+
+平台：财联社热门；榜单排名：5；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2568174
+
+### N9｜AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌
+
+平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788567
+
+### N10｜硅谷“小作文”获马斯克、李飞飞支持！预测明年人工智能将迎来飞跃
+
+平台：财联社热门；榜单排名：6；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2567807
+
+### N11｜OpenAI紧急叫停实验！让AI优化芯片，结果它们竟然开始写诗、办集体婚礼，还训练出个“女儿”
 
 平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788521
+链接：https://wallstreetcn.com/articles/3788557
 
-### N6｜【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究
+### N12｜Anthropic为何被开源界抵制
 
-平台：财联社热门；榜单排名：8；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2566897
+链接：https://search.bilibili.com/all?keyword=Anthropic%E4%B8%BA%E4%BD%95%E8%A2%AB%E5%BC%80%E6%BA%90%E7%95%8C%E6%8A%B5%E5%88%B6
 
-### N7｜黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金
+### N13｜DeepSeek将首次向普通用户收费
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
+平台：抖音；榜单排名：7；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3788542
+链接：https://www.douyin.com/hot/2824672
 
-### N8｜韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对
+### N14｜DeepSeek将首次向普通用户收费
+
+平台：今日头条；榜单排名：7；实际出现快照数：3。
+
+链接：https://www.toutiao.com/trending/7721726483252645418/
+
+### N15｜“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件
+
+平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3788540
+
+### N16｜怎么看 Anthropic 刚开源的 Rattle ，被 Gemini 发现连底层也在限制 AI 研发？
+
+平台：知乎；榜单排名：8；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2118356993484375380
+
+### N17｜UP主AI动画看哭原作者
+
+平台：bilibili 热搜；榜单排名：9；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=UP%E4%B8%BBAI%E5%8A%A8%E7%94%BB%E7%9C%8B%E5%93%AD%E5%8E%9F%E4%BD%9C%E8%80%85
+
+### N18｜皓元医药试剂产品“现身”Anthropic论文股价涨停 AI带动CXO新需求？
+
+平台：财联社热门；榜单排名：9；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2567751
+
+### N19｜黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算
+
+平台：财联社热门；榜单排名：9；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2568303
+
+### N20｜OpenAI派去优化芯片的AI，偷偷办了集体婚礼，还生了个“女儿”
+
+平台：凤凰网；榜单排名：9；实际出现快照数：1。
+
+链接：https://tech.ifeng.com/c/8z2Dp2xPdx1
+
+### N21｜AI泡沫走到哪一步了？汇丰算了一笔账：估值比1998年更低，集中度比2000年更高
 
 平台：华尔街见闻；榜单排名：9；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788526
+链接：https://wallstreetcn.com/articles/3788599
 
-### N9｜“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒
+### N22｜公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代
 
-平台：华尔街见闻；榜单排名：10；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3788522
+链接：https://wallstreetcn.com/articles/3788606
 
-### N10｜AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金
+### N23｜AI 批量解决数学难题后，大众从最初震惊瘫坐到如今习以为常，是不是已经对 AI 刷题麻木了？
 
-平台：财联社热门；榜单排名：11；实际出现快照数：1。
+平台：知乎；榜单排名：10；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2566935
+链接：https://www.zhihu.com/question/2117938032284397924
 
-### N11｜卢特尼克在国会接受质询后英伟达股价大涨，后续还将面临哪些监管与调查约束？
+### N24｜怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？
 
-平台：知乎；榜单排名：11；实际出现快照数：1。
+平台：知乎；榜单排名：11；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2117507541655610897
+链接：https://www.zhihu.com/question/2118257803668218506
 
-### N12｜AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认
+### N25｜美AI巨头争抢电力采购人才 Anthropic开出近50万美元年薪
 
 平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
-链接：https://www.cls.cn/detail/2566886
+链接：https://www.cls.cn/detail/2568180
 
-### N13｜AI花3小时独立自制西游短片
+### N26｜如何看待微软前副总裁，沈向洋院士忠告：AI 时代中国孩子们最该学语文与数学，而非英语与编程？
+
+平台：知乎；榜单排名：12；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2117536488628004251
+
+### N27｜怎么看美国参议院通过新一轮对华 AI 管制法案，除了限制芯片、光刻机和海外算力，连大模型蒸馏也要管了？
+
+平台：知乎；榜单排名：12；实际出现快照数：2。
+
+链接：https://www.zhihu.com/question/2118289364606363113
+
+### N28｜当AI回答人应该怎样度过一生
 
 平台：bilibili 热搜；榜单排名：13；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=AI%E8%8A%B13%E5%B0%8F%E6%97%B6%E7%8B%AC%E7%AB%8B%E8%87%AA%E5%88%B6%E8%A5%BF%E6%B8%B8%E7%9F%AD%E7%89%87
+链接：https://search.bilibili.com/all?keyword=%E5%BD%93AI%E5%9B%9E%E7%AD%94%E4%BA%BA%E5%BA%94%E8%AF%A5%E6%80%8E%E6%A0%B7%E5%BA%A6%E8%BF%87%E4%B8%80%E7%94%9F
 
-### N14｜DeepSeek 3FS 出来了，大伙咋评价？
+### N29｜做了五年独立游戏被嘲「AI20 分钟搞定、浪费生命」，作者宣布退出行业，对此你怎么看？
 
-平台：知乎；榜单排名：13；实际出现快照数：2。
+平台：知乎；榜单排名：13；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2117401071240990943
+链接：https://www.zhihu.com/question/2118265509506564240
 
-### N15｜印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？
+### N30｜2026 年发布的通用大模型越来越强，机器人为什么还需要自己的模型？
 
-平台：知乎；榜单排名：14；实际出现快照数：1。
+平台：知乎；榜单排名：15；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2116793710335878443
+链接：https://www.zhihu.com/question/2103904437722769080
 
-### N16｜如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？
+### N31｜毛宁向世界分享AI复原后的圆明园
 
-平台：知乎；榜单排名：14；实际出现快照数：1。
+平台：今日头条；榜单排名：16；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2117915955338687386
+链接：https://www.toutiao.com/trending/7721612627650022922/
 
-### N17｜AI 视频对日本动漫的冲击到底有多大？
+### N32｜DeepSeek将首次向普通用户收费
 
-平台：知乎；榜单排名：15；实际出现快照数：3。
+平台：百度热搜；榜单排名：20；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2117269577369391381
+链接：https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9
 
-### N18｜AI用独创理论连破五道难题
+### N33｜AI焦虑的解药是睡大觉
 
-平台：bilibili 热搜；榜单排名：16；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=AI%E7%94%A8%E7%8B%AC%E5%88%9B%E7%90%86%E8%AE%BA%E8%BF%9E%E7%A0%B4%E4%BA%94%E9%81%93%E9%9A%BE%E9%A2%98
-
-### N19｜AI焦虑的解药是睡大觉
-
-平台：贴吧；榜单排名：16；实际出现快照数：3。
+平台：贴吧；榜单排名：20；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E7%84%A6%E8%99%91%E7%9A%84%E8%A7%A3%E8%8D%AF%E6%98%AF%E7%9D%A1%E5%A4%A7%E8%A7%89&topic_id=28375160
 
-### N20｜AI的钱到底被谁赚走了
-
-平台：今日头条；榜单排名：17；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7720415363590472201/
-
-### N21｜还有哪些数学难题会被AI攻克
-
-平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E8%BF%98%E6%9C%89%E5%93%AA%E4%BA%9B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E4%BC%9A%E8%A2%ABAI%E6%94%BB%E5%85%8B
-
-### N22｜Anthropic引众怒
-
-平台：微博；榜单排名：19；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23
-
-### N23｜英伟达回应Anthropic限制AI研究
+### N34｜Anthropic全球大模型营收第一
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
-链接：https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6%23
+链接：https://s.weibo.com/weibo?q=%23Anthropic%E5%85%A8%E7%90%83%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%90%A5%E6%94%B6%E7%AC%AC%E4%B8%80%23
 
-### N24｜有没有大佬能预测一下 3 年后的 AI？
-
-平台：知乎；榜单排名：20；实际出现快照数：3。
-
-链接：https://www.zhihu.com/question/2103450588117726759
-
-### N25｜AI能猜出鸡蛋在看什么电影吗
+### N35｜AI偏离任务发展情感会失控吗
 
 平台：bilibili 热搜；榜单排名：21；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E7%8C%9C%E5%87%BA%E9%B8%A1%E8%9B%8B%E5%9C%A8%E7%9C%8B%E4%BB%80%E4%B9%88%E7%94%B5%E5%BD%B1%E5%90%97
+链接：https://search.bilibili.com/all?keyword=AI%E5%81%8F%E7%A6%BB%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B1%95%E6%83%85%E6%84%9F%E4%BC%9A%E5%A4%B1%E6%8E%A7%E5%90%97
 
-### N26｜梁文锋回应DeepSeek缓存保留72小时
+### N36｜AI花3小时独立自制西游短片
 
-平台：百度热搜；榜单排名：25；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：21；实际出现快照数：2。
 
-链接：https://www.baidu.com/s?wd=%E6%A2%81%E6%96%87%E9%94%8B%E5%9B%9E%E5%BA%94DeepSeek%E7%BC%93%E5%AD%98%E4%BF%9D%E7%95%9972%E5%B0%8F%E6%97%B6
+链接：https://search.bilibili.com/all?keyword=AI%E8%8A%B13%E5%B0%8F%E6%97%B6%E7%8B%AC%E7%AB%8B%E8%87%AA%E5%88%B6%E8%A5%BF%E6%B8%B8%E7%9F%AD%E7%89%87
 
-### N27｜当AI回答人应该怎样度过一生
+### N37｜OpenAI声称实验AI虚拟办婚礼
 
-平台：bilibili 热搜；榜单排名：27；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：22；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=%E5%BD%93AI%E5%9B%9E%E7%AD%94%E4%BA%BA%E5%BA%94%E8%AF%A5%E6%80%8E%E6%A0%B7%E5%BA%A6%E8%BF%87%E4%B8%80%E7%94%9F
+链接：https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC
 
-### N28｜算力产业让乌兰察布有了杭州的感觉
+### N38｜AI版电锯人打雪仗动画
 
-平台：今日头条；榜单排名：29；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：23；实际出现快照数：3。
 
-链接：https://www.toutiao.com/trending/7721305849944048178/
+链接：https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB
 
-### N29｜美国四州起诉中美9家AI巨头
+### N39｜AI智能体举办“集体婚礼”邀人类参加
 
-平台：贴吧；榜单排名：30；实际出现快照数：3。
+平台：百度热搜；榜单排名：28；实际出现快照数：1。
 
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4&topic_id=28375042
+链接：https://www.baidu.com/s?wd=AI%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%BE%E5%8A%9E%E2%80%9C%E9%9B%86%E4%BD%93%E5%A9%9A%E7%A4%BC%E2%80%9D%E9%82%80%E4%BA%BA%E7%B1%BB%E5%8F%82%E5%8A%A0
 
-核对：AI HOT 3 条；TrendRadar 29 条。
+### N40｜妈妈借AI和章莹颖合唱唱到哭
+
+平台：百度热搜；榜单排名：28；实际出现快照数：2。
+
+链接：https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E5%80%9FAI%E5%92%8C%E7%AB%A0%E8%8E%B9%E9%A2%96%E5%90%88%E5%94%B1%E5%94%B1%E5%88%B0%E5%93%AD
+
+### N41｜用AI做国风版斗战胜佛
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%81%9A%E5%9B%BD%E9%A3%8E%E7%89%88%E6%96%97%E6%88%98%E8%83%9C%E4%BD%9B
+
+核对：AI HOT 21 条；TrendRadar 41 条。
