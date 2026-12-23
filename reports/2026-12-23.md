@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-23
 
-数据生成时间：2026-12-23T10:52:53+08:00（北京时间）
+数据生成时间：2026-12-23T11:17:10+08:00（北京时间）
 
-AI HOT：18 条；TrendRadar：32 条 AI 相关热点。
+AI HOT：18 条；TrendRadar：33 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -193,29 +193,29 @@ Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$
 
 链接：https://www.cls.cn/detail/2569213
 
-### N4｜“国模国芯”协同又添一例 EDA要从工具进化为智能体？
+### N4｜如何看待人大高瓴「AI 天才」董冠 t(卡比) 多篇论文涉嫌造假？
+
+平台：知乎；榜单排名：2；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2118432967085265126
+
+### N5｜“国模国芯”协同又添一例 EDA要从工具进化为智能体？
 
 平台：财联社热门；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2568927
 
-### N5｜美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调
+### N6｜美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调
 
 平台：财联社热门；榜单排名：3；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2569564
 
-### N6｜首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”
+### N7｜首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”
 
 平台：华尔街见闻；榜单排名：3；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788606
-
-### N7｜如何看待人大高瓴「AI 天才」董冠 t(卡比) 多篇论文涉嫌造假？
-
-平台：知乎；榜单排名：3；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2118432967085265126
 
 ### N8｜“自我膨胀、妄想过度的邪教”？Anthropic遭怒批
 
@@ -223,23 +223,23 @@ Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$
 
 链接：https://news.ifeng.com/c/8z5HsNdUT7I
 
-### N9｜美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点
-
-平台：财联社热门；榜单排名：5；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2569423
-
-### N10｜AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀
+### N9｜AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788694
 
-### N11｜【每日收评】双创指数均放量跌超3%，大消费、银行等防御板块逆势活跃，算力硬件股集体重挫
+### N10｜【每日收评】双创指数均放量跌超3%，大消费、银行等防御板块逆势活跃，算力硬件股集体重挫
 
 平台：财联社热门；榜单排名：6；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2569034
+
+### N11｜美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点
+
+平台：财联社热门；榜单排名：6；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2569423
 
 ### N12｜Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造
 
@@ -265,53 +265,53 @@ Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$
 
 链接：https://wallstreetcn.com/articles/3788567
 
-### N16｜黄仁勋：英伟达已制定CEO应急继任计划 突发情况下将由多名高管共同接手
+### N16｜2026中国大模型年度报告
+
+平台：bilibili 热搜；榜单排名：8；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=2026%E4%B8%AD%E5%9B%BD%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A
+
+### N17｜黄仁勋：英伟达已制定CEO应急继任计划 突发情况下将由多名高管共同接手
 
 平台：财联社热门；榜单排名：8；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2569514
 
-### N17｜黄仁勋发表致英伟达员工年终信，“我让你们失望了”
+### N18｜黄仁勋发表致英伟达员工年终信，“我让你们失望了”
 
 平台：凤凰网；榜单排名：8；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8z3G9Sz64ga
 
-### N18｜顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”
-
-平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3788650
-
 ### N19｜美国拟阻止中国公司远程使用美国AI算力？芯片管制是否影响贸易“休战”协议？外交部回应
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788665
 
-### N20｜大摩2027机器人年鉴（一）：25万亿美元硬件盛宴开启，减速器暴增323倍、稀土磁材增502倍、电池翻千倍，谁最受益？
+### N20｜顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”
+
+平台：华尔街见闻；榜单排名：9；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788650
+
+### N21｜大摩2027机器人年鉴（一）：25万亿美元硬件盛宴开启，减速器暴增323倍、稀土磁材增502倍、电池翻千倍，谁最受益？
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788693
 
-### N21｜DeepSeek将向普通用户收费
+### N22｜DeepSeek将向普通用户收费
 
 平台：bilibili 热搜；榜单排名：11；实际出现快照数：3。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9
 
-### N22｜AI拉大券商差距，证券业IT建设迎来十大变化
+### N23｜AI拉大券商差距，证券业IT建设迎来十大变化
 
 平台：财联社热门；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2569172
-
-### N23｜2026中国大模型年度报告
-
-平台：bilibili 热搜；榜单排名：12；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=2026%E4%B8%AD%E5%9B%BD%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A
 
 ### N24｜郑钦文家办，出手投资AI
 
@@ -349,17 +349,17 @@ Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$
 
 链接：https://www.zhihu.com/question/2113717825412112986
 
-### N30｜用AI制作鬼灭三柱大战上弦之一
-
-平台：bilibili 热搜；榜单排名：18；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80
-
-### N31｜解锁AI的花式彩虹屁
+### N30｜解锁AI的花式彩虹屁
 
 平台：贴吧；榜单排名：18；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E8%A7%A3%E9%94%81AI%E7%9A%84%E8%8A%B1%E5%BC%8F%E5%BD%A9%E8%99%B9%E5%B1%81&topic_id=28376709
+
+### N31｜初中生用 AI 两个月做了一款种田经营游戏上架 Steam，玩的人很少，请教优化方向与后续学习路径？
+
+平台：知乎；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2104312421636634404
 
 ### N32｜你的工作被AI烤到几分熟了
 
@@ -367,4 +367,10 @@ Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$
 
 链接：https://s.weibo.com/weibo?q=%E4%BD%A0%E7%9A%84%E5%B7%A5%E4%BD%9C%E8%A2%ABAI%E7%83%A4%E5%88%B0%E5%87%A0%E5%88%86%E7%86%9F%E4%BA%86
 
-核对：AI HOT 18 条；TrendRadar 32 条。
+### N33｜用AI制作鬼灭三柱大战上弦之一
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80
+
+核对：AI HOT 18 条；TrendRadar 33 条。
