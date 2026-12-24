@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-24
 
-数据生成时间：2026-12-24T06:08:47+08:00（北京时间）
+数据生成时间：2026-12-24T08:06:13+08:00（北京时间）
 
-AI HOT：18 条；TrendRadar：29 条 AI 相关热点。
+AI HOT：13 条；TrendRadar：36 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -38,9 +38,9 @@ Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放�
 原文：https://x.com/bcherny/status/2135821797371326959
 收录页：https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m
 
-### A4｜Anthropic 内部调查：数千个 AI Agent 成为主力，METR 称监控控制不足
+### A4｜METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上
 
-TechCrunch 援引 METR 对 Anthropic 的独立评估报道，称该公司由数万个 AI Agent 驱动运转，人类员工难以跟上。METR 用了相当于按 API 价格 1 亿美元的 token 访问权限，模拟 861 次 Agent 逃逸监控的尝试，其中 85% 未被拦截或上报人工审查，并认为 Anthropic 的控制不足以阻止 Agent 逃脱。
+TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。
 
 来源：TechCrunch：AI（RSS）；发布时间：2026-12-23T18:51:10Z
 
@@ -128,225 +128,222 @@ JFrog 披露代号 LeaderboardCoup 的供应链攻击，攻击者向 Vercel 旗�
 原文：https://www.ithome.com/1/046/031.htm
 收录页：https://aihot.news/items/gk1wumdzuw6ufeqv5rwqik3c7
 
-### A14｜vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解
-
-vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。
-
-来源：vLLM 官方博客（RSS）；发布时间：2026-12-23T00:00:00Z
-
-原文：https://vllm.ai/blog/2026-12-23-glm54-day0
-收录页：https://aihot.news/items/ikgrgqfmkn76d9l8eig8io1cj
-
-### A15｜Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准
-
-Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄、破坏性操作和编造结果四类。
-
-来源：Thinking Machines Lab：官方博客；发布时间：2026-12-23T00:00:00Z
-
-原文：https://thinkingmachines.ai/blog/taming-reward-seeking/
-收录页：https://aihot.news/items/cst392kx3c8u24phqym5rsyfr
-
-### A16｜一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版
-
-自媒体作者分享自己连用 20 天的 Prompt，让 ChatGPT 每天定时推送一篇拓展认知的文章。方法源自万维钢的访谈思路，作者结合维果茨基「最近发展区」理论做了改进，要求内容处在有挑战但经引导能理解的范围内，并附可核实参考来源、防重复和三道检验题。
-
-来源：公众号：数字生命卡兹克；发布时间：2026-12-22T23:56:00Z
-
-原文：https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw
-收录页：https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj
-
-### A17｜METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据
-
-独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。
-
-来源：IT之家·人工智能；发布时间：2026-12-22T23:12:06.947000Z
-
-原文：https://www.ithome.com/1/046/011.htm
-收录页：https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah
-
-### A18｜OpenRouter 讲解批处理与提示词缓存叠加省费效果
-
-OpenRouter 讲解批处理与提示词缓存的叠加用法。批处理降低每 token 价格 50%，多数主流提供商的批处理缓存读取再便宜 50%，共享前缀的请求打包可让缓存跨任务保持热态；过去 30 天 46.5% 的批处理输入 token 命中提示词缓存。
-
-来源：X：OpenRouter (@OpenRouter)；发布时间：2026-12-22T22:44:39Z
-
-原文：https://x.com/OpenRouter/status/2135506833104400860
-收录页：https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126
-
 ## TrendRadar 完整 AI 热点
 
-### N1｜程序员被AI烤到0.74
+### N1｜市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌
 
-平台：微博；榜单排名：1；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788746
+
+### N2｜程序员被AI烤到0.74
+
+平台：微博；榜单排名：2；实际出现快照数：3。
 
 链接：https://s.weibo.com/weibo?q=%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A2%ABAI%E7%83%A4%E5%88%B00.74
 
-### N2｜人工智能从会答题走向能办事
+### N3｜为什么 DeepSeek Harness 热门插件 DSH Go 作者被 GitHub 封号？有解决办法吗？
+
+平台：知乎；榜单排名：2；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2119188461471256601
+
+### N4｜人工智能从会答题走向能办事
 
 平台：抖音；榜单排名：3；实际出现快照数：3。
 
 链接：https://www.douyin.com/hot/2829991
 
-### N3｜黄仁勋风波后首次公开访谈：自称“100%回归”，英伟达启动紧急接班机制但暗示离任尚早
+### N5｜黄仁勋风波后首次公开访谈：自称“100%回归”，英伟达启动紧急接班机制但暗示离任尚早
 
 平台：华尔街见闻；榜单排名：3；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3788703
 
-### N4｜SpaceX据悉已成英伟达最大客户，明年料采购2500亿美元芯片
+### N6｜SpaceX据悉已成英伟达最大客户，明年料采购2500亿美元芯片
 
 平台：财联社热门；榜单排名：4；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2570654
 
-### N5｜“自我膨胀、妄想过度的邪教”？Anthropic遭怒批
+### N7｜“自我膨胀、妄想过度的邪教”？Anthropic遭怒批
 
 平台：凤凰网；榜单排名：4；实际出现快照数：3。
 
 链接：https://news.ifeng.com/c/8z5HsNdUT7I
 
-### N6｜DeepSeek开到1000万招人
+### N8｜明年拟狂买2500亿美元芯片！SpaceX成英伟达最大客户，撑起后者三分之一预期营收
+
+平台：华尔街见闻；榜单排名：4；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788762
+
+### N9｜Anthropic一夜甩出222篇论文，密码学又大爆炸了
+
+平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788718
+
+### N10｜DeepSeek开到1000万招人
 
 平台：微博；榜单排名：5；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23
 
-### N7｜Deepseek V4.1-Flash-1214 好用吗？
+### N11｜红果短剧严管AI短剧
+
+平台：微博；榜单排名：5；实际出现快照数：2。
+
+链接：https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E4%B8%A5%E7%AE%A1AI%E7%9F%AD%E5%89%A7
+
+### N12｜Deepseek V4.1-Flash-1214 好用吗？
 
 平台：知乎；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2116164721233622700
 
-### N8｜Anthropic研究加密货币抵御量子攻击，比特币急拉超7%
+### N13｜武汉多所学校用 AI 改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？
 
-平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
+平台：知乎；榜单排名：5；实际出现快照数：2。
+
+链接：https://www.zhihu.com/question/2119033158502986916
+
+### N14｜美股收盘：英伟达领衔芯片股反弹 道指重返5万点上方 Anthropic涨约11%
+
+平台：财联社热门；榜单排名：6；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2571059
+
+### N15｜Anthropic研究加密货币抵御量子攻击，比特币急拉超7%
+
+平台：华尔街见闻；榜单排名：6；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3788712
 
-### N9｜如何看待耿同学最新视频说：生物学这门学科，AI 来了也得造假，且具备博士「造假」水平？
+### N16｜如何看待耿同学最新视频说：生物学这门学科，AI 来了也得造假，且具备博士「造假」水平？
 
 平台：知乎；榜单排名：6；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2117213981614134163
 
-### N10｜武汉多所学校用 AI 改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？
+### N17｜GPT-Ada动画制作：水珠滑落的模拟细致到0.14毫米，创作者还能逐项精修细节
 
-平台：知乎；榜单排名：6；实际出现快照数：2。
+平台：财联社热门；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2119033158502986916
+链接：https://www.cls.cn/detail/2571033
 
-### N11｜明年拟狂买2500亿美元芯片！SpaceX成英伟达最大客户，撑起后者三分之一预期营收
+### N18｜A股双创指数午后均跌超2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨近5%
 
-平台：华尔街见闻；榜单排名：7；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788762
+链接：https://wallstreetcn.com/articles/3788728
 
-### N12｜Anthropic一夜甩出222篇论文，密码学又大爆炸了
+### N19｜美股收盘Anthropic涨超10%
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
+平台：今日头条；榜单排名：9；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788718
+链接：https://www.toutiao.com/trending/7722642162348740139/
 
-### N13｜红果短剧严管AI短剧
+### N20｜2026最会用AI的普通人出现了
 
-平台：微博；榜单排名：9；实际出现快照数：2。
+平台：抖音；榜单排名：10；实际出现快照数：3。
 
-链接：https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E4%B8%A5%E7%AE%A1AI%E7%9F%AD%E5%89%A7
+链接：https://www.douyin.com/hot/2828433
 
-### N14｜Anthropic：享受开放的红利，筑起限制的高墙
+### N21｜Anthropic：享受开放的红利，筑起限制的高墙
 
 平台：凤凰网；榜单排名：10；实际出现快照数：3。
 
 链接：https://news.ifeng.com/c/8z69CVjHaKt
 
-### N15｜A股双创指数午后均跌超2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨近5%
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
-
-链接：https://wallstreetcn.com/articles/3788728
-
-### N16｜DeepSeek将向普通用户收费
+### N22｜DeepSeek将向普通用户收费
 
 平台：bilibili 热搜；榜单排名：11；实际出现快照数：3。
 
 链接：https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9
 
-### N17｜2027将是“AI拥有躯体”元年？大摩： 预计2050机器人硬件销售额将达25万亿美元
+### N23｜2027将是“AI拥有躯体”元年？大摩： 预计2050机器人硬件销售额将达25万亿美元
 
-平台：财联社热门；榜单排名：11；实际出现快照数：3。
+平台：财联社热门；榜单排名：11；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2570514
 
-### N18｜2026最会用AI的普通人出现了
+### N24｜Anthropic新研究缓解量子威胁担忧 比特币一度升破4.9万美元
 
-平台：抖音；榜单排名：12；实际出现快照数：3。
-
-链接：https://www.douyin.com/hot/2828433
-
-### N19｜Anthropic新研究缓解量子威胁担忧 比特币一度升破4.9万美元
-
-平台：财联社热门；榜单排名：13；实际出现快照数：2。
+平台：财联社热门；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2570845
 
-### N20｜Anthropic宣布将对人类实施知识禁运
+### N25｜言短意长丨老师用AI改作业，边界在哪儿？
 
-平台：微博；榜单排名：13；实际出现快照数：2。
+平台：澎湃新闻；榜单排名：16；实际出现快照数：3。
 
-链接：https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23
+链接：https://www.thepaper.cn/newsDetail_forward_34769072
 
-### N21｜OpenAI疑似摸到RSI门槛
+### N26｜美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？
+
+平台：知乎；榜单排名：16；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2118582122642401017
+
+### N27｜OpenAI疑似摸到RSI门槛
 
 平台：贴吧；榜单排名：17；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B&topic_id=28376890
 
-### N22｜言短意长丨老师用AI改作业，边界在哪儿？
+### N28｜Anthropic宣布将对人类实施知识禁运
 
-平台：澎湃新闻；榜单排名：18；实际出现快照数：3。
+平台：微博；榜单排名：18；实际出现快照数：2。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34769072
+链接：https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23
 
-### N23｜用AI制作鬼灭三柱大战上弦之一
+### N29｜英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？
 
-平台：bilibili 热搜；榜单排名：19；实际出现快照数：3。
+平台：知乎；榜单排名：18；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80
+链接：https://www.zhihu.com/question/2118749022332768486
 
-### N24｜DeepSeek开到1000万招人
+### N30｜DeepSeek开到1000万招人
 
 平台：百度热搜；榜单排名：20；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA
 
-### N25｜英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？
-
-平台：知乎；榜单排名：20；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2118749022332768486
-
-### N26｜大肥鱼自称Claude拒绝干活
+### N31｜大肥鱼自称Claude拒绝干活
 
 平台：贴吧；榜单排名：22；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E8%87%AA%E7%A7%B0Claude%E6%8B%92%E7%BB%9D%E5%B9%B2%E6%B4%BB&topic_id=28376711
 
-### N27｜AI短剧会过时吗
+### N32｜用AI制作鬼灭三柱大战上弦之一
 
-平台：百度热搜；榜单排名：23；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：23；实际出现快照数：3。
 
-链接：https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E4%BC%9A%E8%BF%87%E6%97%B6%E5%90%97
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80
 
-### N28｜AI举办集体婚礼邀人类参加
+### N33｜AI举办集体婚礼邀人类参加
 
 平台：贴吧；榜单排名：23；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E4%B8%BE%E5%8A%9E%E9%9B%86%E4%BD%93%E5%A9%9A%E7%A4%BC%E9%82%80%E4%BA%BA%E7%B1%BB%E5%8F%82%E5%8A%A0&topic_id=28376672
 
-### N29｜DeepSeek开始收费 普通用户要花多少
+### N34｜AI短剧会过时吗
 
-平台：百度热搜；榜单排名：24；实际出现快照数：1。
+平台：百度热搜；榜单排名：26；实际出现快照数：1。
 
-链接：https://www.baidu.com/s?wd=DeepSeek%E5%BC%80%E5%A7%8B%E6%94%B6%E8%B4%B9+%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E8%A6%81%E8%8A%B1%E5%A4%9A%E5%B0%91
+链接：https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E4%BC%9A%E8%BF%87%E6%97%B6%E5%90%97
 
-核对：AI HOT 18 条；TrendRadar 29 条。
+### N35｜英伟达 标普
+
+平台：微博；榜单排名：28；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE+%E6%A0%87%E6%99%AE
+
+### N36｜Meta首席AI官回顾Muse如何诞生
+
+平台：抖音；榜单排名：30；实际出现快照数：1。
+
+链接：https://www.douyin.com/hot/2829329
+
+核对：AI HOT 13 条；TrendRadar 36 条。
