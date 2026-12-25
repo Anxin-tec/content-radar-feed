@@ -1,8 +1,8 @@
-# AI 日报｜2026-12-25
+# AI 日报｜2026-12-26
 
-数据生成时间：2026-12-25T08:01:55+08:00（北京时间）
+数据生成时间：2026-12-26T06:10:37+08:00（北京时间）
 
-AI HOT：7 条；TrendRadar：34 条 AI 相关热点。
+AI HOT：1 条；TrendRadar：25 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -11,273 +11,165 @@ AI HOT：7 条；TrendRadar：34 条 AI 相关热点。
 
 ## AI HOT 完整资讯
 
-### A1｜TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件
+### A1｜Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型
 
-OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。
+月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。
 
-来源：TechCrunch：AI（RSS）；发布时间：2026-12-24T22:32:42Z
+来源：X：OpenRouter (@OpenRouter)；发布时间：2026-12-25T14:49:17Z
 
-原文：https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
-收录页：https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza
-
-### A2｜Claude Code 演示 /batch 命令并行处理大型代码任务
-
-Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。
-
-来源：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；发布时间：2026-12-24T19:00:00Z
-
-原文：https://x.com/adocomplete/status/2136175075129012321
-收录页：https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2
-
-### A3｜JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件
-
-JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。
-
-来源：IT之家·人工智能；发布时间：2026-12-24T10:44:11.197000Z
-
-原文：https://www.ithome.com/1/047/138.htm
-收录页：https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok
-
-### A4｜Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布
-
-Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。
-
-来源：Pydantic AI 官方文章；发布时间：2026-12-24T09:00:00Z
-
-原文：https://pydantic.dev/articles/ai-agent-quality-gates
-收录页：https://aihot.news/items/akjungtn94pzj8ltgnab0aroe
-
-### A5｜OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练
-
-Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。
-
-来源：Latent Space（RSS）；发布时间：2026-12-24T08:09:05Z
-
-原文：https://latent.space/p/ainews-agent-oversight/
-收录页：https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp
-
-### A6｜可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单
-
-可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。
-
-来源：X：可灵 Kling AI (@Kling_ai)；发布时间：2026-12-24T02:39:18Z
-
-原文：https://x.com/Kling_ai/status/2135928273834295543
-收录页：https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0
-
-### A7｜OpenAI 改进 ChatGPT 和 Codex 的声音生成能力
-
-OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。
-
-来源：X：OpenAI Developers (@OpenAIDevs)；发布时间：2026-12-24T00:21:15Z
-
-原文：https://x.com/OpenAIDevs/status/2135893530501685493
-收录页：https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4
+原文：https://x.com/OpenRouter/status/2136474367517507698
+收录页：https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜AI集体结婚的真相是什么
+### N1｜无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨
 
-平台：bilibili 热搜；榜单排名：1；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E9%9B%86%E4%BD%93%E7%BB%93%E5%A9%9A%E7%9A%84%E7%9C%9F%E7%9B%B8%E6%98%AF%E4%BB%80%E4%B9%88
-
-### N2｜Anthropic全球搜罗纸质书，采购伙伴从东亚购入超850吨
-
-平台：财联社热门；榜单排名：1；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2572036
-
-### N3｜Anthropic驻场审计爆出惊人内幕：5万支AI小队在内部“暗网”密聊，861次逃逸测试0人察觉，“瞒报”人类，擅删数据！
-
-平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3788800
-
-### N4｜硅谷AI的浪漫竟是中式的！17个智能体办婚礼，5小时造出仙侠世界
-
-平台：财联社热门；榜单排名：2；实际出现快照数：3。
-
-链接：https://www.cls.cn/detail/2572082
-
-### N5｜市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌
-
-平台：华尔街见闻；榜单排名：2；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788746
-
-### N6｜实测7款国产大模型写年终总结，AI能读懂你的工作吗
-
-平台：澎湃新闻；榜单排名：3；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34592399
-
-### N7｜无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨
-
-平台：华尔街见闻；榜单排名：3；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：2；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788839
 
-### N8｜曝字节跳动前 AI 负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？
+### N2｜Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害？
 
-平台：知乎；榜单排名：3；实际出现快照数：2。
+平台：知乎；榜单排名：3；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2119545259558564985
+链接：https://www.zhihu.com/question/2119802131851101542
 
-### N9｜美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高
+### N3｜从30%到87%：华尔街对明年AI资本支出增速难以达成共识
 
-平台：财联社热门；榜单排名：4；实际出现快照数：2。
+平台：财联社热门；榜单排名：4；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2572282
+链接：https://www.cls.cn/detail/2572950
 
-### N10｜AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....
+### N4｜马斯克：明年AI将几乎全方面超越人类
 
-平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
+平台：百度热搜；榜单排名：6；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788836
+链接：https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB
 
-### N11｜AI巨头全球扫书！Anthropic从亚洲采购超850吨，韩国出版社接连收到“神秘大单”
+### N5｜马斯克落子机器人上游设备：特斯拉获批收购德国机床厂商 后者系业界“隐型冠军”
 
-平台：华尔街见闻；榜单排名：6；实际出现快照数：2。
+平台：财联社热门；榜单排名：6；实际出现快照数：3。
 
-链接：https://wallstreetcn.com/articles/3788846
+链接：https://www.cls.cn/detail/2572964
 
-### N12｜xqc直播用AI盗独游demo被挂
+### N6｜比尔·盖茨：20年内人类不再需要工作，中国AI科学家数量遥遥领先
 
-平台：贴吧；榜单排名：8；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：3。
 
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=xqc%E7%9B%B4%E6%92%AD%E7%94%A8AI%E7%9B%97%E7%8B%AC%E6%B8%B8demo%E8%A2%AB%E6%8C%82&topic_id=28377086
+链接：https://wallstreetcn.com/articles/3788921
 
-### N13｜机器人板块上演独角戏，ETF包场涨幅榜，年末行情如何看？
+### N7｜第一批严重依赖AI者已经出现了
 
-平台：财联社热门；榜单排名：9；实际出现快照数：3。
+平台：微博；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2572137
+链接：https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%89%B9%E4%B8%A5%E9%87%8D%E4%BE%9D%E8%B5%96AI%E8%80%85%E5%B7%B2%E7%BB%8F%E5%87%BA%E7%8E%B0%E4%BA%86
 
-### N14｜单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？
+### N8｜马斯克称2027年AI超越人类
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：微博；榜单排名：9；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3788844
+链接：https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B02027%E5%B9%B4AI%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB
 
-### N15｜如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？
+### N9｜10项高难题目测各AI模型能力
 
-平台：知乎；榜单排名：9；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：10；实际出现快照数：2。
 
-链接：https://www.zhihu.com/question/2119460478824996971
+链接：https://search.bilibili.com/all?keyword=10%E9%A1%B9%E9%AB%98%E9%9A%BE%E9%A2%98%E7%9B%AE%E6%B5%8B%E5%90%84AI%E6%A8%A1%E5%9E%8B%E8%83%BD%E5%8A%9B
 
-### N16｜【每日收评】三大指数震荡收红，两市成交额萎缩至1.2万亿，机器人产业链全线爆发
+### N10｜一图看懂｜12月全球网攻地图：从樟宜机场到马里兰州，AI正改写网络攻防格局
 
 平台：财联社热门；榜单排名：10；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2571859
+链接：https://www.cls.cn/detail/2573010
 
-### N17｜让AI给你写一封信
+### N11｜“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声
 
-平台：抖音；榜单排名：10；实际出现快照数：3。
+平台：华尔街见闻；榜单排名：10；实际出现快照数：3。
 
-链接：https://www.douyin.com/hot/2832226
+链接：https://wallstreetcn.com/articles/3788872
 
-### N18｜当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？
+### N12｜前大厂CEO谈员工用AI写年终总结
 
-平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
+平台：微博；榜单排名：10；实际出现快照数：1。
 
-链接：https://wallstreetcn.com/articles/3788816
+链接：https://s.weibo.com/weibo?q=%23%E5%89%8D%E5%A4%A7%E5%8E%82CEO%E8%B0%88%E5%91%98%E5%B7%A5%E7%94%A8AI%E5%86%99%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%23
 
-### N19｜网民用AI编造“大厂裁员内幕”
+### N13｜休憩的不平等：AI短剧，还是纯过日子？
 
-平台：百度热搜；榜单排名：11；实际出现快照数：3。
+平台：澎湃新闻；榜单排名：11；实际出现快照数：3。
 
-链接：https://www.baidu.com/s?wd=%E7%BD%91%E6%B0%91%E7%94%A8AI%E7%BC%96%E9%80%A0%E2%80%9C%E5%A4%A7%E5%8E%82%E8%A3%81%E5%91%98%E5%86%85%E5%B9%95%E2%80%9D
+链接：https://www.thepaper.cn/newsDetail_forward_34695129
 
-### N20｜用AI制作咒术回战真结局
+### N14｜散户大举抄底英伟达，Robinhood首席投资官更看好美光
 
-平台：bilibili 热搜；榜单排名：12；实际出现快照数：3。
+平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98%E7%9C%9F%E7%BB%93%E5%B1%80
+链接：https://www.cls.cn/detail/2573326
 
-### N21｜博主：A股地量之后先看半导体和算力
+### N15｜当“大空头”开始囤酒：一门做空美元、对冲AI的另类生意
 
-平台：今日头条；榜单排名：12；实际出现快照数：1。
+平台：财联社热门；榜单排名：13；实际出现快照数：2。
 
-链接：https://www.toutiao.com/trending/7722876625695542810/
+链接：https://www.cls.cn/detail/2573332
 
-### N22｜美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？
+### N16｜AI进化快到追不上了
 
-平台：知乎；榜单排名：16；实际出现快照数：1。
+平台：贴吧；榜单排名：13；实际出现快照数：3。
 
-链接：https://www.zhihu.com/question/2118582122642401017
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E8%BF%9B%E5%8C%96%E5%BF%AB%E5%88%B0%E8%BF%BD%E4%B8%8D%E4%B8%8A%E4%BA%86&topic_id=28377222
 
-### N23｜AI一天 人间一年
+### N17｜马上评｜写简历、面试都是AI，职场“人”的价值在哪？
 
-平台：微博；榜单排名：17；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：14；实际出现快照数：3。
 
-链接：https://s.weibo.com/weibo?q=AI%E4%B8%80%E5%A4%A9+%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4
+链接：https://www.thepaper.cn/newsDetail_forward_34784260
 
-### N24｜AI“明星恋人” 玩梗还是越界
+### N18｜散户大举抄底英伟达
 
-平台：百度热搜；榜单排名：18；实际出现快照数：1。
+平台：百度热搜；榜单排名：16；实际出现快照数：3。
 
-链接：https://www.baidu.com/s?wd=AI%E2%80%9C%E6%98%8E%E6%98%9F%E6%81%8B%E4%BA%BA%E2%80%9D+%E7%8E%A9%E6%A2%97%E8%BF%98%E6%98%AF%E8%B6%8A%E7%95%8C
+链接：https://www.baidu.com/s?wd=%E6%95%A3%E6%88%B7%E5%A4%A7%E4%B8%BE%E6%8A%84%E5%BA%95%E8%8B%B1%E4%BC%9F%E8%BE%BE
 
-### N25｜Anthropic收书850吨扫描后全销毁
+### N19｜柯洁发文谈AI时代的思考：围棋比赛未因AI的出现而变得更加精彩
 
-平台：百度热搜；榜单排名：19；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：16；实际出现快照数：3。
 
-链接：https://www.baidu.com/s?wd=Anthropic%E6%94%B6%E4%B9%A6850%E5%90%A8%E6%89%AB%E6%8F%8F%E5%90%8E%E5%85%A8%E9%94%80%E6%AF%81
+链接：https://www.thepaper.cn/newsDetail_forward_34783972
 
-### N26｜新一代碳基大模型正式发布
+### N20｜Google重置Gemini配额
 
-平台：bilibili 热搜；榜单排名：20；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：18；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E6%96%B0%E4%B8%80%E4%BB%A3%E7%A2%B3%E5%9F%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83
+链接：https://search.bilibili.com/all?keyword=Google%E9%87%8D%E7%BD%AEGemini%E9%85%8D%E9%A2%9D
 
-### N27｜用AI改编赛博朋克2077
+### N21｜xqc直播用AI盗独游demo被挂
 
-平台：bilibili 热搜；榜单排名：23；实际出现快照数：2。
+平台：贴吧；榜单排名：19；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%94%B9%E7%BC%96%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B2077
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=xqc%E7%9B%B4%E6%92%AD%E7%94%A8AI%E7%9B%97%E7%8B%AC%E6%B8%B8demo%E8%A2%AB%E6%8C%82&topic_id=28377086
 
-### N28｜算力围城国产芯片突围战
+### N22｜国产大模型年终报告
 
-平台：贴吧；榜单排名：23；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A
+
+### N23｜国模如何突破算力封锁
+
+平台：bilibili 热搜；榜单排名：28；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E5%9B%BD%E6%A8%A1%E5%A6%82%E4%BD%95%E7%AA%81%E7%A0%B4%E7%AE%97%E5%8A%9B%E5%B0%81%E9%94%81
+
+### N24｜算力围城国产芯片突围战
+
+平台：贴吧；榜单排名：28；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%AE%97%E5%8A%9B%E5%9B%B4%E5%9F%8E%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E7%AA%81%E5%9B%B4%E6%88%98&topic_id=28377046
 
-### N29｜400台人形机器人通宵练洗碗
+### N25｜用AI制作咒术回战真结局
 
-平台：百度热搜；榜单排名：24；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：29；实际出现快照数：2。
 
-链接：https://www.baidu.com/s?wd=400%E5%8F%B0%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E5%AE%B5%E7%BB%83%E6%B4%97%E7%A2%97
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98%E7%9C%9F%E7%BB%93%E5%B1%80
 
-### N30｜求职者和招聘企业在用AI魔法对轰
-
-平台：百度热搜；榜单排名：24；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E6%B1%82%E8%81%8C%E8%80%85%E5%92%8C%E6%8B%9B%E8%81%98%E4%BC%81%E4%B8%9A%E5%9C%A8%E7%94%A8AI%E9%AD%94%E6%B3%95%E5%AF%B9%E8%BD%B0
-
-### N31｜AI短剧和公益的适配度
-
-平台：抖音；榜单排名：24；实际出现快照数：1。
-
-链接：https://www.douyin.com/hot/2831225
-
-### N32｜人形机器人板块更大行情要启动了吗
-
-平台：今日头条；榜单排名：27；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7722743807491146250/
-
-### N33｜Meta首席AI官回顾Muse如何诞生
-
-平台：抖音；榜单排名：28；实际出现快照数：1。
-
-链接：https://www.douyin.com/hot/2829329
-
-### N34｜网友吐槽AI恋综：八个人两张脸
-
-平台：百度热搜；榜单排名：29；实际出现快照数：2。
-
-链接：https://www.baidu.com/s?wd=%E7%BD%91%E5%8F%8B%E5%90%90%E6%A7%BDAI%E6%81%8B%E7%BB%BC%EF%BC%9A%E5%85%AB%E4%B8%AA%E4%BA%BA%E4%B8%A4%E5%BC%A0%E8%84%B8
-
-核对：AI HOT 7 条；TrendRadar 34 条。
+核对：AI HOT 1 条；TrendRadar 25 条。
