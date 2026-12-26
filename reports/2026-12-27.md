@@ -1,13 +1,11 @@
 # AI 日报｜2026-12-27
 
-数据生成时间：2026-12-27T05:04:58+08:00（北京时间）
+数据生成时间：2026-12-27T06:59:59+08:00（北京时间）
 
 AI HOT：2 条；TrendRadar：33 条 AI 相关热点。
-实际采集快照：2 个；平台：11 个。
+实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
-
-采集说明：历史时段未齐或曾有部分平台采集失败；当前来源可用性见下方状态。后续完整采集恢复可用性，仍保留历史不完整记录。单次采集不能据此判断热度升降。
 
 来源状态：AI HOT=live；TrendRadar=live。
 
@@ -33,65 +31,65 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜怎样看待《人类简史》作者预言 AI 两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？
+### N1｜多家中国公司出手抵制Anthropic
 
-平台：知乎；榜单排名：1；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2119983621339665916
-
-### N2｜多家中国公司出手抵制Anthropic
-
-平台：百度热搜；榜单排名：2；实际出现快照数：2。
+平台：百度热搜；榜单排名：2；实际出现快照数：3。
 
 链接：https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic
 
-### N3｜如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？
+### N2｜中国AI公司拒绝向Anthropic授权
 
-平台：知乎；榜单排名：2；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2119826990555517875
-
-### N4｜全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股
-
-平台：华尔街见闻；榜单排名：3；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788913
-
-### N5｜AI行情换档再出发，《科创板日报》评选2026十大科技热词
-
-平台：财联社热门；榜单排名：4；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2572808
-
-### N6｜Anthropic禁止AI杀害人类
-
-平台：贴吧；榜单排名：4；实际出现快照数：1。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB&topic_id=28384319
-
-### N7｜中国AI公司拒绝向Anthropic授权
-
-平台：今日头条；榜单排名：4；实际出现快照数：2。
+平台：今日头条；榜单排名：2；实际出现快照数：3。
 
 链接：https://www.toutiao.com/trending/7723045829933727782/
 
-### N8｜AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！
+### N3｜如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？
 
-平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
+平台：知乎；榜单排名：2；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2119826990555517875
+
+### N4｜AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！
+
+平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788972
 
-### N9｜网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄
+### N5｜怎样看待《人类简史》作者预言 AI 两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？
 
-平台：财联社热门；榜单排名：6；实际出现快照数：2。
+平台：知乎；榜单排名：3；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2573389
+链接：https://www.zhihu.com/question/2119983621339665916
 
-### N10｜AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类
+### N6｜AI行情换档再出发，《科创板日报》评选2026十大科技热词
 
-平台：财联社热门；榜单排名：7；实际出现快照数：2。
+平台：财联社热门；榜单排名：4；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2572808
+
+### N7｜Anthropic禁止AI杀害人类
+
+平台：贴吧；榜单排名：4；实际出现快照数：2。
+
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB&topic_id=28384319
+
+### N8｜全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股
+
+平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3788913
+
+### N9｜AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类
+
+平台：财联社热门；榜单排名：6；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2573406
+
+### N10｜网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄
+
+平台：财联社热门；榜单排名：7；实际出现快照数：3。
+
+链接：https://www.cls.cn/detail/2573389
 
 ### N11｜每次都想对 DeepSeek 说谢谢是什么毛病？
 
@@ -101,31 +99,31 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 ### N12｜载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788966
 
 ### N13｜怎样看待原点星辉发布开源新引擎，引入 MITNC 协议，成中国首家拒绝向 Anthropic 授权的 AI 公司？
 
-平台：知乎；榜单排名：8；实际出现快照数：1。
+平台：知乎；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2120161975770675166
 
 ### N14｜年薪近460万元！AI安全机构开启抢人大战
 
-平台：财联社热门；榜单排名：9；实际出现快照数：1。
+平台：财联社热门；榜单排名：9；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2573542
 
 ### N15｜AI办婚礼竟是中式仙侠风
 
-平台：贴吧；榜单排名：9；实际出现快照数：2。
+平台：贴吧；榜单排名：9；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%AB%9F%E6%98%AF%E4%B8%AD%E5%BC%8F%E4%BB%99%E4%BE%A0%E9%A3%8E&topic_id=28384254
 
 ### N16｜SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成
 
-平台：财联社热门；榜单排名：10；实际出现快照数：2。
+平台：财联社热门；榜单排名：10；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2573358
 
@@ -137,33 +135,33 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 ### N18｜Anthropic购书850吨扫描后销毁
 
-平台：贴吧；榜单排名：11；实际出现快照数：2。
+平台：贴吧；榜单排名：11；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E8%B4%AD%E4%B9%A6850%E5%90%A8%E6%89%AB%E6%8F%8F%E5%90%8E%E9%94%80%E6%AF%81&topic_id=28384210
 
 ### N19｜Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了
 
-平台：财联社热门；榜单排名：12；实际出现快照数：1。
+平台：财联社热门；榜单排名：12；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2573512
 
-### N20｜多家银企直联账户遭AI攻击
+### N20｜AI狂飙引发离职潮！OpenAI等三巨头至少16人出走
 
-平台：微博；榜单排名：12；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23
-
-### N21｜AI狂飙引发离职潮！OpenAI等三巨头至少16人出走
-
-平台：财联社热门；榜单排名：13；实际出现快照数：2。
+平台：财联社热门；榜单排名：13；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2573493
 
-### N22｜柯洁发长文谈AI焦虑
+### N21｜柯洁发长文谈AI焦虑
 
-平台：贴吧；榜单排名：13；实际出现快照数：2。
+平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E6%9F%AF%E6%B4%81%E5%8F%91%E9%95%BF%E6%96%87%E8%B0%88AI%E7%84%A6%E8%99%91&topic_id=28384225
+
+### N22｜多家银企直联账户遭AI攻击
+
+平台：微博；榜单排名：13；实际出现快照数：2。
+
+链接：https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23
 
 ### N23｜美国一AI公司囤了850吨实体书
 
@@ -173,7 +171,7 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 ### N24｜AI让听障舞者看见了音乐
 
-平台：抖音；榜单排名：17；实际出现快照数：1。
+平台：抖音；榜单排名：19；实际出现快照数：2。
 
 链接：https://www.douyin.com/hot/2836828
 
@@ -185,7 +183,7 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 ### N26｜“焚书”训AI美国公司遭抵制
 
-平台：今日头条；榜单排名：20；实际出现快照数：2。
+平台：今日头条；榜单排名：20；实际出现快照数：3。
 
 链接：https://www.toutiao.com/trending/7722720017770430474/
 
@@ -203,15 +201,15 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 ### N29｜AI进化快到追不上了
 
-平台：贴吧；榜单排名：23；实际出现快照数：2。
+平台：贴吧；榜单排名：23；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E8%BF%9B%E5%8C%96%E5%BF%AB%E5%88%B0%E8%BF%BD%E4%B8%8D%E4%B8%8A%E4%BA%86&topic_id=28377222
 
-### N30｜中国公司为何接连出手反制Anthropic
+### N30｜AI公司满世界抢购二手书
 
-平台：今日头条；榜单排名：25；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：3。
 
-链接：https://www.toutiao.com/trending/7723590221555568138/
+链接：https://search.bilibili.com/all?keyword=AI%E5%85%AC%E5%8F%B8%E6%BB%A1%E4%B8%96%E7%95%8C%E6%8A%A2%E8%B4%AD%E4%BA%8C%E6%89%8B%E4%B9%A6
 
 ### N31｜Anthropic限制大模型使用惹众怒
 
@@ -219,16 +217,16 @@ Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技
 
 链接：https://www.toutiao.com/trending/7723544077753303578/
 
-### N32｜AI公司满世界抢购二手书
-
-平台：bilibili 热搜；榜单排名：30；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=AI%E5%85%AC%E5%8F%B8%E6%BB%A1%E4%B8%96%E7%95%8C%E6%8A%A2%E8%B4%AD%E4%BA%8C%E6%89%8B%E4%B9%A6
-
-### N33｜OpenAI与Anthropic撕掉普惠面具
+### N32｜OpenAI与Anthropic撕掉普惠面具
 
 平台：今日头条；榜单排名：30；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7723603712395972150/
+
+### N33｜中国公司为何接连出手反制Anthropic
+
+平台：今日头条；榜单排名：30；实际出现快照数：3。
+
+链接：https://www.toutiao.com/trending/7723590221555568138/
 
 核对：AI HOT 2 条；TrendRadar 33 条。
