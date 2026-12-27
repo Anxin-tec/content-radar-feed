@@ -1,13 +1,11 @@
 # AI 日报｜2026-12-28
 
-数据生成时间：2026-12-28T04:59:49+08:00（北京时间）
+数据生成时间：2026-12-28T07:12:28+08:00（北京时间）
 
 AI HOT：4 条；TrendRadar：27 条 AI 相关热点。
-实际采集快照：2 个；平台：11 个。
+实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
-
-采集说明：历史时段未齐或曾有部分平台采集失败；当前来源可用性见下方状态。后续完整采集恢复可用性，仍保留历史不完整记录。单次采集不能据此判断热度升降。
 
 来源状态：AI HOT=live；TrendRadar=live。
 
@@ -53,45 +51,45 @@ Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude �
 
 ### N1｜首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”
 
-平台：华尔街见闻；榜单排名：1；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788979
 
-### N2｜AI自创数学理论击破强BSD猜想
+### N2｜我国AI词元调用量半年再翻倍
 
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=AI%E8%87%AA%E5%88%9B%E6%95%B0%E5%AD%A6%E7%90%86%E8%AE%BA%E5%87%BB%E7%A0%B4%E5%BC%BABSD%E7%8C%9C%E6%83%B3
-
-### N3｜我国AI词元调用量半年再翻倍
-
-平台：抖音；榜单排名：3；实际出现快照数：2。
+平台：抖音；榜单排名：3；实际出现快照数：3。
 
 链接：https://www.douyin.com/hot/2839149
 
-### N4｜AI行情换档再出发，《科创板日报》评选2026十大科技热词
+### N3｜AI行情换档再出发，《科创板日报》评选2026十大科技热词
 
-平台：财联社热门；榜单排名：5；实际出现快照数：2。
+平台：财联社热门；榜单排名：5；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2572808
 
-### N5｜摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？
+### N4｜摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？
 
-平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：5；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3788988
 
-### N6｜环球时报：应该有更多公司站出来抵制Anthropic
+### N5｜环球时报：应该有更多公司站出来抵制Anthropic
 
-平台：凤凰网；榜单排名：6；实际出现快照数：2。
+平台：凤凰网；榜单排名：6；实际出现快照数：3。
 
 链接：https://news.ifeng.com/c/8zCLrtDhbLA
 
-### N7｜维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断
+### N6｜DeepSeek Harness 0.4.0 首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？
 
-平台：澎湃新闻；榜单排名：6；实际出现快照数：2。
+平台：知乎；榜单排名：6；实际出现快照数：3。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34795804
+链接：https://www.zhihu.com/question/2120502745593671812
+
+### N7｜AI自创数学理论击破强BSD猜想
+
+平台：bilibili 热搜；榜单排名：7；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=AI%E8%87%AA%E5%88%9B%E6%95%B0%E5%AD%A6%E7%90%86%E8%AE%BA%E5%87%BB%E7%A0%B4%E5%BC%BABSD%E7%8C%9C%E6%83%B3
 
 ### N8｜Anthropic被批借AI掠夺全球知识
 
@@ -99,47 +97,47 @@ Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude �
 
 链接：https://search.bilibili.com/all?keyword=Anthropic%E8%A2%AB%E6%89%B9%E5%80%9FAI%E6%8E%A0%E5%A4%BA%E5%85%A8%E7%90%83%E7%9F%A5%E8%AF%86
 
-### N9｜科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude
+### N9｜来自AI的年终大事盘点
 
-平台：凤凰网；榜单排名：7；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：7；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E6%9D%A5%E8%87%AAAI%E7%9A%84%E5%B9%B4%E7%BB%88%E5%A4%A7%E4%BA%8B%E7%9B%98%E7%82%B9
+
+### N10｜科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude
+
+平台：凤凰网；榜单排名：7；实际出现快照数：3。
 
 链接：https://news.ifeng.com/c/8zCGgOLlfIL
 
-### N10｜Anthropic禁止AI杀害人类
+### N11｜Anthropic禁止AI杀害人类
 
-平台：贴吧；榜单排名：7；实际出现快照数：2。
+平台：贴吧；榜单排名：7；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB&topic_id=28384319
 
-### N11｜AI能学会自主造芯吗
+### N12｜AI能学会自主造芯吗
 
 平台：bilibili 热搜；榜单排名：9；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%AD%A6%E4%BC%9A%E8%87%AA%E4%B8%BB%E9%80%A0%E8%8A%AF%E5%90%97
 
-### N12｜年薪近460万元！AI安全机构开启抢人大战
+### N13｜年薪近460万元！AI安全机构开启抢人大战
 
-平台：财联社热门；榜单排名：9；实际出现快照数：2。
+平台：财联社热门；榜单排名：9；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2573542
 
-### N13｜网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？
+### N14｜维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断
 
-平台：知乎；榜单排名：9；实际出现快照数：2。
+平台：澎湃新闻；榜单排名：10；实际出现快照数：3。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34795804
+
+### N15｜网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？
+
+平台：知乎；榜单排名：10；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2119562842533795017
-
-### N14｜DeepSeek Harness 0.4.0 首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？
-
-平台：知乎；榜单排名：10；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2120502745593671812
-
-### N15｜盘点2026年十大AI短剧
-
-平台：bilibili 热搜；榜单排名：11；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%8D%81%E5%A4%A7AI%E7%9F%AD%E5%89%A7
 
 ### N16｜如何看待 OpenAI 连发 8 篇数学手稿，声称通过新的上同调理论证明完整 BSD 猜想？
 
@@ -149,61 +147,61 @@ Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude �
 
 ### N17｜AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类
 
-平台：财联社热门；榜单排名：12；实际出现快照数：2。
+平台：财联社热门；榜单排名：12；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2573406
 
-### N18｜中式志怪AI短片红线
+### N18｜网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄
 
-平台：bilibili 热搜；榜单排名：13；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%BC%8F%E5%BF%97%E6%80%AAAI%E7%9F%AD%E7%89%87%E7%BA%A2%E7%BA%BF
-
-### N19｜网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄
-
-平台：财联社热门；榜单排名：13；实际出现快照数：2。
+平台：财联社热门；榜单排名：13；实际出现快照数：3。
 
 链接：https://www.cls.cn/detail/2573389
 
-### N20｜AI办婚礼竟是中式仙侠风
+### N19｜AI办婚礼竟是中式仙侠风
 
-平台：贴吧；榜单排名：13；实际出现快照数：2。
+平台：贴吧；榜单排名：13；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%AB%9F%E6%98%AF%E4%B8%AD%E5%BC%8F%E4%BB%99%E4%BE%A0%E9%A3%8E&topic_id=28384254
 
-### N21｜Anthropic购书850吨扫描后销毁
+### N20｜Anthropic购书850吨扫描后销毁
 
-平台：贴吧；榜单排名：15；实际出现快照数：2。
+平台：贴吧；榜单排名：15；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E8%B4%AD%E4%B9%A6850%E5%90%A8%E6%89%AB%E6%8F%8F%E5%90%8E%E9%94%80%E6%AF%81&topic_id=28384210
 
-### N22｜柯洁发长文谈AI焦虑
+### N21｜柯洁发长文谈AI焦虑
 
-平台：贴吧；榜单排名：17；实际出现快照数：2。
+平台：贴吧；榜单排名：17；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E6%9F%AF%E6%B4%81%E5%8F%91%E9%95%BF%E6%96%87%E8%B0%88AI%E7%84%A6%E8%99%91&topic_id=28384225
 
-### N23｜2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？
+### N22｜2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？
 
 平台：澎湃新闻；榜单排名：18；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34730185
 
-### N24｜来自AI的年终大事盘点
+### N23｜有了AI后最大的受益人出现了
 
-平台：bilibili 热搜；榜单排名：19；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E6%9D%A5%E8%87%AAAI%E7%9A%84%E5%B9%B4%E7%BB%88%E5%A4%A7%E4%BA%8B%E7%9B%98%E7%82%B9
-
-### N25｜有了AI后最大的受益人出现了
-
-平台：微博；榜单排名：19；实际出现快照数：1。
+平台：微博；榜单排名：19；实际出现快照数：2。
 
 链接：https://s.weibo.com/weibo?q=%E6%9C%89%E4%BA%86AI%E5%90%8E%E6%9C%80%E5%A4%A7%E7%9A%84%E5%8F%97%E7%9B%8A%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86
 
+### N24｜盘点2026年十大AI短剧
+
+平台：bilibili 热搜；榜单排名：22；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%8D%81%E5%A4%A7AI%E7%9F%AD%E5%89%A7
+
+### N25｜中式志怪AI短片红线
+
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%BC%8F%E5%BF%97%E6%80%AAAI%E7%9F%AD%E7%89%87%E7%BA%A2%E7%BA%BF
+
 ### N26｜聊天内容打码被AI轻松还原 民警提醒
 
-平台：百度热搜；榜单排名：30；实际出现快照数：1。
+平台：百度热搜；榜单排名：30；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=%E8%81%8A%E5%A4%A9%E5%86%85%E5%AE%B9%E6%89%93%E7%A0%81%E8%A2%ABAI%E8%BD%BB%E6%9D%BE%E8%BF%98%E5%8E%9F+%E6%B0%91%E8%AD%A6%E6%8F%90%E9%86%92
 
