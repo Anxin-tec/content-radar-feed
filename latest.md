@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-29
 
-数据生成时间：2026-12-29T12:24:45+08:00（北京时间）
+数据生成时间：2026-12-29T12:38:08+08:00（北京时间）
 
-AI HOT：8 条；TrendRadar：39 条 AI 相关热点。
+AI HOT：8 条；TrendRadar：38 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -91,29 +91,29 @@ Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一�
 
 链接：https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI
 
-### N2｜OpenAI Codex额度重置
-
-平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=OpenAI+Codex%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE
-
-### N3｜万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标
+### N2｜万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标
 
 平台：财联社热门；榜单排名：3；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2574638
 
-### N4｜防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻
+### N3｜防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻
 
 平台：财联社热门；榜单排名：4；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2575082
 
-### N5｜DeepSeek研究员：明年AI将强到无法想象
+### N4｜DeepSeek研究员：明年AI将强到无法想象
 
 平台：今日头条；榜单排名：5；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7724325123490057770/
+
+### N5｜人民日报评李乃文批一些演员不如AI
+
+平台：今日头条；榜单排名：5；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7723626194390368319/
 
 ### N6｜AI越狱意味着AI已经觉醒了吗
 
@@ -121,23 +121,23 @@ Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一�
 
 链接：https://search.bilibili.com/all?keyword=AI%E8%B6%8A%E7%8B%B1%E6%84%8F%E5%91%B3%E7%9D%80AI%E5%B7%B2%E7%BB%8F%E8%A7%89%E9%86%92%E4%BA%86%E5%90%97
 
-### N7｜中国数学家与AI合著2596页论文
+### N7｜OpenAI Codex额度重置
+
+平台：bilibili 热搜；榜单排名：6；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=OpenAI+Codex%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE
+
+### N8｜中国数学家与AI合著2596页论文
 
 平台：bilibili 热搜；榜单排名：7；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E6%95%B0%E5%AD%A6%E5%AE%B6%E4%B8%8EAI%E5%90%88%E8%91%972596%E9%A1%B5%E8%AE%BA%E6%96%87
 
-### N8｜古巴国家主席谴责美军事袭击 AI巨头被曝压缩安全测试 | 环球市场
+### N9｜古巴国家主席谴责美军事袭击 AI巨头被曝压缩安全测试 | 环球市场
 
 平台：财联社热门；榜单排名：7；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2575025
-
-### N9｜人民日报评李乃文批一些演员不如AI
-
-平台：今日头条；榜单排名：7；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7723626194390368319/
 
 ### N10｜《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明
 
@@ -163,41 +163,41 @@ Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一�
 
 链接：https://wallstreetcn.com/articles/3789029
 
-### N14｜AI重构宝可梦小智的平行人生
+### N14｜高级AI会淘汰普通AI吗
 
-平台：bilibili 热搜；榜单排名：9；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：9；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=AI%E9%87%8D%E6%9E%84%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%B0%8F%E6%99%BA%E7%9A%84%E5%B9%B3%E8%A1%8C%E4%BA%BA%E7%94%9F
+链接：https://search.bilibili.com/all?keyword=%E9%AB%98%E7%BA%A7AI%E4%BC%9A%E6%B7%98%E6%B1%B0%E6%99%AE%E9%80%9AAI%E5%90%97
 
-### N15｜Gemini4 Neon十项高难实测
-
-平台：bilibili 热搜；榜单排名：10；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=Gemini4+Neon%E5%8D%81%E9%A1%B9%E9%AB%98%E9%9A%BE%E5%AE%9E%E6%B5%8B
-
-### N16｜香港一AI科技公司创始人黄斌坠楼不幸身亡，终年44岁
+### N15｜香港一AI科技公司创始人黄斌坠楼不幸身亡，终年44岁
 
 平台：财联社热门；榜单排名：10；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2574885
 
-### N17｜马斯克太豪横了，梭哈1.6万亿拿下英伟达
+### N16｜马斯克太豪横了，梭哈1.6万亿拿下英伟达
 
 平台：凤凰网；榜单排名：10；实际出现快照数：1。
 
 链接：https://news.ifeng.com/c/8zFGVwPjHoA
 
-### N18｜华尔街为何没出DeepSeek？
+### N17｜华尔街为何没出DeepSeek？
 
 平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3789001
 
-### N19｜如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？
+### N18｜如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？
 
 平台：知乎；榜单排名：10；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2120922892573660117
+
+### N19｜三角洲主播养出AI大肥鱼
+
+平台：bilibili 热搜；榜单排名：11；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E4%B8%BB%E6%92%AD%E5%85%BB%E5%87%BAAI%E5%A4%A7%E8%82%A5%E9%B1%BC
 
 ### N20｜AI芯片越做越大，台积电、三星争相“改圆为方”！谁将率先受益？
 
@@ -229,94 +229,88 @@ Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一�
 
 链接：https://www.cls.cn/detail/2574628
 
-### N25｜高级AI会淘汰普通AI吗
-
-平台：bilibili 热搜；榜单排名：15；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E9%AB%98%E7%BA%A7AI%E4%BC%9A%E6%B7%98%E6%B1%B0%E6%99%AE%E9%80%9AAI%E5%90%97
-
-### N26｜特朗普拒签AI芯片出口法案
+### N25｜特朗普拒签AI芯片出口法案
 
 平台：贴吧；榜单排名：15；实际出现快照数：2。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BEAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88&topic_id=28384484
 
-### N27｜原创AI短片小猴也想当大圣
+### N26｜原创AI短片小猴也想当大圣
 
 平台：bilibili 热搜；榜单排名：17；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E5%8E%9F%E5%88%9BAI%E7%9F%AD%E7%89%87%E5%B0%8F%E7%8C%B4%E4%B9%9F%E6%83%B3%E5%BD%93%E5%A4%A7%E5%9C%A3
 
-### N28｜用AI制作103分钟鬼灭大结局
-
-平台：bilibili 热搜；榜单排名：17；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80
-
-### N29｜2026年AI从工具变主角
-
-平台：今日头条；榜单排名：18；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7724299186644189238/
-
-### N30｜AI攻破银企直连 有企业现千万级损失
+### N27｜AI攻破银企直连 有企业现千万级损失
 
 平台：百度热搜；榜单排名：19；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=AI%E6%94%BB%E7%A0%B4%E9%93%B6%E4%BC%81%E7%9B%B4%E8%BF%9E+%E6%9C%89%E4%BC%81%E4%B8%9A%E7%8E%B0%E5%8D%83%E4%B8%87%E7%BA%A7%E6%8D%9F%E5%A4%B1
 
-### N31｜AI再这么发展过2天就到2027了
+### N28｜AI再这么发展过2天就到2027了
 
 平台：百度热搜；榜单排名：20；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E5%86%8D%E8%BF%99%E4%B9%88%E5%8F%91%E5%B1%95%E8%BF%872%E5%A4%A9%E5%B0%B1%E5%88%B02027%E4%BA%86
 
-### N32｜一个AI短剧从业者的2026
+### N29｜AI重构宝可梦小智的平行人生
 
-平台：bilibili 热搜；榜单排名：20；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：20；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=%E4%B8%80%E4%B8%AAAI%E7%9F%AD%E5%89%A7%E4%BB%8E%E4%B8%9A%E8%80%85%E7%9A%842026
+链接：https://search.bilibili.com/all?keyword=AI%E9%87%8D%E6%9E%84%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%B0%8F%E6%99%BA%E7%9A%84%E5%B9%B3%E8%A1%8C%E4%BA%BA%E7%94%9F
 
-### N33｜H5｜AI没有说明书：我们听了很多，却不知道该相信谁
+### N30｜H5｜AI没有说明书：我们听了很多，却不知道该相信谁
 
 平台：澎湃新闻；榜单排名：20；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34769168
 
-### N34｜Anthropic禁止AI杀害人类
+### N31｜Anthropic禁止AI杀害人类
 
-平台：贴吧；榜单排名：20；实际出现快照数：3。
+平台：贴吧；榜单排名：21；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB&topic_id=28384319
 
-### N35｜谷歌出手限制AI破解加密体系
+### N32｜用AI制作103分钟鬼灭大结局
 
-平台：bilibili 热搜；榜单排名：23；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：22；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%87%BA%E6%89%8B%E9%99%90%E5%88%B6AI%E7%A0%B4%E8%A7%A3%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80
 
-### N36｜如何应对AI黑客攻击支付机构
+### N33｜Gemini4 Neon十项高难实测
+
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=Gemini4+Neon%E5%8D%81%E9%A1%B9%E9%AB%98%E9%9A%BE%E5%AE%9E%E6%B5%8B
+
+### N34｜如何应对AI黑客攻击支付机构
 
 平台：bilibili 热搜；榜单排名：26；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9AI%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84
 
-### N37｜DeepSeek大神：明年AI将强到无法想象
+### N35｜DeepSeek大神：明年AI将强到无法想象
 
 平台：百度热搜；榜单排名：27；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=DeepSeek%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1
 
-### N38｜AI办婚礼竟是中式仙侠风
+### N36｜AI办婚礼竟是中式仙侠风
 
-平台：贴吧；榜单排名：28；实际出现快照数：3。
+平台：贴吧；榜单排名：29；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%AB%9F%E6%98%AF%E4%B8%AD%E5%BC%8F%E4%BB%99%E4%BE%A0%E9%A3%8E&topic_id=28384254
 
-### N39｜OpenAI宣称完整证明BSD猜想
+### N37｜OpenAI宣称完整证明BSD猜想
 
 平台：微博；榜单排名：30；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%23OpenAI%E5%AE%A3%E7%A7%B0%E5%AE%8C%E6%95%B4%E8%AF%81%E6%98%8EBSD%E7%8C%9C%E6%83%B3%23
 
-核对：AI HOT 8 条；TrendRadar 39 条。
+### N38｜摩尔线程GPU支撑十万亿参数训练
+
+平台：微博；榜单排名：30；实际出现快照数：1。
+
+链接：https://s.weibo.com/weibo?q=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8BGPU%E6%94%AF%E6%92%91%E5%8D%81%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E8%AE%AD%E7%BB%83
+
+核对：AI HOT 8 条；TrendRadar 38 条。
