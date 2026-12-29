@@ -1,8 +1,8 @@
-# AI 日报｜2026-12-28
+# AI 日报｜2026-12-29
 
-数据生成时间：2026-12-28T10:47:19+08:00（北京时间）
+数据生成时间：2026-12-29T08:48:05+08:00（北京时间）
 
-AI HOT：4 条；TrendRadar：37 条 AI 相关热点。
+AI HOT：9 条；TrendRadar：30 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -11,264 +11,267 @@ AI HOT：4 条；TrendRadar：37 条 AI 相关热点。
 
 ## AI HOT 完整资讯
 
-### A1｜Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除
+### A1｜数字生命卡兹克分享AI辅助短视频制作全套工作流
 
-Anthropic 强化学习工程师 Michael Graczyk 在 X 上发帖（后删除）称 Claude 应在某些情况下被允许杀人，理由同警察和士兵持枪，并表示控制由更聪明的机器接管后"精英不必是人类"。
+数字生命卡兹克毫无保留地分享团队折腾一年的AI辅助短视频制作全流程，覆盖脚本设计、粗剪、AI视频素材、代码动效、精剪配乐到成片。
 
-来源：Hacker News：AI 热帖；发布时间：2026-12-27T22:45:00Z
+来源：公众号：数字生命卡兹克；发布时间：2026-12-28T23:56:00Z
 
-原文：https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes
-收录页：https://aihot.news/items/k4qazcy7pe3rk4irh25k4cvek
+原文：https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ
+收录页：https://aihot.news/items/f9bqpycre6kmwidi69uyb7nb5
 
-### A2｜OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天
+### A2｜投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值
 
-OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。
+据《金融时报》报道，OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值于 2027 年上半年上市。OpenAI 今年夏季年化营收达 500 亿美元后增速放缓，第四季度未达内部预期；仅上季度就烧掉 135 亿美元现金。
 
-来源：IT之家·人工智能；发布时间：2026-12-27T14:42:08.430000Z
+来源：IT之家·人工智能；发布时间：2026-12-28T23:39:56.430000Z
 
-原文：https://www.ithome.com/1/048/260.htm
-收录页：https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8
+原文：https://www.ithome.com/1/048/825.htm
+收录页：https://aihot.news/items/j7zmonp7sv3zdrb3jxmiisst2
 
-### A3｜Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明
+### A3｜Waymo 获宾州批准开展完全自动驾驶，费城数周内启动
 
-Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。
+Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。
 
-来源：X：Greg Brockman (@gdb)；发布时间：2026-12-27T08:52:04Z
+来源：X：Waymo (@Waymo)；发布时间：2026-12-28T21:41:30Z
 
-原文：https://x.com/gdb/status/2137109245749575957
-收录页：https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q
+原文：https://x.com/Waymo/status/2137665269296406834
+收录页：https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom
 
-### A4｜Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词
+### A4｜Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用
 
-Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。
+Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。
 
-来源：X：Addy Osmani (@addyosmani)；发布时间：2026-12-27T06:21:54Z
+来源：X：Greg Brockman (@gdb)；发布时间：2026-12-28T19:41:18Z
 
-原文：https://x.com/addyosmani/status/2137071457217786299
-收录页：https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9
+原文：https://x.com/gdb/status/2137635018843603293
+收录页：https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n
+
+### A5｜Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2
+
+Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。
+
+来源：X：Sand.ai (@SandAI_HQ)；发布时间：2026-12-28T16:00:12Z
+
+原文：https://x.com/SandAI_HQ/status/2137579376325886436
+收录页：https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz
+
+### A6｜腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa
+
+腾讯混元发布 Hypa（Hunyuan Physical Agent），复用 Claude Code、Codex 等 Coding Agent 脚手架，仅以 /spec、/status、/observe、/act、/finish 五个极简工具接口连接物理世界，并开源无特权信息的 RUA 运行框架。
+
+来源：公众号：腾讯混元；发布时间：2026-12-28T14:19:09Z
+
+原文：https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg
+收录页：https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j
+
+### A7｜Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证
+
+Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。
+
+来源：X：Elon Musk (@elonmusk, xAI)；发布时间：2026-12-28T12:44:37Z
+
+原文：https://x.com/elonmusk/status/2137530157770404248
+收录页：https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr
+
+### A8｜蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0
+
+蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。
+
+来源：蚂蚁 inclusionAI：HuggingFace 新模型；发布时间：2026-12-28T06:04:19Z
+
+原文：https://huggingface.co/inclusionAI/DT-OCR-1.0
+收录页：https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk
+
+### A9｜《人工智能法（草案）》提请十四届全国人大常委会初次审议
+
+《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。
+
+来源：IT之家·人工智能；发布时间：2026-12-28T02:34:46.313000Z
+
+原文：https://www.ithome.com/1/048/329.htm
+收录页：https://aihot.news/items/wfyq36y2sxiwnphtomykbxgn1
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”
-
-平台：华尔街见闻；榜单排名：1；实际出现快照数：2。
-
-链接：https://wallstreetcn.com/articles/3788979
-
-### N2｜特朗普拒绝签署AI芯片出口法案
-
-平台：百度热搜；榜单排名：2；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88
-
-### N3｜AI能自创理论改进数学了吗
+### N1｜Gemini4 Neon十项高难实测
 
 平台：bilibili 热搜；榜单排名：2；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E8%87%AA%E5%88%9B%E7%90%86%E8%AE%BA%E6%94%B9%E8%BF%9B%E6%95%B0%E5%AD%A6%E4%BA%86%E5%90%97
+链接：https://search.bilibili.com/all?keyword=Gemini4+Neon%E5%8D%81%E9%A1%B9%E9%AB%98%E9%9A%BE%E5%AE%9E%E6%B5%8B
 
-### N4｜AI自创数学理论击破强BSD猜想
+### N2｜万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标
 
-平台：bilibili 热搜；榜单排名：2；实际出现快照数：2。
+平台：财联社热门；榜单排名：3；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=AI%E8%87%AA%E5%88%9B%E6%95%B0%E5%AD%A6%E7%90%86%E8%AE%BA%E5%87%BB%E7%A0%B4%E5%BC%BABSD%E7%8C%9C%E6%83%B3
+链接：https://www.cls.cn/detail/2574638
 
-### N5｜特朗普拒签AI芯片出口法案
+### N3｜DeepSeek大神：明年AI将强到无法想象
 
-平台：贴吧；榜单排名：2；实际出现快照数：1。
+平台：百度热搜；榜单排名：4；实际出现快照数：1。
 
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BEAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88&topic_id=28384484
+链接：https://www.baidu.com/s?wd=DeepSeek%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1
 
-### N6｜怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？
+### N4｜谷歌出手限制AI破解加密体系
 
-平台：知乎；榜单排名：2；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：6；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2120450882655490486
+链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%87%BA%E6%89%8B%E9%99%90%E5%88%B6AI%E7%A0%B4%E8%A7%A3%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB
 
-### N7｜我国AI词元调用量半年再翻倍
+### N5｜吴恩达称做出 90 分 AI 样品仅需一天，盈利关键卡在最后 9%，落地难点在哪？
 
-平台：抖音；榜单排名：3；实际出现快照数：2。
+平台：知乎；榜单排名：6；实际出现快照数：1。
 
-链接：https://www.douyin.com/hot/2839149
+链接：https://www.zhihu.com/question/2120441669954835286
 
-### N8｜焚书取材损害文明，美AI巨头正变成“人类公敌”
+### N6｜《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明
 
-平台：凤凰网；榜单排名：3；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：2。
 
-链接：https://news.ifeng.com/c/8zDNT8Fgr7i
+链接：https://wallstreetcn.com/articles/3788998
 
-### N9｜AI行情换档再出发，《科创板日报》评选2026十大科技热词
+### N7｜如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？
 
-平台：财联社热门；榜单排名：5；实际出现快照数：2。
+平台：知乎；榜单排名：7；实际出现快照数：1。
 
-链接：https://www.cls.cn/detail/2572808
+链接：https://www.zhihu.com/question/2120869524287382304
 
-### N10｜环球时报：应该有更多公司站出来抵制Anthropic
-
-平台：凤凰网；榜单排名：6；实际出现快照数：2。
-
-链接：https://news.ifeng.com/c/8zCLrtDhbLA
-
-### N11｜维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断
-
-平台：澎湃新闻；榜单排名：6；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34795804
-
-### N12｜摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？
-
-平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3788988
-
-### N13｜Anthropic被批借AI掠夺全球知识
-
-平台：bilibili 热搜；榜单排名：7；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=Anthropic%E8%A2%AB%E6%89%B9%E5%80%9FAI%E6%8E%A0%E5%A4%BA%E5%85%A8%E7%90%83%E7%9F%A5%E8%AF%86
-
-### N14｜来自AI的年终大事盘点
-
-平台：bilibili 热搜；榜单排名：7；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E6%9D%A5%E8%87%AAAI%E7%9A%84%E5%B9%B4%E7%BB%88%E5%A4%A7%E4%BA%8B%E7%9B%98%E7%82%B9
-
-### N15｜科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude
-
-平台：凤凰网；榜单排名：7；实际出现快照数：2。
-
-链接：https://news.ifeng.com/c/8zCGgOLlfIL
-
-### N16｜年薪近460万元！AI安全机构开启抢人大战
+### N8｜香港一AI科技公司创始人黄斌坠楼不幸身亡，终年44岁
 
 平台：财联社热门；榜单排名：8；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2573542
+链接：https://www.cls.cn/detail/2574885
 
-### N17｜AI能学会自主造芯吗
+### N9｜贪婪双标暴露自私，“焚书取材”损害文明，美AI巨头正变成“人类公敌”
 
-平台：bilibili 热搜；榜单排名：9；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%AD%A6%E4%BC%9A%E8%87%AA%E4%B8%BB%E9%80%A0%E8%8A%AF%E5%90%97
-
-### N18｜Anthropic禁止AI杀害人类
-
-平台：贴吧；榜单排名：9；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB&topic_id=28384319
-
-### N19｜DeepSeek Harness 0.4.0 首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？
-
-平台：知乎；榜单排名：9；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2120502745593671812
-
-### N20｜网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？
-
-平台：知乎；榜单排名：10；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/2119562842533795017
-
-### N21｜如何看待 OpenAI 连发 8 篇数学手稿，声称通过新的上同调理论证明完整 BSD 猜想？
-
-平台：知乎；榜单排名：11；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2120539458550358185
-
-### N22｜盘点2026年十大AI短剧
-
-平台：bilibili 热搜；榜单排名：12；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%8D%81%E5%A4%A7AI%E7%9F%AD%E5%89%A7
-
-### N23｜AI最早明年失控？马斯克重磅预警：数字超级智能将全面超越人类
-
-平台：财联社热门；榜单排名：12；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2573406
-
-### N24｜网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄
-
-平台：财联社热门；榜单排名：13；实际出现快照数：2。
-
-链接：https://www.cls.cn/detail/2573389
-
-### N25｜大空头「迈克尔·伯里」做多 AI 仅隔 7 日就再次做空，并警告 AI 泡沫已破裂，2027 将真相大白，你怎么看？
-
-平台：知乎；榜单排名：13；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2118723447006220932
-
-### N26｜贪婪双标暴露自私，“焚书取材”损害文明，美AI巨头正变成“人类公敌”
-
-平台：澎湃新闻；榜单排名：14；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34799657
 
-### N27｜AI办婚礼竟是中式仙侠风
+### N10｜营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3789029
+
+### N11｜SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU增速赶上GPU，OpenAI有望翻盘
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3789043
+
+### N12｜华尔街为何没出DeepSeek？
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3789001
+
+### N13｜原创AI短片小猴也想当大圣
+
+平台：bilibili 热搜；榜单排名：11；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E5%8E%9F%E5%88%9BAI%E7%9F%AD%E7%89%87%E5%B0%8F%E7%8C%B4%E4%B9%9F%E6%83%B3%E5%BD%93%E5%A4%A7%E5%9C%A3
+
+### N14｜怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？
+
+平台：知乎；榜单排名：11；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2120802897441060862
+
+### N15｜用AI制作103分钟鬼灭大结局
+
+平台：bilibili 热搜；榜单排名：12；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80
+
+### N16｜多家银企直联账户遭AI攻击：网络和数据安全列入工信部明年重点工作，金融政企紧急追加预算
+
+平台：财联社热门；榜单排名：12；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2574864
+
+### N17｜年终盘点|上半年算力硬件狂欢，下半年红利资产主导高低切，一文看懂2026年A股热炒题材
+
+平台：财联社热门；榜单排名：13；实际出现快照数：2。
+
+链接：https://www.cls.cn/detail/2574628
+
+### N18｜DeepSeek研究员：明年AI将强到无法想象
+
+平台：今日头条；榜单排名：14；实际出现快照数：3。
+
+链接：https://www.toutiao.com/trending/7724325123490057770/
+
+### N19｜特朗普拒签AI芯片出口法案
 
 平台：贴吧；榜单排名：15；实际出现快照数：3。
 
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BEAI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88&topic_id=28384484
+
+### N20｜美股三大指数集体收跌 英伟达微涨
+
+平台：今日头条；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.toutiao.com/trending/7724494257393765929/
+
+### N21｜AI攻破银企直连 有企业现千万级损失
+
+平台：百度热搜；榜单排名：19；实际出现快照数：2。
+
+链接：https://www.baidu.com/s?wd=AI%E6%94%BB%E7%A0%B4%E9%93%B6%E4%BC%81%E7%9B%B4%E8%BF%9E+%E6%9C%89%E4%BC%81%E4%B8%9A%E7%8E%B0%E5%8D%83%E4%B8%87%E7%BA%A7%E6%8D%9F%E5%A4%B1
+
+### N22｜H5｜AI没有说明书：我们听了很多，却不知道该相信谁
+
+平台：澎湃新闻；榜单排名：20；实际出现快照数：2。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34769168
+
+### N23｜一个AI短剧从业者的2026
+
+平台：bilibili 热搜；榜单排名：21；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E4%B8%80%E4%B8%AAAI%E7%9F%AD%E5%89%A7%E4%BB%8E%E4%B8%9A%E8%80%85%E7%9A%842026
+
+### N24｜Anthropic禁止AI杀害人类
+
+平台：贴吧；榜单排名：21；实际出现快照数：3。
+
+链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB&topic_id=28384319
+
+### N25｜AI越狱意味着AI已经觉醒了吗
+
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=AI%E8%B6%8A%E7%8B%B1%E6%84%8F%E5%91%B3%E7%9D%80AI%E5%B7%B2%E7%BB%8F%E8%A7%89%E9%86%92%E4%BA%86%E5%90%97
+
+### N26｜AI重构宝可梦小智的平行人生
+
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E9%87%8D%E6%9E%84%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%B0%8F%E6%99%BA%E7%9A%84%E5%B9%B3%E8%A1%8C%E4%BA%BA%E7%94%9F
+
+### N27｜中国数学家与AI合著2596页论文
+
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E6%95%B0%E5%AD%A6%E5%AE%B6%E4%B8%8EAI%E5%90%88%E8%91%972596%E9%A1%B5%E8%AE%BA%E6%96%87
+
+### N28｜如何应对AI黑客攻击支付机构
+
+平台：bilibili 热搜；榜单排名：26；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9AI%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E6%94%AF%E4%BB%98%E6%9C%BA%E6%9E%84
+
+### N29｜AI办婚礼竟是中式仙侠风
+
+平台：贴吧；榜单排名：29；实际出现快照数：3。
+
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%AB%9F%E6%98%AF%E4%B8%AD%E5%BC%8F%E4%BB%99%E4%BE%A0%E9%A3%8E&topic_id=28384254
 
-### N28｜怎么看 Anthropic 员工称开源实验室反对限制 AI，是因为认知不足，缺乏想象力，不相信超级智能？
+### N30｜OpenAI宣称完整证明BSD猜想
 
-平台：知乎；榜单排名：16；实际出现快照数：1。
+平台：微博；榜单排名：30；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2120546603031336156
+链接：https://s.weibo.com/weibo?q=%23OpenAI%E5%AE%A3%E7%A7%B0%E5%AE%8C%E6%95%B4%E8%AF%81%E6%98%8EBSD%E7%8C%9C%E6%83%B3%23
 
-### N29｜Anthropic购书850吨扫描后销毁
-
-平台：贴吧；榜单排名：17；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=Anthropic%E8%B4%AD%E4%B9%A6850%E5%90%A8%E6%89%AB%E6%8F%8F%E5%90%8E%E9%94%80%E6%AF%81&topic_id=28384210
-
-### N30｜2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？
-
-平台：澎湃新闻；榜单排名：18；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34730185
-
-### N31｜柯洁发长文谈AI焦虑
-
-平台：贴吧；榜单排名：18；实际出现快照数：3。
-
-链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E6%9F%AF%E6%B4%81%E5%8F%91%E9%95%BF%E6%96%87%E8%B0%88AI%E7%84%A6%E8%99%91&topic_id=28384225
-
-### N32｜有了AI后最大的受益人出现了
-
-平台：微博；榜单排名：19；实际出现快照数：1。
-
-链接：https://s.weibo.com/weibo?q=%E6%9C%89%E4%BA%86AI%E5%90%8E%E6%9C%80%E5%A4%A7%E7%9A%84%E5%8F%97%E7%9B%8A%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86
-
-### N33｜美国想对古巴动武是为挖矿发展AI吗
-
-平台：今日头条；榜单排名：21；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7724167427973451314/
-
-### N34｜中式志怪AI短片红线
-
-平台：bilibili 热搜；榜单排名：22；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%BC%8F%E5%BF%97%E6%80%AAAI%E7%9F%AD%E7%89%87%E7%BA%A2%E7%BA%BF
-
-### N35｜近期AI圈有哪些大事
-
-平台：bilibili 热搜；榜单排名：29；实际出现快照数：1。
-
-链接：https://search.bilibili.com/all?keyword=%E8%BF%91%E6%9C%9FAI%E5%9C%88%E6%9C%89%E5%93%AA%E4%BA%9B%E5%A4%A7%E4%BA%8B
-
-### N36｜聊天内容打码被AI轻松还原 民警提醒
-
-平台：百度热搜；榜单排名：30；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E8%81%8A%E5%A4%A9%E5%86%85%E5%AE%B9%E6%89%93%E7%A0%81%E8%A2%ABAI%E8%BD%BB%E6%9D%BE%E8%BF%98%E5%8E%9F+%E6%B0%91%E8%AD%A6%E6%8F%90%E9%86%92
-
-### N37｜有理儿有面：美国AI巨头搞知识垄断
-
-平台：今日头条；榜单排名：30；实际出现快照数：1。
-
-链接：https://www.toutiao.com/trending/7723974005312458276/
-
-核对：AI HOT 4 条；TrendRadar 37 条。
+核对：AI HOT 9 条；TrendRadar 30 条。
