@@ -1,8 +1,8 @@
 # AI 日报｜2027-01-01
 
-数据生成时间：2027-01-01T06:10:55+08:00（北京时间）
+数据生成时间：2027-01-01T06:50:41+08:00（北京时间）
 
-AI HOT：6 条；TrendRadar：11 条 AI 相关热点。
+AI HOT：6 条；TrendRadar：13 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -91,46 +91,58 @@ xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿�
 
 链接：https://wallstreetcn.com/articles/3789259
 
-### N5｜英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹
+### N5｜称人类“愚蠢”“傻子”，迟早被“AI巨头敲骨吸髓”，Meta首席AI官Alexandr Wang“暴论”遭“群殴”
 
-平台：财联社热门；榜单排名：13；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3789275
+
+### N6｜2026最后一课 | AI过剩时代的文化生产，人仍是万物的尺度
+
+平台：澎湃新闻；榜单排名：11；实际出现快照数：1。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34823019
+
+### N7｜英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹
+
+平台：财联社热门；榜单排名：12；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2578949
 
-### N6｜AI动画末日丧尸拍卖行
-
-平台：bilibili 热搜；榜单排名：14；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
-
-### N7｜校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？
+### N8｜校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？
 
 平台：知乎；榜单排名：16；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2030227440241467818
 
-### N8｜鬼灭AI动画被投诉下架
+### N9｜AI动画末日丧尸拍卖行
+
+平台：bilibili 热搜；榜单排名：18；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
+
+### N10｜DeepSeek 比 Kimi 好在哪里？
+
+平台：知乎；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/1885121338173289950
+
+### N11｜鬼灭AI动画被投诉下架
 
 平台：贴吧；榜单排名：19；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E9%AC%BC%E7%81%ADAI%E5%8A%A8%E7%94%BB%E8%A2%AB%E6%8A%95%E8%AF%89%E4%B8%8B%E6%9E%B6&topic_id=28389735
 
-### N9｜澎湃评论年终策划丨我的AI工作台里，有一片“无用”的花田
+### N12｜澎湃评论年终策划丨我的AI工作台里，有一片“无用”的花田
 
-平台：澎湃新闻；榜单排名：20；实际出现快照数：2。
+平台：澎湃新闻；榜单排名：20；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34806570
 
-### N10｜Claude帮退33397元机票
+### N13｜Claude帮退33397元机票
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=Claude%E5%B8%AE%E9%80%8033397%E5%85%83%E6%9C%BA%E7%A5%A8
 
-### N11｜DeepSeek 比 Kimi 好在哪里？
-
-平台：知乎；榜单排名：20；实际出现快照数：2。
-
-链接：https://www.zhihu.com/question/1885121338173289950
-
-核对：AI HOT 6 条；TrendRadar 11 条。
+核对：AI HOT 6 条；TrendRadar 13 条。
