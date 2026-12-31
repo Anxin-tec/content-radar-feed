@@ -1,8 +1,8 @@
 # AI 日报｜2026-12-31
 
-数据生成时间：2026-12-31T09:39:55+08:00（北京时间）
+数据生成时间：2026-12-31T11:01:18+08:00（北京时间）
 
-AI HOT：7 条；TrendRadar：33 条 AI 相关热点。
+AI HOT：7 条；TrendRadar：36 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -56,7 +56,16 @@ Qwen 官方宣布 Qwen-Image-3.5 在 Image Edit Arena 拿到 1481 分，按模�
 原文：https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview
 收录页：https://aihot.news/items/mzti8kcgslisw4ahi68natth8
 
-### A6｜阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型
+### A6｜蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话
+
+蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。
+
+来源：蚂蚁 inclusionAI：HuggingFace 新模型；发布时间：2026-12-30T08:13:26Z
+
+原文：https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF
+收录页：https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5
+
+### A7｜阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型
 
 阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。
 
@@ -65,18 +74,9 @@ Qwen 官方宣布 Qwen-Image-3.5 在 Image Edit Arena 拿到 1481 分，按模�
 原文：https://qwen.ai/blog?id=qwen-image-3.5
 收录页：https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n
 
-### A7｜Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响
-
-Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。
-
-来源：Redwood Research：Blog（RSS）；发布时间：2026-12-30T01:59:35Z
-
-原文：https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the
-收录页：https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr
-
 ## TrendRadar 完整 AI 热点
 
-### N1｜AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌
+### N1｜AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌
 
 平台：华尔街见闻；榜单排名：1；实际出现快照数：3。
 
@@ -88,190 +88,208 @@ Redwood Research 发布分析文章，讨论在模型权重安全的前提下，
 
 链接：https://www.zhihu.com/question/2121637234361364601
 
-### N3｜澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽
-
-平台：澎湃新闻；榜单排名：2；实际出现快照数：2。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34808870
-
-### N4｜史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”
+### N3｜史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”
 
 平台：华尔街见闻；榜单排名：2；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3789167
 
-### N5｜AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元
+### N4｜AI快速迭代我们怎么过好生活
+
+平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=AI%E5%BF%AB%E9%80%9F%E8%BF%AD%E4%BB%A3%E6%88%91%E4%BB%AC%E6%80%8E%E4%B9%88%E8%BF%87%E5%A5%BD%E7%94%9F%E6%B4%BB
+
+### N5｜Anthropic研究员为何惹众怒
+
+平台：bilibili 热搜；榜单排名：3；实际出现快照数：1。
+
+链接：https://search.bilibili.com/all?keyword=Anthropic%E7%A0%94%E7%A9%B6%E5%91%98%E4%B8%BA%E4%BD%95%E6%83%B9%E4%BC%97%E6%80%92
+
+### N6｜澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽
+
+平台：澎湃新闻；榜单排名：3；实际出现快照数：2。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34808870
+
+### N7｜AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元
 
 平台：华尔街见闻；榜单排名：3；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3789121
 
-### N6｜GPT-6.3算出马航370位置系谣言
+### N8｜GPT-6.3算出马航370位置系谣言
 
 平台：今日头条；榜单排名：5；实际出现快照数：1。
 
 链接：https://www.toutiao.com/trending/7724915627953357363/
 
-### N7｜SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约
+### N9｜SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3789254
 
-### N8｜2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）
+### N10｜2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）
 
 平台：华尔街见闻；榜单排名：6；实际出现快照数：3。
 
 链接：https://wallstreetcn.com/articles/3789189
 
-### N9｜微软AI掌门人预言：超级智能明年底前到来，8月是白领工作自动化的分水岭，普通人早点做准备
+### N11｜怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？
 
-平台：华尔街见闻；榜单排名：7；实际出现快照数：3。
+平台：知乎；榜单排名：6；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2121886807457521907
+
+### N12｜AI攻击防不胜防？行业巨头：2027年或迎“网安清算”，企业消亡风险加剧！
+
+平台：财联社热门；榜单排名：8；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2577857
+
+### N13｜微软AI掌门人预言：超级智能明年底前到来，8月是白领工作自动化的分水岭，普通人早点做准备
+
+平台：华尔街见闻；榜单排名：8；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3789184
 
-### N10｜英伟达股价明年还会翻倍？分析师：仍是AI芯片首选股，博通与之完美互补！
+### N14｜英伟达股价明年还会翻倍？分析师：仍是AI芯片首选股，博通与之完美互补！
 
 平台：财联社热门；榜单排名：9；实际出现快照数：2。
 
 链接：https://www.cls.cn/detail/2577080
 
-### N11｜AI攻击防不胜防？行业巨头：2027年或迎“网安清算”，企业消亡风险加剧！
+### N15｜美国收紧AI算力出口，东南亚数据中心半价甩卖
 
-平台：财联社热门；榜单排名：10；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2577857
-
-### N12｜美国收紧AI算力出口，东南亚数据中心折价甩卖
-
-平台：华尔街见闻；榜单排名：10；实际出现快照数：2。
+平台：华尔街见闻；榜单排名：9；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3789208
 
-### N13｜小米机器人洗衣叠衣超25分钟
+### N16｜谷歌两款Gemini 4代码被盗
+
+平台：bilibili 热搜；榜单排名：10；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEGemini+4%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97
+
+### N17｜刚删掉“秘密扫描器”又被扒出俩！Claude桌面端再曝隐藏追踪工具，其中一个可远程触发
+
+平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+
+链接：https://wallstreetcn.com/articles/3789246
+
+### N18｜小米机器人洗衣叠衣超25分钟
 
 平台：微博；榜单排名：10；实际出现快照数：2。
 
 链接：https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F
 
-### N14｜怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？
+### N19｜怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？
 
 平台：知乎；榜单排名：11；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2121516307178861154
 
-### N15｜99%AI 开发的国产独立游戏《装备大师》发售后卖了 5w+ 份，对此你怎么看？
+### N20｜推理放量、训练验证、迈向十万卡集群……2027年国产算力进入兑现窗口|年终特稿
 
-平台：知乎；榜单排名：12；实际出现快照数：3。
+平台：财联社热门；榜单排名：12；实际出现快照数：1。
 
-链接：https://www.zhihu.com/question/2120909305524253963
+链接：https://www.cls.cn/detail/2577940
 
-### N16｜拿外卖没穿衣服被机器人拍
+### N21｜黑客盯上的不止谷歌？Anthropic被曝遭遇类似网络攻击未遂
+
+平台：财联社热门；榜单排名：13；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2577907
+
+### N22｜拿外卖没穿衣服被机器人拍
 
 平台：微博；榜单排名：13；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=%E6%8B%BF%E5%A4%96%E5%8D%96%E6%B2%A1%E7%A9%BF%E8%A1%A3%E6%9C%8D%E8%A2%AB%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8B%8D
 
-### N17｜怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？
+### N23｜怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2121624287287173614
 
-### N18｜黎曼猜想成国产AI训练素材
+### N24｜复盘2026年AI数学能力进展
+
+平台：bilibili 热搜；榜单排名：14；实际出现快照数：3。
+
+链接：https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%982026%E5%B9%B4AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E8%BF%9B%E5%B1%95
+
+### N25｜黎曼猜想成国产AI训练素材
 
 平台：bilibili 热搜；榜单排名：14；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%88%90%E5%9B%BD%E4%BA%A7AI%E8%AE%AD%E7%BB%83%E7%B4%A0%E6%9D%90
 
-### N19｜网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题？
+### N26｜99%AI 开发的国产独立游戏《装备大师》发售后卖了 5w+ 份，对此你怎么看？
+
+平台：知乎；榜单排名：14；实际出现快照数：3。
+
+链接：https://www.zhihu.com/question/2120909305524253963
+
+### N27｜网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题？
 
 平台：知乎；榜单排名：14；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2121202620434084998
 
-### N20｜鬼灭AI动画被投诉下架
+### N28｜鬼灭AI动画被投诉下架
 
-平台：贴吧；榜单排名：15；实际出现快照数：3。
+平台：贴吧；榜单排名：16；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E9%AC%BC%E7%81%ADAI%E5%8A%A8%E7%94%BB%E8%A2%AB%E6%8A%95%E8%AF%89%E4%B8%8B%E6%9E%B6&topic_id=28389735
 
-### N21｜AI黑客掀起“抢钱风暴”
+### N29｜AI黑客掀起“抢钱风暴”
 
 平台：今日头条；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.toutiao.com/trending/7725074065752329763/
 
-### N22｜科技巨头承认破坏性扫描纸质书训练AI
-
-平台：百度热搜；榜单排名：17；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI
-
-### N23｜当AI黑手来敲门｜AI是怎么“黑化”的？银企直联为何没防住？
+### N30｜当AI黑手来敲门｜AI是怎么“黑化”的？银企直联为何没防住？
 
 平台：澎湃新闻；榜单排名：18；实际出现快照数：1。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34810533
 
-### N24｜马斯克用Anthropic训练Grok遭封禁
+### N31｜科技巨头承认破坏性扫描纸质书训练AI
 
-平台：百度热搜；榜单排名：19；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%94%A8Anthropic%E8%AE%AD%E7%BB%83Grok%E9%81%AD%E5%B0%81%E7%A6%81
-
-### N25｜复盘2026年AI数学能力进展
-
-平台：bilibili 热搜；榜单排名：19；实际出现快照数：3。
-
-链接：https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%982026%E5%B9%B4AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E8%BF%9B%E5%B1%95
-
-### N26｜科技巨头承认破坏性扫描纸质书训练AI
-
-平台：微博；榜单排名：19；实际出现快照数：2。
+平台：微博；榜单排名：20；实际出现快照数：2。
 
 链接：https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23
 
-### N27｜拆解AI打假论文背后利益链
-
-平台：bilibili 热搜；榜单排名：22；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A3AI%E6%89%93%E5%81%87%E8%AE%BA%E6%96%87%E8%83%8C%E5%90%8E%E5%88%A9%E7%9B%8A%E9%93%BE
-
-### N28｜Anthropic毁书设限筑高墙 到底想干啥
+### N32｜Anthropic毁书设限筑高墙 到底想干啥
 
 平台：百度热搜；榜单排名：24；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=Anthropic%E6%AF%81%E4%B9%A6%E8%AE%BE%E9%99%90%E7%AD%91%E9%AB%98%E5%A2%99+%E5%88%B0%E5%BA%95%E6%83%B3%E5%B9%B2%E5%95%A5
 
-### N29｜这一届老年人可能用不上机器人养老了
-
-平台：百度热搜；榜单排名：24；实际出现快照数：1。
-
-链接：https://www.baidu.com/s?wd=%E8%BF%99%E4%B8%80%E5%B1%8A%E8%80%81%E5%B9%B4%E4%BA%BA%E5%8F%AF%E8%83%BD%E7%94%A8%E4%B8%8D%E4%B8%8A%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%BB%E8%80%81%E4%BA%86
-
-### N30｜AI热股深演智能疑遭资金暴力操盘
+### N33｜AI热股深演智能疑遭资金暴力操盘
 
 平台：百度热搜；榜单排名：25；实际出现快照数：1。
 
 链接：https://www.baidu.com/s?wd=AI%E7%83%AD%E8%82%A1%E6%B7%B1%E6%BC%94%E6%99%BA%E8%83%BD%E7%96%91%E9%81%AD%E8%B5%84%E9%87%91%E6%9A%B4%E5%8A%9B%E6%93%8D%E7%9B%98
 
-### N31｜Anthropic研究员为何惹众怒
+### N34｜拆解AI打假论文背后利益链
 
-平台：bilibili 热搜；榜单排名：26；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=Anthropic%E7%A0%94%E7%A9%B6%E5%91%98%E4%B8%BA%E4%BD%95%E6%83%B9%E4%BC%97%E6%80%92
+链接：https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A3AI%E6%89%93%E5%81%87%E8%AE%BA%E6%96%87%E8%83%8C%E5%90%8E%E5%88%A9%E7%9B%8A%E9%93%BE
 
-### N32｜ai额度开启无限流副本
+### N35｜ai额度开启无限流副本
 
-平台：贴吧；榜单排名：26；实际出现快照数：3。
+平台：贴吧；榜单排名：25；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=ai%E9%A2%9D%E5%BA%A6%E5%BC%80%E5%90%AF%E6%97%A0%E9%99%90%E6%B5%81%E5%89%AF%E6%9C%AC&topic_id=28389720
 
-### N33｜谷歌两款Gemini 4代码被盗
+### N36｜台湾女生用AI成为中国烹饪大师了
 
-平台：bilibili 热搜；榜单排名：28；实际出现快照数：3。
+平台：微博；榜单排名：29；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEGemini+4%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97
+链接：https://s.weibo.com/weibo?q=%23%E5%8F%B0%E6%B9%BE%E5%A5%B3%E7%94%9F%E7%94%A8AI%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%83%B9%E9%A5%AA%E5%A4%A7%E5%B8%88%E4%BA%86%23
 
-核对：AI HOT 7 条；TrendRadar 33 条。
+核对：AI HOT 7 条；TrendRadar 36 条。
