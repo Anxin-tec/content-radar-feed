@@ -1,8 +1,8 @@
 # AI 日报｜2027-01-01
 
-数据生成时间：2027-01-01T07:52:28+08:00（北京时间）
+数据生成时间：2027-01-01T08:55:15+08:00（北京时间）
 
-AI HOT：6 条；TrendRadar：16 条 AI 相关热点。
+AI HOT：5 条；TrendRadar：18 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -56,15 +56,6 @@ Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话
 原文：https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA
 收录页：https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt
 
-### A6｜xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作
-
-xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。
-
-来源：xAI：News（网页）；发布时间：2026-12-31T00:00:00Z
-
-原文：https://spacexsi.com/news/grok-5
-收录页：https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc
-
 ## TrendRadar 完整 AI 热点
 
 ### N1｜AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌
@@ -73,33 +64,33 @@ xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿�
 
 链接：https://wallstreetcn.com/articles/3789207
 
-### N2｜SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约
+### N2｜美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好
+
+平台：财联社热门；榜单排名：5；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2579083
+
+### N3｜SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约
 
 平台：华尔街见闻；榜单排名：5；实际出现快照数：2。
 
 链接：https://wallstreetcn.com/articles/3789254
 
-### N3｜美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好
-
-平台：财联社热门；榜单排名：6；实际出现快照数：1。
-
-链接：https://www.cls.cn/detail/2579083
-
 ### N4｜称人类“愚蠢”“傻子”，迟早被“AI巨头敲骨吸髓”，Meta首席AI官Alexandr Wang“暴论”遭“群殴”
 
-平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：7；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3789275
 
-### N5｜AI动画末日丧尸拍卖行
+### N5｜2026最后一课 | AI过剩时代的文化生产，人仍是万物的尺度
 
-平台：bilibili 热搜；榜单排名：9；实际出现快照数：2。
+平台：澎湃新闻；榜单排名：8；实际出现快照数：1。
 
-链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
+链接：https://www.thepaper.cn/newsDetail_forward_34823019
 
 ### N6｜花旗2027网安七大预测：企业被迫交“AI税”，小众软件迎商业化爆发，高估值只是开始
 
-平台：华尔街见闻；榜单排名：9；实际出现快照数：1。
+平台：华尔街见闻；榜单排名：8；实际出现快照数：1。
 
 链接：https://wallstreetcn.com/articles/3789288
 
@@ -115,52 +106,64 @@ xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿�
 
 链接：https://wallstreetcn.com/articles/3789259
 
-### N9｜2026最后一课 | AI过剩时代的文化生产，人仍是万物的尺度
+### N9｜英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹
 
-平台：澎湃新闻；榜单排名：11；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34823019
-
-### N10｜英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹
-
-平台：财联社热门；榜单排名：13；实际出现快照数：1。
+平台：财联社热门；榜单排名：11；实际出现快照数：1。
 
 链接：https://www.cls.cn/detail/2578949
 
-### N11｜校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？
+### N10｜哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线
 
-平台：知乎；榜单排名：16；实际出现快照数：3。
+平台：财联社热门；榜单排名：12；实际出现快照数：1。
+
+链接：https://www.cls.cn/detail/2579069
+
+### N11｜澎湃评论年终策划丨我的AI工作台里，有一片“无用”的花田
+
+平台：澎湃新闻；榜单排名：13；实际出现快照数：2。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34806570
+
+### N12｜校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？
+
+平台：知乎；榜单排名：16；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2030227440241467818
 
-### N12｜DeepSeek 比 Kimi 好在哪里？
+### N13｜怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调 AI 时代将组织重构、减少管理层级？
 
-平台：知乎；榜单排名：17；实际出现快照数：2。
+平台：知乎；榜单排名：17；实际出现快照数：1。
+
+链接：https://www.zhihu.com/question/2121975079169016096
+
+### N14｜全球金融系统遭遇AI攻击潮！网络攻击到底发生了哪些变化？个人如何保障安全？
+
+平台：澎湃新闻；榜单排名：18；实际出现快照数：1。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34822392
+
+### N15｜DeepSeek 比 Kimi 好在哪里？
+
+平台：知乎；榜单排名：18；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/1885121338173289950
 
-### N13｜鬼灭AI动画被投诉下架
+### N16｜鬼灭AI动画被投诉下架
 
 平台：贴吧；榜单排名：19；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E9%AC%BC%E7%81%ADAI%E5%8A%A8%E7%94%BB%E8%A2%AB%E6%8A%95%E8%AF%89%E4%B8%8B%E6%9E%B6&topic_id=28389735
 
-### N14｜澎湃评论年终策划丨我的AI工作台里，有一片“无用”的花田
-
-平台：澎湃新闻；榜单排名：20；实际出现快照数：1。
-
-链接：https://www.thepaper.cn/newsDetail_forward_34806570
-
-### N15｜Claude帮退33397元机票
+### N17｜Claude帮退33397元机票
 
 平台：微博；榜单排名：20；实际出现快照数：1。
 
 链接：https://s.weibo.com/weibo?q=Claude%E5%B8%AE%E9%80%8033397%E5%85%83%E6%9C%BA%E7%A5%A8
 
-### N16｜地平线单月28.2万颗超英伟达
+### N18｜AI动画末日丧尸拍卖行
 
-平台：微博；榜单排名：28；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：25；实际出现快照数：2。
 
-链接：https://s.weibo.com/weibo?q=%E5%9C%B0%E5%B9%B3%E7%BA%BF%E5%8D%95%E6%9C%8828.2%E4%B8%87%E9%A2%97%E8%B6%85%E8%8B%B1%E4%BC%9F%E8%BE%BE
+链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
 
-核对：AI HOT 6 条；TrendRadar 16 条。
+核对：AI HOT 5 条；TrendRadar 18 条。
