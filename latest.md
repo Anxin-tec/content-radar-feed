@@ -1,8 +1,8 @@
 # AI 日报｜2027-01-02
 
-数据生成时间：2027-01-02T08:04:16+08:00（北京时间）
+数据生成时间：2027-01-02T08:55:10+08:00（北京时间）
 
-AI HOT：2 条；TrendRadar：27 条 AI 相关热点。
+AI HOT：2 条；TrendRadar：26 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
 
 以下为两处信息源的完整收录，不代表已经逐条独立核实。
@@ -31,29 +31,29 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 ## TrendRadar 完整 AI 热点
 
-### N1｜全员“不是真人”，安徽卫视转播节目上热搜，主持人、演员、观众均为AI
+### N1｜展望2027：三大抓手，锚定国产算力进阶方向
 
 平台：财联社热门；榜单排名：2；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2579248
+链接：https://www.cls.cn/detail/2579178
 
-### N2｜展望2027：三大抓手，锚定国产算力进阶方向
+### N2｜全员“不是真人”，安徽卫视转播节目上热搜，主持人、演员、观众均为AI
 
 平台：财联社热门；榜单排名：3；实际出现快照数：3。
 
-链接：https://www.cls.cn/detail/2579178
+链接：https://www.cls.cn/detail/2579248
 
-### N3｜马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身"AI四强"
+### N3｜安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成
 
-平台：华尔街见闻；榜单排名：3；实际出现快照数：3。
-
-链接：https://wallstreetcn.com/articles/3789368
-
-### N4｜安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成
-
-平台：澎湃新闻；榜单排名：4；实际出现快照数：3。
+平台：澎湃新闻；榜单排名：3；实际出现快照数：3。
 
 链接：https://www.thepaper.cn/newsDetail_forward_34833005
+
+### N4｜马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身"AI四强"
+
+平台：华尔街见闻；榜单排名：4；实际出现快照数：3。
+
+链接：https://wallstreetcn.com/articles/3789368
 
 ### N5｜AI越过地平线 | 年终特稿
 
@@ -61,11 +61,11 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 链接：https://www.cls.cn/detail/2579245
 
-### N6｜当AI黑手来敲门｜攻击时间按秒计算，一人同时发动数百个攻击！AI自动攻防时代要来了？
+### N6｜跨年晚会纯AI零真人
 
-平台：澎湃新闻；榜单排名：6；实际出现快照数：3。
+平台：今日头条；榜单排名：6；实际出现快照数：3。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34821506
+链接：https://www.toutiao.com/trending/7725476269525303336/
 
 ### N7｜美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好
 
@@ -79,35 +79,35 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 链接：https://news.ifeng.com/c/8zKrAAJuzJj
 
-### N9｜跨年晚会纯AI零真人
-
-平台：今日头条；榜单排名：8；实际出现快照数：3。
-
-链接：https://www.toutiao.com/trending/7725476269525303336/
-
-### N10｜为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？
+### N9｜为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？
 
 平台：知乎；榜单排名：9；实际出现快照数：2。
 
 链接：https://www.zhihu.com/question/2118652093133354391
 
-### N11｜Anthropic工程主管道歉：承认隐私处理失误，正在审查数据收集做法
+### N10｜当AI黑手来敲门｜攻击时间按秒计算，一人同时发动数百个攻击！AI自动攻防时代要来了？
 
-平台：华尔街见闻；榜单排名：10；实际出现快照数：1。
+平台：澎湃新闻；榜单排名：11；实际出现快照数：2。
 
-链接：https://wallstreetcn.com/articles/3789367
+链接：https://www.thepaper.cn/newsDetail_forward_34821506
+
+### N11｜特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录
+
+平台：澎湃新闻；榜单排名：11；实际出现快照数：3。
+
+链接：https://www.thepaper.cn/newsDetail_forward_34829918
 
 ### N12｜AI公司数学战争谁是赢家
 
-平台：bilibili 热搜；榜单排名：12；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：13；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=AI%E5%85%AC%E5%8F%B8%E6%95%B0%E5%AD%A6%E6%88%98%E4%BA%89%E8%B0%81%E6%98%AF%E8%B5%A2%E5%AE%B6
 
-### N13｜特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录
+### N13｜AI动画末日丧尸拍卖行
 
-平台：澎湃新闻；榜单排名：12；实际出现快照数：3。
+平台：bilibili 热搜；榜单排名：13；实际出现快照数：2。
 
-链接：https://www.thepaper.cn/newsDetail_forward_34829918
+链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
 
 ### N14｜怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？
 
@@ -121,11 +121,11 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 链接：https://www.zhihu.com/question/2121268018382628385
 
-### N16｜安徽卫视跨年主持人演员观众都是AI
+### N16｜AI 让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？
 
-平台：百度热搜；榜单排名：15；实际出现快照数：3。
+平台：知乎；榜单排名：15；实际出现快照数：1。
 
-链接：https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI
+链接：https://www.zhihu.com/question/2118843883635470379
 
 ### N17｜怎么看待 OpenAI 宣称证伪了宇宙监督猜想？
 
@@ -153,7 +153,7 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 ### N21｜AI重制版复仇者联盟4
 
-平台：bilibili 热搜；榜单排名：20；实际出现快照数：2。
+平台：bilibili 热搜；榜单排名：19；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=AI%E9%87%8D%E5%88%B6%E7%89%88%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F4
 
@@ -163,34 +163,28 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 链接：https://s.weibo.com/weibo?q=%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9
 
-### N23｜AI 让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？
-
-平台：知乎；榜单排名：20；实际出现快照数：1。
-
-链接：https://www.zhihu.com/question/2118843883635470379
-
-### N24｜耗时一年用AI制作动画版炎拳
+### N23｜耗时一年用AI制作动画版炎拳
 
 平台：bilibili 热搜；榜单排名：21；实际出现快照数：1。
 
 链接：https://search.bilibili.com/all?keyword=%E8%80%97%E6%97%B6%E4%B8%80%E5%B9%B4%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%89%88%E7%82%8E%E6%8B%B3
 
-### N25｜AI动画末日丧尸拍卖行
+### N24｜安徽卫视跨年主持人演员观众都是AI
 
-平台：bilibili 热搜；榜单排名：23；实际出现快照数：2。
+平台：百度热搜；榜单排名：22；实际出现快照数：3。
 
-链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
+链接：https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI
 
-### N26｜鬼灭AI动画被投诉下架
+### N25｜鬼灭AI动画被投诉下架
 
 平台：贴吧；榜单排名：26；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E9%AC%BC%E7%81%ADAI%E5%8A%A8%E7%94%BB%E8%A2%AB%E6%8A%95%E8%AF%89%E4%B8%8B%E6%9E%B6&topic_id=28389735
 
-### N27｜用AI手搓价值三万块的软件
+### N26｜用AI手搓价值三万块的软件
 
 平台：百度热搜；榜单排名：30；实际出现快照数：3。
 
 链接：https://www.baidu.com/s?wd=%E7%94%A8AI%E6%89%8B%E6%90%93%E4%BB%B7%E5%80%BC%E4%B8%89%E4%B8%87%E5%9D%97%E7%9A%84%E8%BD%AF%E4%BB%B6
 
-核对：AI HOT 2 条；TrendRadar 27 条。
+核对：AI HOT 2 条；TrendRadar 26 条。
