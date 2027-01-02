@@ -1,6 +1,6 @@
 # AI 日报｜2027-01-02
 
-数据生成时间：2027-01-02T08:55:10+08:00（北京时间）
+数据生成时间：2027-01-02T09:09:48+08:00（北京时间）
 
 AI HOT：2 条；TrendRadar：26 条 AI 相关热点。
 实际采集快照：3 个；平台：11 个。
@@ -103,23 +103,23 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 链接：https://search.bilibili.com/all?keyword=AI%E5%85%AC%E5%8F%B8%E6%95%B0%E5%AD%A6%E6%88%98%E4%BA%89%E8%B0%81%E6%98%AF%E8%B5%A2%E5%AE%B6
 
-### N13｜AI动画末日丧尸拍卖行
-
-平台：bilibili 热搜；榜单排名：13；实际出现快照数：2。
-
-链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
-
-### N14｜怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？
+### N13｜怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？
 
 平台：知乎；榜单排名：13；实际出现快照数：1。
 
 链接：https://www.zhihu.com/question/2122456834690832045
 
-### N15｜智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？
+### N14｜智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？
 
 平台：知乎；榜单排名：14；实际出现快照数：3。
 
 链接：https://www.zhihu.com/question/2121268018382628385
+
+### N15｜AI重制版复仇者联盟4
+
+平台：bilibili 热搜；榜单排名：15；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=AI%E9%87%8D%E5%88%B6%E7%89%88%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F4
 
 ### N16｜AI 让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？
 
@@ -151,11 +151,11 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%9F%E6%80%95%E8%A2%AB%E5%81%B7%E5%AE%B6&topic_id=28389833
 
-### N21｜AI重制版复仇者联盟4
+### N21｜安徽卫视跨年主持人演员观众都是AI
 
-平台：bilibili 热搜；榜单排名：19；实际出现快照数：2。
+平台：百度热搜；榜单排名：20；实际出现快照数：2。
 
-链接：https://search.bilibili.com/all?keyword=AI%E9%87%8D%E5%88%B6%E7%89%88%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F4
+链接：https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI
 
 ### N22｜导师称论文AI感太重取消预答辩
 
@@ -165,26 +165,26 @@ SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analys
 
 ### N23｜耗时一年用AI制作动画版炎拳
 
-平台：bilibili 热搜；榜单排名：21；实际出现快照数：1。
+平台：bilibili 热搜；榜单排名：24；实际出现快照数：2。
 
 链接：https://search.bilibili.com/all?keyword=%E8%80%97%E6%97%B6%E4%B8%80%E5%B9%B4%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%89%88%E7%82%8E%E6%8B%B3
 
-### N24｜安徽卫视跨年主持人演员观众都是AI
-
-平台：百度热搜；榜单排名：22；实际出现快照数：3。
-
-链接：https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI
-
-### N25｜鬼灭AI动画被投诉下架
+### N24｜鬼灭AI动画被投诉下架
 
 平台：贴吧；榜单排名：26；实际出现快照数：3。
 
 链接：https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E9%AC%BC%E7%81%ADAI%E5%8A%A8%E7%94%BB%E8%A2%AB%E6%8A%95%E8%AF%89%E4%B8%8B%E6%9E%B6&topic_id=28389735
 
-### N26｜用AI手搓价值三万块的软件
+### N25｜用AI手搓价值三万块的软件
 
-平台：百度热搜；榜单排名：30；实际出现快照数：3。
+平台：百度热搜；榜单排名：30；实际出现快照数：2。
 
 链接：https://www.baidu.com/s?wd=%E7%94%A8AI%E6%89%8B%E6%90%93%E4%BB%B7%E5%80%BC%E4%B8%89%E4%B8%87%E5%9D%97%E7%9A%84%E8%BD%AF%E4%BB%B6
+
+### N26｜AI动画末日丧尸拍卖行
+
+平台：bilibili 热搜；榜单排名：30；实际出现快照数：2。
+
+链接：https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C
 
 核对：AI HOT 2 条；TrendRadar 26 条。
